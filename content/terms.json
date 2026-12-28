@@ -1,0 +1,35 @@
+{
+  "title": "Resume Bullet Generator Terms of Use",
+  "description": "Terms for using Resume Bullet Generator: free browser-based bullet drafting, your responsibility for factual accuracy, acceptable use, and liability limits.",
+  "h1": "Terms of Use",
+  "heroText": "By using Resume Bullet Generator, you agree to these terms. The service is a free browser-based writing aid for drafting experience bullets from facts you supply.",
+  "ctas": [
+    {
+      "label": "Open the bullet generator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "acceptable-use-and-accuracy",
+      "title": "Acceptable use and accuracy",
+      "body": "You may use the generator for personal job applications and lawful professional writing. Do not use it to misrepresent your duties, fabricate qualifications, disrupt the site, or attempt to break its browser code. You are responsible for checking every generated or edited line for truth, tense, grammar, and fit with your target role."
+    },
+    {
+      "id": "no-employment-outcome",
+      "title": "No guaranteed outcome",
+      "body": "The tool assembles sentences from templates and a curated verb list. It is not career, legal, or immigration advice, and it makes no promise of interviews, job offers, salary increases, or passing any employer screening process."
+    },
+    {
+      "id": "content-and-intellectual-property",
+      "title": "Content and intellectual property",
+      "body": "You keep your own input text and may use, edit, and distribute the bullet sentences you produce without restriction. The site's page text, layout, and curated library organization belong to the site; please do not republish the whole verb database or pass the site off as your own service."
+    },
+    {
+      "id": "disclaimer-and-liability",
+      "title": "Disclaimer and liability limits",
+      "body": "The service is provided as is and as available, without warranties of uninterrupted availability or fitness for a particular job search. To the extent permitted by law, Resume Bullet Generator is not liable for indirect losses, lost drafts stored only in your browser session, or decisions an employer makes based on your application. Questions about these terms can be sent through the [contact page](/contact/)."
+    }
+  ]
+}

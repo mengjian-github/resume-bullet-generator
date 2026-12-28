@@ -1,0 +1,64 @@
+{
+  "title": "Resume Bullet Generator Contact – Questions and Support",
+  "description": "Reach the owner of Resume Bullet Generator through the message form for bullet output issues, verb suggestions, export problems, or privacy requests.",
+  "h1": "Contact Resume Bullet Generator",
+  "heroText": "Use the message form on this page to reach the owner of Resume Bullet Generator. Write about a bullet result that looks wrong, a verb the library is missing, a problem with pinning or export, or a question about your privacy. Messages go through the form to the site owner, and replies go to the email address you enter there.",
+  "ctas": [
+    {
+      "label": "Write a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "A short, specific note is the fastest way to get a useful answer. Pick the kind of message below and include the details listed with it.",
+      "items": [
+        {
+          "title": "A bullet that reads wrong",
+          "body": "Paste the role, task, method, result, and metric you entered, name the tense and format, and quote the output. Tell us which facts were changed or which phrase reads unnaturally."
+        },
+        {
+          "title": "Verbs and role examples",
+          "body": "Suggest an action verb or a duty example for sales, customer service, or software engineering. Mention the job category and whether the verb belongs in present or past tense."
+        },
+        {
+          "title": "Pinning, copying, or export",
+          "body": "Describe the steps from entering your sample to the failed action, and name your browser and device. For a text file issue, say what you expected the file to contain and what order you expected."
+        },
+        {
+          "title": "Privacy or message deletion",
+          "body": "To ask about local handling or request deletion of a message you sent through this form, state what you sent and when. Do not paste private employer records just to describe a concern."
+        }
+      ]
+    },
+    {
+      "id": "replies-and-expectations",
+      "title": "Replies and response times",
+      "body": "Replies are sent by email to the address in your form submission, so check the spelling before sending. Messages are read by the site owner rather than a support desk, and replies are sent as time allows rather than at a guaranteed hour.",
+      "items": [
+        {
+          "title": "Check the tool again while you wait",
+          "body": "If a sentence only needs rewording, you can revise your inputs in the [free bullet tool](/). For the rules behind a suggestion, read [how the generator works](/methodology/)."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "Resume Bullet Generator is a small writing tool, not a recruitment service or career consultancy. Some requests are better directed elsewhere.",
+      "items": [
+        {
+          "title": "Career decisions and applications",
+          "body": "We cannot review your full resume, choose which jobs to apply for, guarantee interview calls, or speak to an employer on your behalf."
+        },
+        {
+          "title": "Recovering unsaved text",
+          "body": "Because entries stay in your browser and are not uploaded or stored by the site, nobody here can retrieve a draft you closed or cleared. Keep your own copy of lines you want to keep."
+        }
+      ]
+    }
+  ]
+}

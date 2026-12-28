@@ -1,0 +1,73 @@
+{
+  "title": "Resume Bullet Generator Method – How It Works",
+  "description": "How Resume Bullet Generator builds three resume bullets in your browser, keeps your facts exact and private, and handles role examples and action verbs.",
+  "h1": "How It Works: Method and Privacy",
+  "heroText": "Resume Bullet Generator helps job seekers turn a duty they actually performed into three concise lines they can edit and paste into a resume. This page explains how the bullets are assembled, what local browser processing means for your data, and which writing decisions stay yours. You can try the method directly in the free [resume bullet generator](/).",
+  "ctas": [
+    {
+      "label": "Try the bullet generator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-results-are-made",
+      "title": "How results are made",
+      "body": "The tool reads the role, task, and method you enter, plus an optional result and metric. It runs entirely on your device and combines those facts with curated verbs and sentence templates rather than calling a remote writing service.",
+      "steps": [
+        {
+          "title": "Choose tense and framing",
+          "body": "The selected present tense or past tense sets the opening verb. Three formats organize the same facts differently: impact-first leads with the result when one is given, action-method-result names the duty and approach in sequence, and compact keeps the sentence short."
+        },
+        {
+          "title": "Preserve your exact facts",
+          "body": "Numbers, units, named tools, and stated outcomes pass into the sentence unchanged. When result or metric fields are blank, the templates build a complete bullet from the duty and method without adding a figure or an outcome."
+        },
+        {
+          "title": "Edit, pin, and take your copy",
+          "body": "Suggestions clear or refresh when you change the source facts so an old draft is never mistaken for a current one. You can edit a line, pin selected bullets to a visible list, reorder or delete them, copy them, print them, or save a plain text export. Sales, software engineering, and customer service bullets in the built-in examples show the formats with concrete duties; the [action verb finder](/action-verbs/) searches the curated verb list by category and tense."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What it leaves out by choice",
+      "body": "Some limits come from running on one device: nothing is uploaded, so the tool cannot read a file stored elsewhere, and closing or resetting clears unsaved work. Other boundaries are deliberate product choices.",
+      "items": [
+        {
+          "title": "No invented achievements",
+          "body": "It never supplies an estimated percentage, revenue figure, team size, or responsibility you did not type. A blank metric stays blank, so the sentence can be plain without becoming false."
+        },
+        {
+          "title": "No scoring or whole-document rewriting",
+          "body": "It writes individual experience lines only. It does not rank a resume against a vacancy, judge whether a claim sounds impressive enough to an employer, or rebuild a full page layout."
+        },
+        {
+          "title": "No automatic fact checking",
+          "body": "Grammar assembly cannot confirm that a project shipped or that a number matches your records. Check every generated line against your own work history before using it."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs this site",
+      "body": "Resume Bullet Generator is an independent site run by its owner, with no parent career platform behind it. For a question about the method or a correction to the tool, write through the [contact form](/contact/); the [privacy policy](/privacy/) explains what happens to a message you choose to send."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How It Works: Method and Privacy",
+    "description": "How Resume Bullet Generator builds three resume bullets in your browser, keeps your facts exact and private, and handles role examples and action verbs.",
+    "url": "https://resumebulletgenerator.com/methodology/",
+    "author": {
+      "@type": "Organization",
+      "name": "Resume Bullet Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Resume Bullet Generator"
+    }
+  }
+}

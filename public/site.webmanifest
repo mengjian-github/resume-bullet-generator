@@ -1,0 +1,16 @@
+{
+  "name": "Resume Bullet Generator",
+  "short_name": "Resume Bullet Generator",
+  "description": "Generate three resume bullet points from your real duties right in your browser. Free with no sign-up or upload, your facts stay local and nothing is invented.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f3ea",
+  "theme_color": "#f7f3ea",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

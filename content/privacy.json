@@ -1,0 +1,30 @@
+{
+  "title": "Resume Bullet Generator Privacy Policy",
+  "description": "Resume Bullet Generator privacy policy: inputs stay in your browser, no resume text is uploaded or stored by the site, and contact form data is used only to reply.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what information Resume Bullet Generator handles and what stays only with you. The core tool is designed so your work history and numbers do not need to be sent to a server.",
+  "ctas": [
+    {
+      "label": "Read how inputs are handled",
+      "href": "/methodology/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool-inputs-and-drafts",
+      "title": "Tool inputs and drafts",
+      "body": "Text you type into the role, task, method, result, or metric fields is processed in your browser on your own device. Resume Bullet Generator does not upload those entries, send them to an outside writing service, put them into page URLs, or save them in browser storage. Reloading, closing the page, or clearing the sample removes the working text from the page."
+    },
+    {
+      "id": "exports-and-clipboard",
+      "title": "Exports and clipboard copies",
+      "body": "When you copy a bullet or download the plain text file, your browser writes it to your clipboard or your own downloads folder. That copy is yours to keep or delete, and the site does not receive a copy of it."
+    },
+    {
+      "id": "contact-form-information",
+      "title": "Contact form information",
+      "body": "If you choose to send a message through the contact page, the site keeps the message content and the reply address you provide so the owner can read and answer it. Do not include confidential employer data in a support message. To request access to or deletion of a message you sent, write through the [contact form](/contact/) with the approximate date and subject of your note."
+    }
+  ]
+}
