@@ -17,7 +17,7 @@ const SAMPLES: Record<"sales" | "engineering" | "support", BulletInput> = {
     role: "Sales",
     tense: "Past",
     duty: "qualifying inbound leads",
-    method: "phone follow-up and CRM notes",
+    method: "follow-ups and CRM notes",
     result: "booking product demos",
     metric: "18 per quarter",
   },
@@ -225,7 +225,7 @@ export default function BulletTool({ strings }: { strings: UiStrings }) {
               aria-label={strings.fieldMethod}
               type="text"
               value={input.method}
-              placeholder="e.g. phone follow-up and CRM notes"
+              placeholder="e.g. follow-ups and CRM notes"
               onChange={(event) => set("method", event.target.value)}
             />
           </div>
