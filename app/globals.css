@@ -435,12 +435,23 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
 
 /* samples */
 .rbg-samples {
-  margin-top: 16px;
+  margin-top: 6px;
   display: flex;
-  gap: 10px;
+  gap: 18px;
   flex-wrap: wrap;
 }
-.rbg-sample { min-height: 44px; min-width: 44px; padding: 10px 16px; }
+.rbg-sample {
+  min-height: 24px;
+  min-width: 24px;
+  padding: 2px 0;
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
 .rbg-sample-caption { font-size: 14px; color: var(--muted); margin: 8px 0 0; }
 
 /* ---------- verb finder ---------- */
