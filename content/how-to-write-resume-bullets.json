@@ -1,0 +1,157 @@
+{
+  "title": "How to Write Resume Bullet Points: The Formula",
+  "description": "Write resume bullet points that stay true to your facts: a simple action-method-result formula, honest lines without metrics, tense and length checks.",
+  "h1": "How to Write Resume Bullet Points",
+  "heroText": "Strong resume bullet points start with what you did, explain how you did it, and add a result only when you know it. Use the formula action verb + specific task or scope + method or tools + verified result. Leave the last part out when you have no evidence for it. That produces a concrete line without forcing a number, exaggerating your role, or turning routine work into a vague claim of impact.",
+  "ctas": [
+    {
+      "label": "Write bullets with the generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Find the right action verb",
+      "href": "/action-verbs/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-bullet-formula",
+      "title": "The action–method–result formula",
+      "body": "A duty tells a reader what appeared in your job description. A resume bullet tells them what you personally did with that duty. The gap between those two sentences is where weak resume writing usually happens: a line such as “Responsible for client reporting” names an assignment but gives the reader nothing to picture, check, or discuss in an interview.\n\nUse this working formula: **action verb + specific task or scope + method or tools used + truthful result or metric, only when known.** The result is the optional ending, not a requirement to invent. A complete factual line without it is stronger than a decorated line with an unsupported percentage.\n\nThese conventions are consistent with public career guidance rather than a proprietary trick. The [Harvard College Guide to Creating Your Résumé and related career resources](https://careerservices.fas.harvard.edu/resources/) emphasize concise, accomplishment-oriented descriptions built around action verbs, while [Yale Career Strategy’s Resumes and Cover Letters guidance](https://ocs.yale.edu/channels/resumes-cover-letters/) encourages candidates to describe actions and context clearly instead of reproducing position descriptions. Neither guide requires every line to end in a quantified triumph. The formula below combines their practical direction into an editing sequence you can apply to facts you already have.",
+      "items": [
+        {
+          "title": "1. Start with the action you actually took",
+          "body": "Choose a verb whose ordinary meaning matches your work. “Reconciled” means matching records; “prepared” means producing something; “assisted” signals support rather than sole ownership. Do not upgrade yourself from contributor to leader just because “led” sounds stronger. If you need candidates with precise meanings, use the [action verbs library](/action-verbs/) and then test each candidate against the real object of your sentence."
+        },
+        {
+          "title": "2. Name the task, object, or scope",
+          "body": "Replace “various tasks” or “different clients” with the thing you handled: monthly vendor invoices, first-year computer science students, renewal proposals for regional clinics, or returns for online orders. Scope can be a product, audience, system, document, or work cycle. It is useful context even when it is not a number. Keep only the detail that helps this reader understand the work."
+        },
+        {
+          "title": "3. State the method or tools where it adds information",
+          "body": "Methods and tools answer “how?” Use them when the route matters: “by comparing purchase orders with delivery receipts,” “through weekly check-in calls,” or “in Python and PostgreSQL.” Naming Excel adds little if you also describe a genuinely distinctive method; naming a specialist platform, language, or procedure often adds a great deal. Never insert a tool merely because a job advertisement mentions it."
+        },
+        {
+          "title": "4. Add a result only after verifying it",
+          "body": "A verified result can be a measured change, a completed deliverable, a decision your work enabled, or a problem that was closed. Use a figure only if you can trace it to a report, dashboard, accepted record, or reliable recollection of a figure you personally tracked. Do not borrow your department’s result as your own. Illustrative example: “Reconciled monthly vendor invoices against purchase orders in Excel, reducing duplicate-payment corrections after review.” Include the final clause only if the stated change really followed your work."
+        }
+      ]
+    },
+    {
+      "id": "without-metrics",
+      "title": "Write accurate bullets when you do not have numbers",
+      "body": "Many worthwhile tasks leave no clean metric. You may not have had access to performance reporting, your work may have supported another team’s measured outcome, or the result may be qualitative. None of that makes the experience worthless. It means you should describe evidence of work rather than manufacture evidence of impact.\n\nStart from a record you can defend: the recurring deliverable, the type of customer, the system you used, the handoff you completed, or the procedure you followed. Then ask what was true at the end of your contribution. Perhaps the invoice schedule was updated, the shift roster was published, the defect report reached the engineering team, or the new hire completed the required training. These are outcomes, but they do not need to be dressed up as revenue growth.\n\nAvoid two common substitutions for a missing metric. The first is an invented scale estimate: turning “a busy front desk” into “handled hundreds of customers daily” creates a claim you may have to defend. The second is an unsupported adjective: “dramatically,” “successfully,” and “significantly” make a promise without supplying evidence. Precise nouns and accurate verbs do the quieter, safer work.",
+      "items": [
+        {
+          "title": "Use verified scope instead of an invented volume",
+          "body": "If you know the setting but not the count, name the setting: “Prepared weekly stock counts for a two-location retail store” is specific without pretending you remember every transaction. Use an exact count only when it is genuinely known and relevant."
+        },
+        {
+          "title": "Describe the method and its practical purpose",
+          "body": "A reason can complete a bullet when a measured result cannot. “Reorganized the spare-parts shelf by equipment model so technicians could locate items during maintenance checks” explains method and purpose. The final phrase states the intended use, not a guaranteed time-saving statistic."
+        },
+        {
+          "title": "Name a deliverable, handoff, or completed state",
+          "body": "Concrete completions include a published guide, a reconciled ledger, a closed ticket, a scheduled training session, or a documented handoff. “Documented recurring payroll questions in a shared reference sheet for the HR team” is honest even if nobody later measured how much time it saved."
+        },
+        {
+          "title": "Credit shared or supporting work accurately",
+          "body": "If another team owned the result, describe your contribution to it. “Compiled support-ticket themes for the product team’s search-prioritization review” does not claim that you chose the roadmap or shipped the fix. That restraint is evidence of judgment, not a lack of confidence."
+        }
+      ]
+    },
+    {
+      "id": "paired-examples",
+      "title": "From duty-only phrasing to a stronger bullet",
+      "body": "The pairs below are brief illustrative samples, not templates to paste into a resume. Each rewrite keeps the original general kind of work but supplies a clearer action, object, and method. Use them to see the editing move, then substitute your own facts. Before adopting any rewrite, check ownership and verbs: you may have assisted with a process rather than resolved or negotiated it end to end.",
+      "items": [
+        {
+          "title": "Sales",
+          "body": "**Weak duty-only:** Responsible for following up with leads.\n\n**Action–method–result rewrite:** Re-engaged stalled inbound leads by reviewing prior email threads and scheduling product-fit calls with the sales representative.\n\nThe rewrite does not invent a close rate. It explains what “following up” meant and distinguishes re-engagement from closing the sale."
+        },
+        {
+          "title": "Software engineering",
+          "body": "**Weak duty-only:** Worked on application bugs.\n\n**Action–method–result rewrite:** Resolved checkout validation defects by reproducing failures in the staging environment and tracing request logs with the product team.\n\nKeep “resolved” only for defects you actually closed. If you only supplied a reproduction case, begin with “Diagnosed” or “Documented” and stop at your real handoff."
+        },
+        {
+          "title": "Customer service",
+          "body": "**Weak duty-only:** Helped customers with account problems.\n\n**Action–method–result rewrite:** Guided account holders through access-recovery steps by verifying account details and documenting unresolved cases for the security team.\n\nThis version separates what you completed from what required escalation, instead of implying that you personally solved every problem."
+        }
+      ]
+    },
+    {
+      "id": "tense-and-length",
+      "title": "Check tense, length, grammar, and parallel structure",
+      "body": "Use present tense for the ongoing work in your current role: “Reconcile monthly vendor statements” or “Coordinate weekly onboarding sessions.” Use past tense for previous roles: “Reconciled” and “Coordinated.” A current job can also contain finished one-time projects, so read the whole section together and apply one consistent convention rather than mixing forms without a reason. Avoid an implied subject pronoun or auxiliary verb: write “Built,” not “I built” or “Responsible for building.”\n\nFor length, aim for a bullet that a reader can absorb in one or two lines on the page. That is a layout target, not a word-count law. A shorter line is not automatically better if cutting it removes the tool or method that makes the claim meaningful. Likewise, a long line is usually a sign that it contains two separate actions. Split them only when each deserves its own evidence; otherwise delete the weaker branch. Read neighboring bullets together and make their openings parallel. If one starts with a verb, the next should not start with “Responsible for” or a noun phrase such as “Daily management of.”",
+      "items": [
+        {
+          "title": "Grammar check",
+          "body": "Begin with a verb in the chosen tense, attach a grammatical object, and check that every “by” phrase explains how the verb’s action happened. Remove dangling phrases and accidental shifts from past to present. Keep article use and punctuation consistent, including whether the section uses end periods."
+        },
+        {
+          "title": "Length check",
+          "body": "Paste the bullet into the resume layout rather than judging it only in an editor. If it wraps heavily, first cut throat-clearing openings, repeated adjectives, and background the employer does not need. Preserve the action, object, and one useful method detail."
+        },
+        {
+          "title": "Parallel-structure check",
+          "body": "Compare the first three words of adjacent bullets. Do not repeat the same verb on every line, but do keep the grammatical pattern consistent. Also check that a list inside a bullet uses matching forms, such as “reconciling invoices and updating records,” not a mixture of noun phrases and gerunds."
+        },
+        {
+          "title": "Fact check after editing",
+          "body": "Grammar cleanup can quietly strengthen a claim. Replacing “supported” with “led,” removing “with the team,” or adding “independently” changes ownership. Read the final version back to yourself and ask whether you could defend every word in an interview."
+        }
+      ]
+    },
+    {
+      "id": "tailor-to-job-description",
+      "title": "Tailor bullets to a job description without changing your history",
+      "body": "Tailoring means choosing and ordering relevant truths, not translating yourself into a different worker. Read the job description and mark the responsibilities, tools, audiences, and outcomes it emphasizes. Then compare that list with your own notes. Select bullets that provide direct evidence first, and use your exact wording only where it describes something you genuinely did. A posting’s phrase “stakeholder management” should not replace “answered customer emails” unless your role truly involved coordinating stakeholders.\n\nNext, move relevant evidence within a bullet rather than stuffing the bullet with keywords. If you managed inventory by reconciling counts in Excel, and the posting values inventory accuracy and Excel, make sure both facts are visible and easy to find. Put the most relevant bullets nearer the top of the role. Keep an honest, plainer line when it is stronger evidence than a fashionable phrase that only loosely fits.\n\nApply a four-part boundary check before saving the tailored version: the employer and role are unchanged; every named tool is one you used for that work; every number has a source and unit you can explain; and every tense still refers to the correct employment period. Do not add a method because it sounds plausible, turn exposure to a tool into fluency, or convert a team metric into a personal one. When a posting asks for experience you do not have, leave that gap visible and strengthen other evidence instead. The [methodology behind Resume Bullet Generator](/methodology/) explains the site’s approach to reworking entered facts without treating generation as permission to invent."
+    },
+    {
+      "id": "worked-example-and-tool",
+      "title": "Apply each step with a worked, editable example",
+      "body": "You can test the sequence in the [Resume Bullet Generator](/), the hub that carries the working tool. It offers three sentence formats and lets you copy or export plain text. It reworks the facts you enter and invents no metrics. Processing is local to your browser, and you do not need to upload a resume or create an account.\n\n**Editable sample input — fictional scenario:** verb: “Resolved”; task or scope: “subscription billing discrepancies for online customers”; method or tools: “tracing invoice records across Zendesk and Stripe”; result or metric: leave blank.\n\n**Expected output to check:** “Resolved subscription billing discrepancies for online customers by tracing invoice records across Zendesk and Stripe.”\n\n**Verification difference:** the input supplies two named tools, a task, and a customer scope; it supplies no result. The checked output must therefore contain the same tools and scope, preserve “Resolved” only if the sample user truly closed those discrepancies, and add no percentage, ticket count, or speed claim. This is the difference between a complete sentence and a fabricated outcome.\n\nNow change only one fact for practice. Replace “Resolved” with “Investigated” and keep the other fields unchanged. The resulting sentence makes a narrower claim: investigation, not closure. Then restore “Resolved,” enter a result you have deliberately invented for testing purposes, and observe that an entered result is user-supplied content, not independent proof. Delete it before using the line in a real application.",
+      "items": [
+        {
+          "title": "Limitations to check by hand",
+          "body": "A sentence template cannot verify employment records, decide whether you personally owned an outcome, or know which verb best matches your judgment. It also cannot choose the most relevant evidence for a particular employer. Review scope, causation, and ownership yourself after generation."
+        },
+        {
+          "title": "Troubleshooting weak output",
+          "body": "If the sentence is vague, the task field probably needs a real object instead of “tasks” or “work.” If it is overloaded, remove a secondary tool or background detail rather than adding connectors. If the result sounds exaggerated, clear the result input and regenerate rather than editing around it. If the verb overstates your role, change the verb first and generate again so the whole sentence is rebuilt cleanly."
+        },
+        {
+          "title": "Finish in your resume document",
+          "body": "Edit the copied text in your resume, apply the tense and parallel-structure checks above, and view it at its actual line width. Revisit the generator whenever you replace the underlying facts. For another verb choice without rebuilding the sentence, return to the [action verbs library](/action-verbs/) and test the replacement against your real responsibility."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should a resume bullet point be?",
+      "answer": "Aim for a bullet that reads comfortably in one or two lines in your resume layout. There is no universal word limit. Keep a longer line when the extra words carry necessary method or scope detail; cut it when it combines two separate stories or repeats background the reader already has."
+    },
+    {
+      "question": "Does every resume bullet need a number?",
+      "answer": "No. Use a metric when it is known, relevant, and accurate. Without one, name the task, scope, method, tools, deliverable, or completed state. An exact nonnumeric detail is more useful than an estimate you cannot substantiate."
+    },
+    {
+      "question": "How many bullets should I include for each role?",
+      "answer": "There is no fixed quota that fits every career. Give recent and relevant roles enough bullets to show their distinct, important contributions, and compress older or less relevant roles. Stop adding lines when a new bullet merely repeats an earlier one, and make sure the page remains easy to scan."
+    },
+    {
+      "question": "Should I use present or past tense on a resume?",
+      "answer": "Use present tense for ongoing responsibilities in your current role and past tense for completed work in previous roles. Keep grammatical choices consistent within each section, and do not mix tense forms in neighboring bullets without a clear time distinction."
+    },
+    {
+      "question": "Can I claim a team result in my own bullet?",
+      "answer": "Only with your contribution stated accurately. Do not write as though you alone produced the result. Name the piece you owned or supplied, such as analysis, preparation, coordination, or a specific deliverable, and keep team-wide figures out unless you can explain them and your role in relation to them."
+    },
+    {
+      "question": "What should I do if the job description asks for tools or results I did not use?",
+      "answer": "Do not insert them into an existing bullet. Use evidence from work you actually performed, tailor the order and emphasis of those true bullets, and leave the experience gap for the employer to assess. A resume that survives an interview conversation is more useful than one built around borrowed keywords."
+    }
+  ]
+}

@@ -207,6 +207,17 @@
       "copyContractRef": "copy:43bdd798ed5896785bbe4feb51f120f5beb08f58552dcadd9379527fb74fe803",
       "verdict": "not_applicable",
       "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/how-to-write-resume-bullets/",
+      "contentKey": "how-to-write-resume-bullets",
+      "role": "guide",
+      "title": "How to Write Resume Bullet Points: The Formula",
+      "description": "Write resume bullet points that stay true to your facts: a simple action-method-result formula, honest lines without metrics, tense and length checks.",
+      "index": true,
+      "navLabel": "How to Write Bullets",
+      "lastModified": "2026-12-29",
+      "canonical": "/how-to-write-resume-bullets/"
     }
   ],
   "nav": [
@@ -226,6 +237,10 @@
         {
           "label": "Action Verbs",
           "href": "/action-verbs/"
+        },
+        {
+          "label": "How to Write Bullets",
+          "href": "/how-to-write-resume-bullets/"
         }
       ]
     }

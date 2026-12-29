@@ -9,6 +9,7 @@ import ActionVerbsPage from "./ActionVerbsPage";
 import ContactPage from "./ContactPage";
 import LegalPage from "./LegalPage";
 import MethodologyPage from "./MethodologyPage";
+import HowToWriteResumeBulletsPage from "./HowToWriteResumeBulletsPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -26,6 +27,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/cookies/": LegalPage,
   "/methodology/": MethodologyPage,
+  "/how-to-write-resume-bullets/": HowToWriteResumeBulletsPage,
   "/privacy/": LegalPage,
   "/terms/": LegalPage,
 };
