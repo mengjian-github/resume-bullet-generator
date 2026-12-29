@@ -275,6 +275,7 @@ export default function BulletTool({ strings }: { strings: UiStrings }) {
         >
           {working ? strings.workingStage1 : strings.generate}
         </button>
+        <p className="rbg-sample-caption">{strings.sampleCaption}</p>
         <div className="rbg-samples" role="group" aria-label={strings.sampleCaption}>
           <button type="button" className="rbg-sample" data-shipsite-sample onClick={() => loadSample("sales")}>
             {strings.loadSample}
@@ -286,7 +287,6 @@ export default function BulletTool({ strings }: { strings: UiStrings }) {
             {strings.sampleSupport}
           </button>
         </div>
-        <p className="rbg-sample-caption">{strings.sampleCaption}</p>
       </div>
 
       {working ? (
