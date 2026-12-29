@@ -198,10 +198,14 @@ async function retainedStyle(request, response, env, ctx) {
 
 export default {
   async fetch(request, env, ctx) {
-    const secureUrl = httpsRedirectFor(request.url);
-    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const secureUrl = httpsRedirectFor(request.url);    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const apiUrl = new URL(request.url);
+    if (apiUrl.pathname === "/api/_site/contact" || apiUrl.pathname === "/api/contact") {
+      const reply = await handleContact(request, env);
+      if (reply) return reply;
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -247,3 +251,53 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+
+// Contact form storage (owner-accounts.md): POST /api/_site/contact keeps the
+// message in the D1 bound as DB, table shipsite_contact_messages. A GET on
+// either contact address answers the contact page, never raw JSON.
+const contactRate = new Map();
+
+async function handleContact(request, env) {
+  const url = new URL(request.url);
+  if (request.method === "GET" || request.method === "HEAD") {
+    return Response.redirect(new URL("/contact/", url.origin), 302);
+  }
+  if (request.method !== "POST") {
+    return new Response(JSON.stringify({ error: "method_not_allowed" }), {
+      status: 405,
+      headers: { "Content-Type": "application/json", "Allow": "GET, POST" },
+    });
+  }
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  const now = Date.now();
+  const recent = (contactRate.get(ip) ?? []).filter((t) => now - t < 60 * 60 * 1000);
+  if (recent.length >= 10) {
+    return new Response(JSON.stringify({ error: "rate_limited" }), { status: 429, headers: { "Content-Type": "application/json" } });
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return new Response(JSON.stringify({ error: "invalid_json" }), { status: 400, headers: { "Content-Type": "application/json" } });
+  }
+  const email = String(body?.email ?? "").trim();
+  const message = String(body?.message ?? "").trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 2 || message.length > 5000 || email.length > 320) {
+    return new Response(JSON.stringify({ error: "invalid_input" }), { status: 400, headers: { "Content-Type": "application/json" } });
+  }
+  recent.push(now);
+  contactRate.set(ip, recent);
+  const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    await env.DB.prepare(
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
+    ).bind(id, url.pathname, JSON.stringify({ email, message }), new Date().toISOString()).run();
+  } catch (err) {
+    console.error("contact_store_failed", err);
+    return new Response(JSON.stringify({ error: "store_failed" }), { status: 500, headers: { "Content-Type": "application/json" } });
+  }
+  return new Response(JSON.stringify({ stored: true, id }), {
+    status: 200,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+}

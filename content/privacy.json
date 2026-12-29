@@ -17,6 +17,11 @@
       "body": "Text you type into the role, task, method, result, or metric fields is processed in your browser on your own device. Resume Bullet Generator does not upload those entries, send them to an outside writing service, put them into page URLs, or save them in browser storage. Reloading, closing the page, or clearing the sample removes the working text from the page."
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
       "id": "exports-and-clipboard",
       "title": "Exports and clipboard copies",
       "body": "When you copy a bullet or download the plain text file, your browser writes it to your clipboard or your own downloads folder. That copy is yours to keep or delete, and the site does not receive a copy of it."
