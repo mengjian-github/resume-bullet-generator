@@ -1354,6 +1354,8 @@
     }
   ],
   "footerNote": "Independent site run by its owner, not affiliated with, sponsored by, or endorsed by any brand or software named in examples. Drafts stay in your browser; suggestions are editable writing aids, never a guarantee of interviews or employment.",
+  "contactEmail": "hello@resumebulletgenerator.com",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-TK1FHG736B",
     "clarity": "100eaqjx4k0",
