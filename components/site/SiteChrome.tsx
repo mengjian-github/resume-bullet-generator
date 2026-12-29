@@ -1,5 +1,8 @@
 "use client";
 
+import { AccountArea } from "../AccountArea";
+import { ShipsiteHeaderMenu } from "../ShipsiteHeaderMenu";
+
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
@@ -29,7 +32,7 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
   const here = currentPath ?? pathname ?? "/";
   const links = headerLinks(config);
   return (
-    <header className="rbg-header">
+    <header className="rbg-header resume-bar">
       <div className="rbg-header-inner ss-container">
         <Link className="rbg-brand" href="/">
           {config.brandLogo ? (
@@ -38,20 +41,18 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
           ) : null}
           <span className="rbg-brand-name">{config.brandName}</span>
         </Link>
-        <details className="rbg-menu">
-          <summary className="rbg-menu-button" aria-label={strings.openMenu}>
-            <span aria-hidden="true" className="rbg-menu-glyph" />
-            <span className="rbg-menu-word">Menu</span>
-          </summary>
-          <nav className="rbg-drawer" aria-label="Site">
+        <ShipsiteHeaderMenu className="ss-header-menu">
+          <summary aria-label={strings.openMenu}><span>Menu</span></summary>
+          <nav className="resume-drawer" aria-label="Site">
             {links.map((link) => (
               <a key={link.href} href={link.href} aria-current={here === link.href ? "page" : undefined}>
                 {link.label}
               </a>
             ))}
             <a className="rbg-drawer-cta" href="/#generator">{strings.headerCta}</a>
+            <AccountArea layout="list" pricingHref="" />
           </nav>
-        </details>
+        </ShipsiteHeaderMenu>
         <nav className="rbg-nav" aria-label="Site">
           {links.map((link) => (
             <a key={link.href} href={link.href} aria-current={here === link.href ? "page" : undefined}>
@@ -62,6 +63,9 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
         <a className="rbg-header-cta" href="/#generator">
           {strings.headerCta}
         </a>
+        <div className="resume-account">
+          <AccountArea pricingHref="" />
+        </div>
       </div>
     </header>
   );
