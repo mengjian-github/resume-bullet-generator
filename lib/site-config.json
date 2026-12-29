@@ -6,688 +6,325 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Resume Bullet Generator – Free, Private & No Sign-Up",
-    "description": "Use this free Resume Bullet Generator to turn real duties into three concise bullets. Runs locally, needs no sign-up, keeps your facts and invents no metrics.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Bullet Generator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "00226ea2e2a862a481d9beff15d92f1029a43efbbcbed1dcd6f98c4940560b88",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:14bde2133bc20100ba4395c211cc3f6bc6bb1a41e19748e61a8eb3ab2208ceca",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/action-verbs/",
-    "contentKey": "action-verbs",
-    "title": "Action Verbs for Resume – Resume Bullet Generator",
-    "description": "Find action verbs for resume bullets by job category and tense. Copy strong verbs in one tap, see honest examples, and turn a verb into a bullet for free.",
-    "index": true,
-    "canonical": "/action-verbs/",
-    "navLabel": "Action Verbs",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/action-verbs/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7049cacf197cb4dec27cbf00ebdb9f35c22fb65bad29ba8cfa8a6c2a865acd54",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:2b84c75aaa98863b7acb456c2bc8d418015300e76f7c964f863b2a4de31f2f4a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/methodology/",
-    "contentKey": "methodology",
-    "title": "Resume Bullet Generator Method – How It Works",
-    "description": "How Resume Bullet Generator builds three resume bullets in your browser, keeps your facts exact and private, and handles role examples and action verbs.",
-    "index": false,
-    "canonical": "/methodology/",
-    "navLabel": "How It Works",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/methodology/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b8d52929a896fe1b014755c32bb946faee6933b256bd569bb19bf358d93349e3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:b772a77daa85264aea0621d0f48feb4187d6339d858289aaa2ef4f3edf289f6b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Resume Bullet Generator Contact – Questions and Support",
-    "description": "Reach the owner of Resume Bullet Generator through the message form for bullet output issues, verb suggestions, export problems, or privacy requests.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Resume Bullet Generator Contact – Questions and Support",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "329b2dd8b97f21d30c9de4cac480acfc166199fad28e6fe5ce94e8dd1edb8952",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:40ec6fd8ca0f4ea0265753ef5e5354b647e398c11b6fbe0c257f7763c77b0bde",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Resume Bullet Generator Privacy Policy",
-    "description": "Resume Bullet Generator privacy policy: inputs stay in your browser, no resume text is uploaded or stored by the site, and contact form data is used only to reply.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Resume Bullet Generator Privacy Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2549ae369bc5993ef69a205a7b85476f047e29d17a42c0409d01c718cd1e496a",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a916eb25aeb5d65c04ab973d417435dac12850b0258034b555c9daae2dd2b650",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Resume Bullet Generator Terms of Use",
-    "description": "Terms for using Resume Bullet Generator: free browser-based bullet drafting, your responsibility for factual accuracy, acceptable use, and liability limits.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Resume Bullet Generator Terms of Use",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "572ab6dd7b6d640eceb969ced796efc077d11d955e6f166a5d99041f15f9f338",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:287051bb1ee29773a716c642b22e2219d5baa81933db07bf554a09a84ba195e2",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Resume Bullet Generator Cookie Policy",
-    "description": "Cookie policy for Resume Bullet Generator: bullet inputs are never stored in cookies, and no advertising trackers are used to follow your job search.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Resume Bullet Generator Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "66e3f8e4dd9d7451147e04f27a08f6f49d6a947415e6a1fb7d67384dbb224a13",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:43bdd798ed5896785bbe4feb51f120f5beb08f58552dcadd9379527fb74fe803",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Resume Bullet Generator – Free, Private & No Sign-Up",
+      "description": "Use this free Resume Bullet Generator to turn real duties into three concise bullets. Runs locally, needs no sign-up, keeps your facts and invents no metrics.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Bullet Generator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "00226ea2e2a862a481d9beff15d92f1029a43efbbcbed1dcd6f98c4940560b88",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:14bde2133bc20100ba4395c211cc3f6bc6bb1a41e19748e61a8eb3ab2208ceca",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/action-verbs/",
+      "contentKey": "action-verbs",
+      "title": "Action Verbs for Resume – Resume Bullet Generator",
+      "description": "Find action verbs for resume bullets by job category and tense. Copy strong verbs in one tap, see honest examples, and turn a verb into a bullet for free.",
+      "index": true,
+      "canonical": "/action-verbs/",
+      "navLabel": "Action Verbs",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/action-verbs/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7049cacf197cb4dec27cbf00ebdb9f35c22fb65bad29ba8cfa8a6c2a865acd54",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:2b84c75aaa98863b7acb456c2bc8d418015300e76f7c964f863b2a4de31f2f4a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "Resume Bullet Generator Method – How It Works",
+      "description": "How Resume Bullet Generator builds three resume bullets in your browser, keeps your facts exact and private, and handles role examples and action verbs.",
+      "index": false,
+      "canonical": "/methodology/",
+      "navLabel": "How It Works",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b8d52929a896fe1b014755c32bb946faee6933b256bd569bb19bf358d93349e3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:b772a77daa85264aea0621d0f48feb4187d6339d858289aaa2ef4f3edf289f6b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Resume Bullet Generator Contact – Questions and Support",
+      "description": "Reach the owner of Resume Bullet Generator through the message form for bullet output issues, verb suggestions, export problems, or privacy requests.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Resume Bullet Generator Contact – Questions and Support",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "329b2dd8b97f21d30c9de4cac480acfc166199fad28e6fe5ce94e8dd1edb8952",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:40ec6fd8ca0f4ea0265753ef5e5354b647e398c11b6fbe0c257f7763c77b0bde",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Resume Bullet Generator Privacy Policy",
+      "description": "Resume Bullet Generator privacy policy: inputs stay in your browser, no resume text is uploaded or stored by the site, and contact form data is used only to reply.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Resume Bullet Generator Privacy Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2549ae369bc5993ef69a205a7b85476f047e29d17a42c0409d01c718cd1e496a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a916eb25aeb5d65c04ab973d417435dac12850b0258034b555c9daae2dd2b650",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Resume Bullet Generator Terms of Use",
+      "description": "Terms for using Resume Bullet Generator: free browser-based bullet drafting, your responsibility for factual accuracy, acceptable use, and liability limits.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Resume Bullet Generator Terms of Use",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "572ab6dd7b6d640eceb969ced796efc077d11d955e6f166a5d99041f15f9f338",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:287051bb1ee29773a716c642b22e2219d5baa81933db07bf554a09a84ba195e2",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Resume Bullet Generator Cookie Policy",
+      "description": "Cookie policy for Resume Bullet Generator: bullet inputs are never stored in cookies, and no advertising trackers are used to follow your job search.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Resume Bullet Generator Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "66e3f8e4dd9d7451147e04f27a08f6f49d6a947415e6a1fb7d67384dbb224a13",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:43bdd798ed5896785bbe4feb51f120f5beb08f58552dcadd9379527fb74fe803",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    }
+  ],
   "nav": [
-  {
-    "label": "Bullet Generator",
-    "href": "/"
-  }
-],
+    {
+      "label": "Bullet Generator",
+      "href": "/"
+    }
+  ],
   "navGroups": [
-  {
-    "label": "Guides",
-    "items": [
-      {
-        "label": "How It Works",
-        "href": "/methodology/"
-      },
-      {
-        "label": "Action Verbs",
-        "href": "/action-verbs/"
-      }
-    ]
-  }
-],
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "How It Works",
+          "href": "/methodology/"
+        },
+        {
+          "label": "Action Verbs",
+          "href": "/action-verbs/"
+        }
+      ]
+    }
+  ],
   "navMore": [],
   "design": {
-  "background": "#f7f3ea",
-  "surface": "#fffdf9",
-  "text": "#1e2547",
-  "accent": "#e85a1c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "compact-title",
-    "bounded-dual-workbench",
-    "frozen-short-answer-below-tool",
-    "how-it-works-steps",
-    "metrics-and-honest-privacy",
-    "embedded-verb-finder",
-    "interactive-role-samples",
-    "edit-pin-export-beats",
-    "rewrite-proof-table",
-    "limits-and-support",
-    "single-closing-tool-verb"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.25,
-  "headingWeight": 650,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#f7f3ea",
     "surface": "#fffdf9",
     "text": "#1e2547",
     "accent": "#e85a1c",
-    "secondary": "#ece6da",
-    "gradient": {
-      "angle": 195,
-      "from": "#f5e1d1",
-      "to": "#f3c5ac"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "compact-title",
+      "bounded-dual-workbench",
+      "frozen-short-answer-below-tool",
+      "how-it-works-steps",
+      "metrics-and-honest-privacy",
+      "embedded-verb-finder",
+      "interactive-role-samples",
+      "edit-pin-export-beats",
+      "rewrite-proof-table",
+      "limits-and-support",
+      "single-closing-tool-verb"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f7f3ea",
+      "surface": "#fffdf9",
+      "text": "#1e2547",
+      "accent": "#e85a1c",
+      "secondary": "#ece6da",
+      "gradient": {
+        "angle": 195,
+        "from": "#f5e1d1",
+        "to": "#f3c5ac"
+      },
+      "font": "'Public Sans', system-ui, -apple-system, sans-serif",
+      "headingFont": "'Archivo', system-ui, -apple-system, sans-serif"
     },
-    "font": "'Public Sans', system-ui, -apple-system, sans-serif",
-    "headingFont": "'Archivo', system-ui, -apple-system, sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "tool": "",
-    "cards": "",
-    "steps": "",
-    "table": "",
-    "faq": "",
-    "actions": "",
-    "form": "",
-    "primary": "",
-    "secondary": "",
-    "input": "",
-    "select": ""
-  },
-  "aestheticDirection": "bullet-seed editorial",
-  "customDialect": {
-    "space": {
-      "related": 1.05,
-      "group": 1.15,
-      "section": 1.1
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "cards": "",
+      "steps": "",
+      "table": "",
+      "faq": "",
+      "actions": "",
+      "form": "",
+      "primary": "",
+      "secondary": "",
+      "input": "",
+      "select": ""
     },
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 0.6,
-      "ease": "cubic-bezier(0.2,0,0,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your facts, three ways to say them.",
-    "lede": "A browser-local writing desk that keeps every number, tool name and tense you supply, and adds nothing you did not do."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "bullet-seed editorial",
+    "customDialect": {
+      "space": {
+        "related": 1.05,
+        "group": 1.15,
+        "section": 1.1
       },
-      {
-        "type": "group",
-        "variant": "首屏书写台舞台：暖象牙场 #F7F3EA 从页眉连续铺下，HeroTool 结构只把冻结 H1“Resume Bulle",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "HeroTool：ss-hero-head 内只有一行 32px Archivo 700 深靛 H1；ss-hero-i"
-          },
-          {
-            "type": "tool",
-            "variant": "一整块横贯内容宽的纸白工作台 #FFFDF9（2px #1E2547 深靛边、顶缘 6px 实心信号橙带、16px 圆角",
-            "capability": "resume-bullet-generator"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "variant": "三步原理解释：完整保留本节标题、导语与条目，序号用与正文同字号的橙色数字，标题在上、正文在下；本节只讲怎么生成，不重复隐",
-        "source": "how-it-works"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "隐私与免费承诺集中在一张无框阅读块里：标题、完整正文与指向 /privacy/、/methodology/、/cooki",
-                "source": "facts-and-privacy"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "table",
-                "variant": "节标题、导语、三行三列实算对照表与无指标段全部保留：表头下 2px 深靛线、偶行 #F1ECE2 浅底，数字与单位 ta",
-                "source": "metrics-and-verification"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "variant": "tense-and-action-verbs 与首页内嵌动词查找器合成一个可操作的上下分区（对应 source tens",
-        "children": [
-          {
-            "type": "prose",
-            "variant": "渲染本节完整标题、导语与时态/动词正文，句末原文链接保留",
-            "source": "tense-and-action-verbs"
-          },
-          {
-            "type": "tool",
-            "variant": "嵌在动词说明正下方的紧凑纸白查找器（2px 深靛边、14px 圆角）：顶部 Filter by category（Eng",
-            "capability": "action-verb-finder"
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "完整渲染本节标题、导语与三职业全文，做成三张等结构可交互示例卡（白底、12px 圆角、无图标砖）：Sales、Softw",
-        "source": "role-examples"
-      },
-      {
-        "type": "steps",
-        "variant": "编辑、钉选、排序、复制、TXT、打印八项能力用普通数字编号排成两列（手机单列），数字橙色、标题在上正文在下；每条说明只在",
-        "source": "edit-pin-export"
-      },
-      {
-        "type": "table",
-        "variant": "节标题、导语与三行三列岗位对照表完整保留（含表内链接）：表头下 2px 深靛线、偶行浅阶底，第三列改写后句子左缘对齐；手",
-        "source": "tailoring-and-examples"
-      },
-      {
-        "type": "cards",
-        "variant": "局限与可求助边界两至四条无框题文行，整组落在浅阶色带上，完整保留正文中的方法、联系与隐私链接，不再重复一遍无上传口号",
-        "source": "limits-and-support"
-      },
-      {
-        "type": "actions",
-        "variant": "全页唯一收尾带：深靛 #1E2547 平涂色带（16px 圆角）承载本节冻结标题、完整段落和其中指向本页 #genera",
-        "source": "write-next-bullet"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.6,
+        "ease": "cubic-bezier(0.2,0,0,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/action-verbs/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "group",
-          "variant": "动作动词查找工作台：暖象牙场包住一行紧凑 H1“Action Verbs for Resumes”，H1 与工具之间无导",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "HeroTool 结构：上方只有冻结 H1，工具正下方 intro 渲染完整冻结导语，导语中的 /#generator"
-            },
-            {
-              "type": "tool",
-              "variant": "一整块有边界的纸白动词工作台（2px 深靛边、16px 圆角）：顶部一行 Filter by category 与 Te",
-              "capability": "action-verb-finder"
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "完整渲染五类词族的标题、说明与例词：无框定义行两列（手机单列），标题 20px Archivo 在上、正文在下，每类前缘",
-          "source": "verb-categories"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "完整渲染本节全部编号步骤：数字与正文同字号、橙色加粗，标题在上、完整正文在下，不用 01 补零",
-                  "source": "how-to-choose-verbs"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "完整渲染时态规则正文；其中过去式与现在式例词对用代码绘制的双行对照块强调（深靛字、橙色词根方点，不用 1px 细框）",
-                  "source": "tense-and-consistency"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "variant": "完整保留本节导语与全部强弱替换项：两列替换对照表（Weak opening / Precise replacement）",
-          "source": "swaps-and-editing"
-        },
-        {
-          "type": "prose",
-          "variant": "完整渲染本节正文与按名指向首页生成器的原文链接（链接下划线、深靛加粗），不重复上方替换表文字",
-          "source": "from-verb-to-bullet"
-        },
-        {
-          "type": "faq",
-          "variant": "单列原生 details/summary 问答（问题 20px Archivo，点击区 ≥44px，无框无底线），完整渲"
-        },
-        {
-          "type": "actions",
-          "variant": "深靛 #1E2547 收尾带承载本节完整标题与正文，正文中原指向首页生成器的链接做成唯一一条橙色下划线工具动词链接（链到",
-          "source": "build-and-keep-your-bullets"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your facts, three ways to say them.",
+      "lede": "A browser-local writing desk that keeps every number, tool name and tense you supply, and adds nothing you did not do."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/methodology/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "方法便笺题头：H1“How It Works: Method and Privacy”与完整冻结导语（含指向首页生成器的"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "完整渲染生成五步与收尾说明：普通橙色数字、标题在上、完整正文在下；英文样句用正文无衬线并配橙色句首方点，句子完整不裁切",
-                  "source": "how-results-are-made"
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 5,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "栏宽原创抽象几何图版 /images/method-assembly.png（4:3，14px 圆角、无描边），置于五步"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "完整保留诚实边界全文：整组落在下压阶 #ECE6DA 平涂色带上，无框无图标砖，标题在上、完整正文在下，两列排布、手机单",
-          "source": "what-it-leaves-out"
-        },
-        {
-          "type": "prose",
-          "variant": "运营者与联系承诺同块呈现：完整正文与指向 /contact/ 的原文链接紧邻，不做多页地图、不加收尾按钮带",
-          "source": "who-runs-it"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "group",
-          "variant": "支持台首屏：H1“Contact Resume Bullet Generator”与冻结导语之后立刻是可用表单，不让访客",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "紧凑 H1 与冻结导语（导语中的原文锚点或链接保留）"
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "完整渲染来信该写什么：无框题文行，附指向表单锚点 #contact-form 的同页链接",
-          "source": "what-to-write-about"
-        },
-        {
-          "type": "prose",
-          "variant": "完整保留回复时限与方式正文，行宽限在 68 字符内",
-          "source": "replies-and-expectations"
-        },
-        {
-          "type": "cards",
-          "variant": "完整保留不代办事项正文：放在略深一阶 #ECE6DA 色带上，无框题文行",
-          "source": "what-we-cannot-help-with"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "紧凑文档题头：H1“Privacy Policy”与完整冻结导语，保留原文链接，无图无装饰"
-        },
-        {
-          "type": "prose",
-          "variant": "法律正文 17px Public Sans、行高 1.65，左缘与 H1 对齐，段间距 ≥0.75em",
-          "source": "tool-inputs-and-drafts"
-        },
-        {
-          "type": "prose",
-          "variant": "与上节同一左缘与字阶，不加边框或卡片底",
-          "source": "exports-and-clipboard"
-        },
-        {
-          "type": "prose",
-          "variant": "与上节同一左缘与字阶，保留原文链接",
-          "source": "contact-form-information"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "紧凑文档题头：H1“Terms of Use”与完整冻结导语；与 /privacy/ 同一文档骨架"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use-and-accuracy"
-        },
-        {
-          "type": "prose",
-          "source": "no-employment-outcome"
-        },
-        {
-          "type": "prose",
-          "source": "content-and-intellectual-property"
-        },
-        {
-          "type": "prose",
-          "source": "disclaimer-and-liability"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "紧凑文档题头：H1“Cookie Policy”与完整冻结导语；与隐私、条款同一文档骨架"
-        },
-        {
-          "type": "prose",
-          "source": "cookies-and-the-tool"
-        },
-        {
-          "type": "prose",
-          "source": "browser-controls-and-changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -787,553 +424,943 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/action-verbs/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "动作动词查找工作台：暖象牙场包住一行紧凑 H1“Action Verbs for Resumes”，H1 与工具之间无导",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "HeroTool 结构：上方只有冻结 H1，工具正下方 intro 渲染完整冻结导语，导语中的 /#generator"
+              },
+              {
+                "type": "tool",
+                "variant": "一整块有边界的纸白动词工作台（2px 深靛边、16px 圆角）：顶部一行 Filter by category 与 Te",
+                "capability": "action-verb-finder"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "完整渲染五类词族的标题、说明与例词：无框定义行两列（手机单列），标题 20px Archivo 在上、正文在下，每类前缘",
+            "source": "verb-categories"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "完整渲染本节全部编号步骤：数字与正文同字号、橙色加粗，标题在上、完整正文在下，不用 01 补零",
+                    "source": "how-to-choose-verbs"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "完整渲染时态规则正文；其中过去式与现在式例词对用代码绘制的双行对照块强调（深靛字、橙色词根方点，不用 1px 细框）",
+                    "source": "tense-and-consistency"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "完整保留本节导语与全部强弱替换项：两列替换对照表（Weak opening / Precise replacement）",
+            "source": "swaps-and-editing"
+          },
+          {
+            "type": "prose",
+            "variant": "完整渲染本节正文与按名指向首页生成器的原文链接（链接下划线、深靛加粗），不重复上方替换表文字",
+            "source": "from-verb-to-bullet"
+          },
+          {
+            "type": "faq",
+            "variant": "单列原生 details/summary 问答（问题 20px Archivo，点击区 ≥44px，无框无底线），完整渲"
+          },
+          {
+            "type": "actions",
+            "variant": "深靛 #1E2547 收尾带承载本节完整标题与正文，正文中原指向首页生成器的链接做成唯一一条橙色下划线工具动词链接（链到",
+            "source": "build-and-keep-your-bullets"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/methodology/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "方法便笺题头：H1“How It Works: Method and Privacy”与完整冻结导语（含指向首页生成器的"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "完整渲染生成五步与收尾说明：普通橙色数字、标题在上、完整正文在下；英文样句用正文无衬线并配橙色句首方点，句子完整不裁切",
+                    "source": "how-results-are-made"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "栏宽原创抽象几何图版 /images/method-assembly.png（4:3，14px 圆角、无描边），置于五步"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "完整保留诚实边界全文：整组落在下压阶 #ECE6DA 平涂色带上，无框无图标砖，标题在上、完整正文在下，两列排布、手机单",
+            "source": "what-it-leaves-out"
+          },
+          {
+            "type": "prose",
+            "variant": "运营者与联系承诺同块呈现：完整正文与指向 /contact/ 的原文链接紧邻，不做多页地图、不加收尾按钮带",
+            "source": "who-runs-it"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "支持台首屏：H1“Contact Resume Bullet Generator”与冻结导语之后立刻是可用表单，不让访客",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "紧凑 H1 与冻结导语（导语中的原文锚点或链接保留）"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "完整渲染来信该写什么：无框题文行，附指向表单锚点 #contact-form 的同页链接",
+            "source": "what-to-write-about"
+          },
+          {
+            "type": "prose",
+            "variant": "完整保留回复时限与方式正文，行宽限在 68 字符内",
+            "source": "replies-and-expectations"
+          },
+          {
+            "type": "cards",
+            "variant": "完整保留不代办事项正文：放在略深一阶 #ECE6DA 色带上，无框题文行",
+            "source": "what-we-cannot-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "紧凑文档题头：H1“Privacy Policy”与完整冻结导语，保留原文链接，无图无装饰"
+          },
+          {
+            "type": "prose",
+            "variant": "法律正文 17px Public Sans、行高 1.65，左缘与 H1 对齐，段间距 ≥0.75em",
+            "source": "tool-inputs-and-drafts"
+          },
+          {
+            "type": "prose",
+            "variant": "与上节同一左缘与字阶，不加边框或卡片底",
+            "source": "exports-and-clipboard"
+          },
+          {
+            "type": "prose",
+            "variant": "与上节同一左缘与字阶，保留原文链接",
+            "source": "contact-form-information"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "紧凑文档题头：H1“Terms of Use”与完整冻结导语；与 /privacy/ 同一文档骨架"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use-and-accuracy"
+          },
+          {
+            "type": "prose",
+            "source": "no-employment-outcome"
+          },
+          {
+            "type": "prose",
+            "source": "content-and-intellectual-property"
+          },
+          {
+            "type": "prose",
+            "source": "disclaimer-and-liability"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "紧凑文档题头：H1“Cookie Policy”与完整冻结导语；与隐私、条款同一文档骨架"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-and-the-tool"
+          },
+          {
+            "type": "prose",
+            "source": "browser-controls-and-changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "首屏书写台舞台：暖象牙场 #F7F3EA 从页眉连续铺下，HeroTool 结构只把冻结 H1“Resume Bulle",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "HeroTool：ss-hero-head 内只有一行 32px Archivo 700 深靛 H1；ss-hero-i"
+              },
+              {
+                "type": "tool",
+                "variant": "一整块横贯内容宽的纸白工作台 #FFFDF9（2px #1E2547 深靛边、顶缘 6px 实心信号橙带、16px 圆角",
+                "capability": "resume-bullet-generator"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "三步原理解释：完整保留本节标题、导语与条目，序号用与正文同字号的橙色数字，标题在上、正文在下；本节只讲怎么生成，不重复隐",
+            "source": "how-it-works"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "隐私与免费承诺集中在一张无框阅读块里：标题、完整正文与指向 /privacy/、/methodology/、/cooki",
+                    "source": "facts-and-privacy"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "节标题、导语、三行三列实算对照表与无指标段全部保留：表头下 2px 深靛线、偶行 #F1ECE2 浅底，数字与单位 ta",
+                    "source": "metrics-and-verification"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "variant": "tense-and-action-verbs 与首页内嵌动词查找器合成一个可操作的上下分区（对应 source tens",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "渲染本节完整标题、导语与时态/动词正文，句末原文链接保留",
+                "source": "tense-and-action-verbs"
+              },
+              {
+                "type": "tool",
+                "variant": "嵌在动词说明正下方的紧凑纸白查找器（2px 深靛边、14px 圆角）：顶部 Filter by category（Eng",
+                "capability": "action-verb-finder"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "完整渲染本节标题、导语与三职业全文，做成三张等结构可交互示例卡（白底、12px 圆角、无图标砖）：Sales、Softw",
+            "source": "role-examples"
+          },
+          {
+            "type": "steps",
+            "variant": "编辑、钉选、排序、复制、TXT、打印八项能力用普通数字编号排成两列（手机单列），数字橙色、标题在上正文在下；每条说明只在",
+            "source": "edit-pin-export"
+          },
+          {
+            "type": "table",
+            "variant": "节标题、导语与三行三列岗位对照表完整保留（含表内链接）：表头下 2px 深靛线、偶行浅阶底，第三列改写后句子左缘对齐；手",
+            "source": "tailoring-and-examples"
+          },
+          {
+            "type": "cards",
+            "variant": "局限与可求助边界两至四条无框题文行，整组落在浅阶色带上，完整保留正文中的方法、联系与隐私链接，不再重复一遍无上传口号",
+            "source": "limits-and-support"
+          },
+          {
+            "type": "actions",
+            "variant": "全页唯一收尾带：深靛 #1E2547 平涂色带（16px 圆角）承载本节冻结标题、完整段落和其中指向本页 #genera",
+            "source": "write-next-bullet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "resume-bullet-generator",
-    "title": "Resume Bullet Generator",
-    "jtbd": "Turn the visitor's role, duty, method and optional result and metric into three distinct resume bullets — impact-first, action-method-result and compact — preserving all facts verbatim and inventing nothing, in the browser.",
-    "inputs": [
-      {
-        "id": "role",
-        "kind": "select",
-        "label": "Job category",
-        "required": true,
-        "options": [
-          {
-            "value": "Engineering",
-            "label": "Engineering"
-          },
-          {
-            "value": "Design",
-            "label": "Design"
-          },
-          {
-            "value": "Sales",
-            "label": "Sales"
-          },
-          {
-            "value": "Operations",
-            "label": "Operations"
-          },
-          {
-            "value": "Other",
-            "label": "Other"
-          }
-        ]
+    {
+      "id": "resume-bullet-generator",
+      "title": "Resume Bullet Generator",
+      "jtbd": "Turn the visitor's role, duty, method and optional result and metric into three distinct resume bullets — impact-first, action-method-result and compact — preserving all facts verbatim and inventing nothing, in the browser.",
+      "inputs": [
+        {
+          "id": "role",
+          "kind": "select",
+          "label": "Job category",
+          "required": true,
+          "options": [
+            {
+              "value": "Engineering",
+              "label": "Engineering"
+            },
+            {
+              "value": "Design",
+              "label": "Design"
+            },
+            {
+              "value": "Sales",
+              "label": "Sales"
+            },
+            {
+              "value": "Operations",
+              "label": "Operations"
+            },
+            {
+              "value": "Other",
+              "label": "Other"
+            }
+          ]
+        },
+        {
+          "id": "tense",
+          "kind": "select",
+          "label": "Tense",
+          "required": true,
+          "options": [
+            {
+              "value": "Past",
+              "label": "Past"
+            },
+            {
+              "value": "Present",
+              "label": "Present"
+            }
+          ]
+        },
+        {
+          "id": "duty",
+          "kind": "text",
+          "label": "Duty / task",
+          "placeholder": "e.g. qualifying inbound leads",
+          "required": true
+        },
+        {
+          "id": "method",
+          "kind": "text",
+          "label": "Method",
+          "placeholder": "e.g. phone follow-up and CRM notes",
+          "required": true
+        },
+        {
+          "id": "result",
+          "kind": "text",
+          "label": "Result",
+          "placeholder": "e.g. booking product demos"
+        },
+        {
+          "id": "metric",
+          "kind": "text",
+          "label": "Metric (optional)",
+          "placeholder": "e.g. 18 per quarter"
+        }
+      ],
+      "output": {
+        "label": "Three editable resume bullets and a pinned shortlist",
+        "description": "输出根节点为 [data-tool-output]，带 data-state（empty/success/error）与 data-stale（true/false）。点 @primary（按钮文案固定为“Generate 3 bullets”）时在浏览器本地同步生成恰好 3 条互不相同的英文要点，分别以可见格式标签“Impact-first”、“Action-method-result”、“Co"
       },
-      {
-        "id": "tense",
-        "kind": "select",
-        "label": "Tense",
-        "required": true,
-        "options": [
-          {
-            "value": "Past",
-            "label": "Past"
+      "acceptance": [
+        {
+          "id": "metric-exact-three-formats",
+          "given": {
+            "role": "Sales",
+            "tense": "Past",
+            "duty": "qualifying inbound leads",
+            "method": "phone follow-up and CRM notes",
+            "result": "booking product demos",
+            "metric": "18 per quarter"
           },
-          {
-            "value": "Present",
-            "label": "Present"
-          }
-        ]
-      },
-      {
-        "id": "duty",
-        "kind": "text",
-        "label": "Duty / task",
-        "placeholder": "e.g. qualifying inbound leads",
-        "required": true
-      },
-      {
-        "id": "method",
-        "kind": "text",
-        "label": "Method",
-        "placeholder": "e.g. phone follow-up and CRM notes",
-        "required": true
-      },
-      {
-        "id": "result",
-        "kind": "text",
-        "label": "Result",
-        "placeholder": "e.g. booking product demos"
-      },
-      {
-        "id": "metric",
-        "kind": "text",
-        "label": "Metric (optional)",
-        "placeholder": "e.g. 18 per quarter"
-      }
-    ],
-    "output": {
-      "label": "Three editable resume bullets and a pinned shortlist",
-      "description": "输出根节点为 [data-tool-output]，带 data-state（empty/success/error）与 data-stale（true/false）。点 @primary（按钮文案固定为“Generate 3 bullets”）时在浏览器本地同步生成恰好 3 条互不相同的英文要点，分别以可见格式标签“Impact-first”、“Action-method-result”、“Co"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Impact-first"
+            },
+            {
+              "kind": "contains",
+              "value": "Action-method-result"
+            },
+            {
+              "kind": "contains",
+              "value": "Compact"
+            },
+            {
+              "kind": "contains",
+              "value": "18 per quarter"
+            },
+            {
+              "kind": "contains",
+              "value": "phone follow-up and CRM notes"
+            },
+            {
+              "kind": "contains",
+              "value": "booking product demos"
+            }
+          ]
+        },
+        {
+          "id": "blank-metric-natural-close",
+          "given": {
+            "role": "Other",
+            "tense": "Past",
+            "duty": "handling billing questions",
+            "method": "Zendesk macros and escalation guidelines"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Zendesk macros and escalation guidelines"
+            },
+            {
+              "kind": "contains",
+              "value": "billing questions"
+            },
+            {
+              "kind": "contains",
+              "value": "Compact"
+            },
+            {
+              "kind": "not-contains",
+              "value": "%"
+            },
+            {
+              "kind": "not-contains",
+              "value": "$"
+            }
+          ]
+        },
+        {
+          "id": "present-tense-tools-and-percent",
+          "given": {
+            "role": "Engineering",
+            "tense": "Present",
+            "duty": "reducing form validation errors",
+            "method": "input checks in React and Jest",
+            "result": "fewer validation defects",
+            "metric": "12%"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "12%"
+            },
+            {
+              "kind": "contains",
+              "value": "React and Jest"
+            },
+            {
+              "kind": "contains",
+              "value": "fewer validation defects"
+            },
+            {
+              "kind": "contains",
+              "value": "Impact-first"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "blank-duty-actionable-error",
+          "given": {
+            "role": "Sales",
+            "tense": "Past",
+            "duty": "",
+            "method": "cold outreach"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Enter a duty or task to generate bullets."
+            }
+          ],
+          "expectedState": "error"
+        },
+        {
+          "id": "sample-edit-stale-refresh-pin-ex",
+          "given": {
+            "role": "Sales",
+            "tense": "Past",
+            "duty": "qualifying inbound leads",
+            "method": "cold calls"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Load sample"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "18 per quarter"
+            },
+            {
+              "do": "type",
+              "target": "Duty / task",
+              "text": "reconciling vendor invoices"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-tool-output]",
+              "attr": "data-stale",
+              "equals": "true"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-tool-output]",
+              "attr": "data-stale",
+              "equals": "false"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "vendor invoices"
+            },
+            {
+              "do": "click",
+              "target": "Pin",
+              "nth": [
+                2
+              ]
+            },
+            {
+              "do": "click",
+              "target": "Pin",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-pinned-list] li, [data-pinned-list] [data-pinned-row]",
+              "min": 2
+            },
+            {
+              "do": "download",
+              "target": "Export TXT",
+              "type": "txt"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "全部模板组装、动词选择、编辑、钉选、剪贴板复制与 TXT 生成都在访客当前浏览器内完成；不上传文本、不调用任何远程 AI 或接口、不写入 URL、不用 localStorage 保存履历，关闭或刷新标签页即清空草稿。"
     },
-    "acceptance": [
-      {
-        "id": "metric-exact-three-formats",
-        "given": {
-          "role": "Sales",
-          "tense": "Past",
-          "duty": "qualifying inbound leads",
-          "method": "phone follow-up and CRM notes",
-          "result": "booking product demos",
-          "metric": "18 per quarter"
+    {
+      "id": "action-verb-finder",
+      "title": "Action Verb Finder",
+      "jtbd": "Filter the site's own curated action-verb library by job category and tense and present each verb with a one-tap copy, fully in the visitor's browser.",
+      "inputs": [
+        {
+          "id": "category",
+          "kind": "select",
+          "label": "Filter by category",
+          "required": true,
+          "options": [
+            {
+              "value": "Any category",
+              "label": "Any category"
+            },
+            {
+              "value": "Engineering",
+              "label": "Engineering"
+            },
+            {
+              "value": "Design",
+              "label": "Design"
+            },
+            {
+              "value": "Sales",
+              "label": "Sales"
+            },
+            {
+              "value": "Operations",
+              "label": "Operations"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Impact-first"
-          },
-          {
-            "kind": "contains",
-            "value": "Action-method-result"
-          },
-          {
-            "kind": "contains",
-            "value": "Compact"
-          },
-          {
-            "kind": "contains",
-            "value": "18 per quarter"
-          },
-          {
-            "kind": "contains",
-            "value": "phone follow-up and CRM notes"
-          },
-          {
-            "kind": "contains",
-            "value": "booking product demos"
-          }
-        ]
+        {
+          "id": "tense",
+          "kind": "select",
+          "label": "Tense",
+          "required": true,
+          "options": [
+            {
+              "value": "Past",
+              "label": "Past"
+            },
+            {
+              "value": "Present",
+              "label": "Present"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Filtered action verbs with one-tap copy",
+        "description": "结果容器为 [data-verb-results]，内嵌一份本地 curated 动词表：Sales 至少含 Past {Prospected, Qualified, Negotiated, Upsold, Retained} 与 Present {Prospect, Qualify, Negotiate, Upsell, Retain}；Engineering 至少含 Past {Enginee"
       },
-      {
-        "id": "blank-metric-natural-close",
-        "given": {
-          "role": "Other",
-          "tense": "Past",
-          "duty": "handling billing questions",
-          "method": "Zendesk macros and escalation guidelines"
+      "acceptance": [
+        {
+          "id": "sales-past-filter",
+          "given": {
+            "category": "Sales",
+            "tense": "Past"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Upsold"
+            },
+            {
+              "kind": "contains",
+              "value": "Negotiated"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Upsell"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Zendesk macros and escalation guidelines"
+        {
+          "id": "sales-present-filter",
+          "given": {
+            "category": "Sales",
+            "tense": "Present"
           },
-          {
-            "kind": "contains",
-            "value": "billing questions"
-          },
-          {
-            "kind": "contains",
-            "value": "Compact"
-          },
-          {
-            "kind": "not-contains",
-            "value": "%"
-          },
-          {
-            "kind": "not-contains",
-            "value": "$"
-          }
-        ]
-      },
-      {
-        "id": "present-tense-tools-and-percent",
-        "given": {
-          "role": "Engineering",
-          "tense": "Present",
-          "duty": "reducing form validation errors",
-          "method": "input checks in React and Jest",
-          "result": "fewer validation defects",
-          "metric": "12%"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Upsell"
+            },
+            {
+              "kind": "contains",
+              "value": "Negotiate"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Upsold"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "12%"
+        {
+          "id": "engineering-category-isolation",
+          "given": {
+            "category": "Engineering",
+            "tense": "Present"
           },
-          {
-            "kind": "contains",
-            "value": "React and Jest"
-          },
-          {
-            "kind": "contains",
-            "value": "fewer validation defects"
-          },
-          {
-            "kind": "contains",
-            "value": "Impact-first"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "blank-duty-actionable-error",
-        "given": {
-          "role": "Sales",
-          "tense": "Past",
-          "duty": "",
-          "method": "cold outreach"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Refactor"
+            },
+            {
+              "kind": "contains",
+              "value": "Migrate"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Upsell"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Streamline"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Enter a duty or task to generate bullets."
-          }
-        ],
-        "expectedState": "error"
-      },
-      {
-        "id": "sample-edit-stale-refresh-pin-ex",
-        "given": {
-          "role": "Sales",
-          "tense": "Past",
-          "duty": "qualifying inbound leads",
-          "method": "cold calls"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "Load sample"
+        {
+          "id": "one-tap-copy-feedback",
+          "given": {
+            "category": "Operations",
+            "tense": "Past"
           },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "18 per quarter"
-          },
-          {
-            "do": "type",
-            "target": "Duty / task",
-            "text": "reconciling vendor invoices"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-tool-output]",
-            "attr": "data-stale",
-            "equals": "true"
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-tool-output]",
-            "attr": "data-stale",
-            "equals": "false"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "vendor invoices"
-          },
-          {
-            "do": "click",
-            "target": "Pin",
-            "nth": [
-              2
-            ]
-          },
-          {
-            "do": "click",
-            "target": "Pin",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-pinned-list] li, [data-pinned-list] [data-pinned-row]",
-            "min": 2
-          },
-          {
-            "do": "download",
-            "target": "Export TXT",
-            "type": "txt"
-          }
-        ]
-      }
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-verb-copy]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-verb-copy][data-copied=\"true\"]",
+              "contains": "Copied"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "动词库随页面打包在本地，筛选与剪贴板写入全部在访客浏览器中执行，不上传任何选择或剪贴板内容。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn the visitor's role, duty, method and optional result and metric into three distinct resume bullets — impact-first, action-method-result and compact — preserving all facts verbatim and inventing nothing, in the browser.",
+      "Filter the site's own curated action-verb library by job category and tense and present each verb with a one-tap copy, fully in the visitor's browser."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "全部模板组装、动词选择、编辑、钉选、剪贴板复制与 TXT 生成都在访客当前浏览器内完成；不上传文本、不调用任何远程 AI 或接口、不写入 URL、不用 localStorage 保存履历，关闭或刷新标签页即清空草稿。"
+    "requiresAuth": false,
+    "requiresBilling": false
   },
-  {
-    "id": "action-verb-finder",
-    "title": "Action Verb Finder",
-    "jtbd": "Filter the site's own curated action-verb library by job category and tense and present each verb with a one-tap copy, fully in the visitor's browser.",
-    "inputs": [
-      {
-        "id": "category",
-        "kind": "select",
-        "label": "Filter by category",
-        "required": true,
-        "options": [
-          {
-            "value": "Any category",
-            "label": "Any category"
-          },
-          {
-            "value": "Engineering",
-            "label": "Engineering"
-          },
-          {
-            "value": "Design",
-            "label": "Design"
-          },
-          {
-            "value": "Sales",
-            "label": "Sales"
-          },
-          {
-            "value": "Operations",
-            "label": "Operations"
-          }
-        ]
-      },
-      {
-        "id": "tense",
-        "kind": "select",
-        "label": "Tense",
-        "required": true,
-        "options": [
-          {
-            "value": "Past",
-            "label": "Past"
-          },
-          {
-            "value": "Present",
-            "label": "Present"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Filtered action verbs with one-tap copy",
-      "description": "结果容器为 [data-verb-results]，内嵌一份本地 curated 动词表：Sales 至少含 Past {Prospected, Qualified, Negotiated, Upsold, Retained} 与 Present {Prospect, Qualify, Negotiate, Upsell, Retain}；Engineering 至少含 Past {Enginee"
-    },
-    "acceptance": [
-      {
-        "id": "sales-past-filter",
-        "given": {
-          "category": "Sales",
-          "tense": "Past"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Upsold"
-          },
-          {
-            "kind": "contains",
-            "value": "Negotiated"
-          },
-          {
-            "kind": "not-contains",
-            "value": "Upsell"
-          }
-        ]
-      },
-      {
-        "id": "sales-present-filter",
-        "given": {
-          "category": "Sales",
-          "tense": "Present"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Upsell"
-          },
-          {
-            "kind": "contains",
-            "value": "Negotiate"
-          },
-          {
-            "kind": "not-contains",
-            "value": "Upsold"
-          }
-        ]
-      },
-      {
-        "id": "engineering-category-isolation",
-        "given": {
-          "category": "Engineering",
-          "tense": "Present"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Refactor"
-          },
-          {
-            "kind": "contains",
-            "value": "Migrate"
-          },
-          {
-            "kind": "not-contains",
-            "value": "Upsell"
-          },
-          {
-            "kind": "not-contains",
-            "value": "Streamline"
-          }
-        ]
-      },
-      {
-        "id": "one-tap-copy-feedback",
-        "given": {
-          "category": "Operations",
-          "tense": "Past"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-verb-copy]",
-            "nth": [
-              0
-            ]
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-verb-copy][data-copied=\"true\"]",
-            "contains": "Copied"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "动词库随页面打包在本地，筛选与剪贴板写入全部在访客浏览器中执行，不上传任何选择或剪贴板内容。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn the visitor's role, duty, method and optional result and metric into three distinct resume bullets — impact-first, action-method-result and compact — preserving all facts verbatim and inventing nothing, in the browser.","Filter the site's own curated action-verb library by job category and tense and present each verb with a one-tap copy, fully in the visitor's browser."],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "646360f2a4aed7ebe82b4aa9fcadef57e9b27e91aba5d1f059d0ea769b17f737",
   "assetPlan": [
-  {
-    "path": "/images/entities/sjsu-before-after-customer-service.svg",
-    "subject": "Responsible for customer service.",
-    "purpose": "",
-    "alt": "Responsible for customer service.",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "sjsu-before-after-customer-service",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/sjsu-before-after-student-event.svg",
-    "subject": "Helped plan student event.",
-    "purpose": "",
-    "alt": "Helped plan student event.",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "sjsu-before-after-student-event",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/sjsu-before-after-class-project.svg",
-    "subject": "Worked on a class project.",
-    "purpose": "",
-    "alt": "Worked on a class project.",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "sjsu-before-after-class-project",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/sjsu-before-after-customer-service.svg",
+      "subject": "Responsible for customer service.",
+      "purpose": "",
+      "alt": "Responsible for customer service.",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "sjsu-before-after-customer-service",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/sjsu-before-after-student-event.svg",
+      "subject": "Helped plan student event.",
+      "purpose": "",
+      "alt": "Helped plan student event.",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "sjsu-before-after-student-event",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/sjsu-before-after-class-project.svg",
+      "subject": "Worked on a class project.",
+      "purpose": "",
+      "alt": "Worked on a class project.",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "sjsu-before-after-class-project",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#f7f3ea;--surface:#fffdf9;--surface-alt:#ece6da;--text:#1e2547;--accent:#e85a1c;--on-accent:#10152b;--line:#c9c2b4;--field-edge:#646b85;--muted:#4c536e;--radius:16px;--font-display:'Archivo',system-ui,sans-serif;--font-body:'Public Sans',system-ui,sans-serif;--ease-out:cubic-bezier(0.2,0,0,1)}\nhtml{background:var(--background);color:var(--text);font-family:var(--font-body);-webkit-font-smoothing:antialiased}\nbody{background:var(--background);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.6}\nh1,h2,h3{font-family:var(--font-display);color:var(--text);letter-spacing:-0.015em;text-wrap:balance}\np{text-wrap:pretty}\na{color:inherit;text-decoration-color:var(--accent);text-underline-offset:0.18em}\na:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--text);outline-offset:2px}\n.ss-header{background:var(--background);color:var(--text)}\n.ss-hero{background:var(--background)}\n.ss-hero-head h1{font-weight:650;letter-spacing:-0.02em;color:var(--text)}\n.ss-tool,.tool-frame{background:var(--surface);color:var(--text);border:2px solid var(--line);border-top:4px solid var(--accent);border-radius:16px;box-shadow:none}\n.ss-field-label,.field-label{font-family:var(--font-body);font-weight:600;color:var(--text);letter-spacing:0;text-transform:none}\ninput,select,textarea,.ss-field input,.ss-field select,.ss-field textarea{font-family:var(--font-body);font-size:16px;color:var(--text);background-color:#fffdf9;border:2px solid var(--field-edge);border-radius:9px;box-shadow:none}\nselect{appearance:none;background-image:none}\ninput:hover,select:hover,textarea:hover{border-color:var(--text)}\ninput:focus,select:focus,textarea:focus{border-color:var(--text);background-color:#fffdf9}\ninput::placeholder,textarea::placeholder{color:#5d637c}\n.ss-primary,button.ss-primary{font-family:var(--font-body);font-weight:600;letter-spacing:0;background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:9px;box-shadow:none;text-transform:none;transition:background-color 160ms var(--ease-out),border-color 160ms var(--ease-out),transform 120ms var(--ease-out)}\n.ss-primary:hover,button.ss-primary:hover{background:#f4773f;border-color:#f4773f;color:var(--on-accent)}\n.ss-primary:active,button.ss-primary:active{background:#df5414;border-color:#df5414;transform:translateY(1px)}\n.ss-primary[aria-disabled='true'],button.ss-primary[aria-disabled='true'],.ss-primary:disabled{background:#f6c7ae;border-color:#f6c7ae;color:#4a2b1d}\n.ss-secondary,button.ss-secondary{font-family:var(--font-body);font-weight:600;background:var(--surface);color:var(--text);border:2px solid var(--text);border-radius:9px;box-shadow:none;transition:background-color 150ms var(--ease-out)}\n.ss-secondary:hover,button.ss-secondary:hover{background:var(--surface-alt);color:var(--text)}\n.ss-secondary[aria-disabled='true']{background:#f2ede3;border-color:#8b90a4;color:#5d637c}\n.quiet-link,button.quiet-link{background:transparent;color:var(--text);border:0;border-radius:6px;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;font-weight:500;box-shadow:none}\n.bullet-card{background:#fffdf9;border:0;border-radius:12px;box-shadow:none}\n.bullet-seed{display:inline-block;width:8px;height:8px;background:var(--accent);border-radius:1px;flex:none}\n.bullet-card[data-pinned='true'] .bullet-seed{background:var(--text);outline:2px solid var(--accent)}\n.bullet-format{font-family:var(--font-display);font-weight:700;color:var(--text)}\n.bullet-draft{background:#f7f3ea;border:2px solid transparent;color:var(--text)}\n.bullet-draft:hover{border-color:#8b90a4}\n.bullet-draft:focus{border-color:var(--text);background:#fffdf9}\n[data-tool-output][data-stale='true'] .bullet-card{opacity:0.62}\n.status-line{color:var(--muted);font-size:14px}\n.status-line[data-tone='success']{color:#1d5b3f;font-weight:600}\n.status-line[data-tone='error']{color:#9b2c17;font-weight:600}\n.tone-step{background:var(--surface-alt);border-radius:16px}\n.closing-band{background:var(--text);color:#fffdf9;border-radius:16px}\n.closing-band a{color:#ff8a52;text-decoration-color:#ff8a52;font-weight:600}\n.ss-footer,.site-footer{background:var(--text);color:#f7f3ea}\n.site-footer a{color:#f7f3ea}\n.verb-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);border-radius:9px}\n.verb-word{font-family:var(--font-display);font-weight:600;color:var(--text)}\n[data-verb-copy]{background:var(--surface);color:var(--text);border:2px solid var(--field-edge);border-radius:9px;font-weight:600}\n[data-verb-copy]:hover{background:var(--surface-alt);border-color:var(--text)}\n[data-verb-copy][data-copied='true']{background:#dcefe4;border-color:#1d5b3f;color:#14452e}\n@keyframes bullet-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}\n.result-enter{animation:bullet-in 240ms var(--ease-out) both}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.001ms!important;animation-iteration-count:1!important;transition-duration:0.001ms!important;scroll-behavior:auto!important}.result-enter{animation:none;opacity:1;transform:none}}\n@media print{.ss-header,.ss-footer,.closing-band,button,.quiet-link{display:none!important}body{background:#fff;color:#000}.bullet-card,[data-pinned-row]{border:0;background:#fff;color:#000}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "resume-bullet-generator",
-    "action-verb-finder"
+    "executableCapabilityIds": [
+      "resume-bullet-generator",
+      "action-verb-finder"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Bullet Generator",
-        "href": "/"
-      },
-      {
-        "label": "Action Verbs",
-        "href": "/action-verbs/"
-      },
-      {
-        "label": "How It Works",
-        "href": "/methodology/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Bullet Generator",
+          "href": "/"
+        },
+        {
+          "label": "Action Verbs",
+          "href": "/action-verbs/"
+        },
+        {
+          "label": "How It Works",
+          "href": "/methodology/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Independent site run by its owner, not affiliated with, sponsored by, or endorsed by any brand or software named in examples. Drafts stay in your browser; suggestions are editable writing aids, never a guarantee of interviews or employment.",
+  "analyticsTags": {
+    "ga4": "G-TK1FHG736B",
+    "clarity": "100eaqjx4k0",
+    "gtm": "GTM-PHBP95S9",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "resumebulletgenerator.com"
+    }
   }
-],
-  "footerNote": "Independent site run by its owner, not affiliated with, sponsored by, or endorsed by any brand or software named in examples. Drafts stay in your browser; suggestions are editable writing aids, never a guarantee of interviews or employment."
 }
