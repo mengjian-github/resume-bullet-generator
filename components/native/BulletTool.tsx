@@ -67,12 +67,16 @@ function sameInput(a: BulletInput, b: BulletInput): boolean {
 }
 
 export default function BulletTool({ strings }: Props) {
-  const [input, setInput] = useState<BulletInput>(EMPTY);
+  const [input, setInput] = useState<BulletInput>(SAMPLES[0].input);
+  const [samplePristine, setSamplePristine] = useState(true);
   const [state, setState] = useState<State>("idle");
   const [error, setError] = useState<string | null>(null);
-  const [bullets, setBullets] = useState<Bullet[]>([]);
+  const [bullets, setBullets] = useState<Bullet[]>(() => {
+    const outcome = generateBullets(SAMPLES[0].input);
+    return outcome.ok ? outcome.bullets : [];
+  });
   const [pinned, setPinned] = useState<Bullet[]>([]);
-  const [runInput, setRunInput] = useState<BulletInput | null>(null);
+  const [runInput, setRunInput] = useState<BulletInput | null>(SAMPLES[0].input);
   const [copied, setCopied] = useState<string | null>(null);
   const [exported, setExported] = useState(false);
   const resultRef = useRef<HTMLDivElement>(null);
@@ -80,17 +84,26 @@ export default function BulletTool({ strings }: Props) {
 
   useEffect(() => {
     const verb = new URLSearchParams(window.location.search).get("verb");
-    if (verb) setInput((current) => ({ ...current, task: verb }));
+    if (verb) {
+      setInput({ ...EMPTY, task: verb });
+      setSamplePristine(false);
+      setBullets([]);
+      setRunInput(null);
+    }
     return () => {
       if (workTimer.current) clearTimeout(workTimer.current);
     };
   }, []);
 
   const ready = Boolean(input.role.trim() && input.task.trim() && input.method.trim());
-  const stale = state === "result" && runInput !== null && !sameInput(input, runInput);
+  const stale = bullets.length > 0 && runInput !== null && !sameInput(input, runInput);
+  const hasResult = bullets.length > 0;
 
   function set<K extends keyof BulletInput>(key: K, value: BulletInput[K]) {
-    setInput((current) => ({ ...current, [key]: value }));
+    setInput((current) =>
+      samplePristine ? { ...EMPTY, [key]: value } : { ...current, [key]: value },
+    );
+    if (samplePristine) setSamplePristine(false);
     setError(null);
     setExported(false);
   }
@@ -118,7 +131,7 @@ export default function BulletTool({ strings }: Props) {
         setState("error");
         setError(strings.errorMissing);
       }
-    }, 280);
+    }, 0);
   }
 
   function generate() {
@@ -173,6 +186,7 @@ export default function BulletTool({ strings }: Props) {
 
   function clearAll() {
     setInput(EMPTY);
+    setSamplePristine(false);
     setBullets([]);
     setPinned([]);
     setRunInput(null);
@@ -193,11 +207,16 @@ export default function BulletTool({ strings }: Props) {
       aria-label={strings.toolAriaLabel}
       className="rbg-tool"
     >
-      <div className="rbg-workbench">
+      <div className={hasResult ? "rbg-workbench rbg-has-result" : "rbg-workbench"}>
         <div className="rbg-tool-fields">
+          {samplePristine ? (
+            <p className="rbg-sample-note" data-sample-note>
+              {strings.samplePrefillNote}
+            </p>
+          ) : null}
           <div className="rbg-field">
             <label htmlFor="rbg-role">
-              {strings.fieldRole} <span className="rbg-field-hint">{strings.required}</span>
+              {strings.fieldRole} <span className="rbg-field-required">{strings.required}</span>
             </label>
             <input
               id="rbg-role"
@@ -210,7 +229,7 @@ export default function BulletTool({ strings }: Props) {
           </div>
           <div className="rbg-field">
             <label htmlFor="rbg-task">
-              {strings.fieldTask} <span className="rbg-field-hint">{strings.required}</span>
+              {strings.fieldTask} <span className="rbg-field-required">{strings.required}</span>
             </label>
             <input
               id="rbg-task"
@@ -224,7 +243,7 @@ export default function BulletTool({ strings }: Props) {
           </div>
           <div className="rbg-field">
             <label htmlFor="rbg-method">
-              {strings.fieldMethod} <span className="rbg-field-hint">{strings.required}</span>
+              {strings.fieldMethod} <span className="rbg-field-required">{strings.required}</span>
             </label>
             <input
               id="rbg-method"
@@ -284,7 +303,7 @@ export default function BulletTool({ strings }: Props) {
               {primaryLabel}
             </button>
             <button type="button" className="rbg-secondary" onClick={clearAll}>
-              {strings.clear}
+              {samplePristine ? strings.clearSample : strings.clear}
             </button>
           </div>
           <div className="rbg-samples">
@@ -297,6 +316,7 @@ export default function BulletTool({ strings }: Props) {
                 data-shipsite-sample={sample.id}
                 onClick={() => {
                   setInput(sample.input);
+                  setSamplePristine(true);
                   run(sample.input);
                 }}
               >
@@ -304,28 +324,25 @@ export default function BulletTool({ strings }: Props) {
               </button>
             ))}
           </div>
-          {state === "working" ? (
-            <div className="rbg-progress" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={60} aria-label={strings.working}>
-              <div className="rbg-progress-bar">
-                <div className="rbg-progress-fill" style={{ width: "60%" }} />
-              </div>
-            </div>
-          ) : null}
           {error ? (
             <p className="rbg-error" role="alert" data-error="blank_required">
               {error}
             </p>
           ) : null}
+          {!hasResult && state === "idle" ? (
+            <p className="rbg-tool-note">{strings.emptyResult}</p>
+          ) : null}
         </div>
 
+        {hasResult ? (
         <div className="rbg-sheet" ref={resultRef}>
-          {state === "result" && bullets.length > 0 ? (
+          {bullets.length > 0 ? (
             <div className="rbg-results" data-tool-output="bullets" aria-live="polite">
               <div className="rbg-status-strip">
                 <p className="rbg-results-heading">{strings.resultHeading}</p>
                 {stale ? <p className="rbg-stale-note">{strings.staleNote}</p> : null}
               </div>
-              <ul className="rbg-bullet-list">
+              <ul className={stale ? "rbg-bullet-list rbg-stale" : "rbg-bullet-list"}>
                 {bullets.map((bullet, index) => {
                   const verb = bullet.text.split(" ")[0];
                   const rest = bullet.text.slice(verb.length);
@@ -340,10 +357,10 @@ export default function BulletTool({ strings }: Props) {
                         </p>
                         <span className="rbg-bullet-format">{bullet.format}</span>
                         <div className="rbg-bullet-actions">
-                          <button type="button" className="rbg-mini" data-pin={index} onClick={() => pin(bullet)} disabled={isPinned}>
+                          <button type="button" className="rbg-mini" data-pin={index} aria-pressed={isPinned} onClick={() => (isPinned ? unpin(bullet.text) : pin(bullet))} disabled={stale}>
                             {isPinned ? strings.pinned : strings.pin}
                           </button>
-                          <button type="button" className="rbg-mini" data-copy={index} onClick={() => void copyText(`bullet-${index}`, bullet.text)}>
+                          <button type="button" className="rbg-mini" data-copy={index} disabled={stale} onClick={() => void copyText(`bullet-${index}`, bullet.text)}>
                             {copied === `bullet-${index}` ? strings.copied : strings.copy}
                           </button>
                           <button type="button" className="rbg-mini" data-delete={index} onClick={() => removeBullet(index)}>
@@ -376,17 +393,21 @@ export default function BulletTool({ strings }: Props) {
                 </div>
               ) : null}
               <div className="rbg-sheet-actions">
-                <button type="button" className="rbg-mini" data-copy-all onClick={() => void copyText("all", (pinned.length > 0 ? pinned : bullets).map((b) => b.text).join("\n"))}>
+                <button type="button" className="rbg-mini" data-copy-all disabled={stale} onClick={() => void copyText("all", (pinned.length > 0 ? pinned : bullets).map((b) => b.text).join("\n"))}>
                   {copied === "all" ? strings.copied : strings.copyAll}
                 </button>
-                <button type="button" className="rbg-mini" data-export-txt onClick={exportTxt}>
+                <button type="button" className="rbg-mini" data-export-txt disabled={stale} onClick={exportTxt}>
                   {strings.exportTxt}
+                </button>
+                <button type="button" className="rbg-mini" data-print disabled={stale} onClick={() => window.print()}>
+                  {strings.print}
                 </button>
               </div>
               {exported ? <p className="rbg-status-note">{strings.exported.replace("{file}", "resume-bullets.txt")}</p> : null}
             </div>
           ) : null}
         </div>
+        ) : null}
       </div>
     </div>
   );
