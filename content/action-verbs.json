@@ -1,248 +1,440 @@
 {
-  "title": "Action Verbs for Resume – Resume Bullet Generator",
-  "description": "Find action verbs for resume bullets by job category and tense. Copy strong verbs in one tap, see honest examples, and turn a verb into a bullet for free.",
-  "h1": "Action Verbs for Resumes",
-  "heroText": "Filter 42 entries by job category and tense. Choose action verbs for resume bullets by asking what changed hands when you finished your part of the work. Copy a verb, then add the task it describes.",
+  "title": "Action Verbs for Resume — Filter by Role and Outcome",
+  "description": "Find resume action verbs by role and outcome, see how each builds a bullet with your method and result, then generate 3 bullets in your browser. No sign-up.",
+  "h1": "Action Verbs for Resume",
+  "heroText": "Filter the list below by job category and by tense, then copy the verb that matches what you actually did. The list is free and needs no sign-up: it is a small curated library of strong openers, filtered and copied in your browser, with no editing by an AI and nothing to sign in for. Each verb is paired with an outcome so you pick it by what the work produced, not by how it sounds. If the duty is already clear in your head and only the opening word is weak, this is where you fix it — then take the chosen verb into the guide on [how to write resume bullets](/how-to-write-resume-bullets/) before you run it through the [free resume bullet generator](/).",
   "ctas": [
     {
-      "label": "Turn a verb into resume bullets",
+      "label": "Try the resume bullet generator",
       "href": "/",
-      "primary": true
-    },
-    {
-      "label": "Read the method behind the bullets",
-      "href": "/methodology/",
-      "primary": false
+      "primary": true,
+      "action": "link"
     }
   ],
   "sections": [
     {
-      "id": "verb-categories",
-      "title": "Choose a group by the work you did",
-      "body": "The finder has four categories. They describe kinds of work, so you can look beyond your formal job title. An engineer who ran a user session might find Facilitated under Design. A sales assistant who kept a schedule could use Scheduled from Operations. If you are comparing action verbs for resume drafts in several fields, begin with Any category and read the words next to one another.",
-      "steps": [
+      "id": "answered-summary",
+      "title": "What this verb filter does",
+      "body": "Action verbs for resume writing are worth having only when you can find the one that fits your duty in seconds. This page sorts a curated list by job category and by tense, so you stop scrolling a static wall of five hundred words that includes verbs you will never use, and every entry is paired with the outcome it usually produces. Copy any verb with one tap, then edit the sentence around it. Nothing you type is uploaded, and the [privacy policy](/privacy/) says so in full.",
+      "items": [
         {
-          "title": "Engineering",
-          "body": "Look at Built, Tested and Deployed. All three could describe a contribution to one product release. If you wrote the tests and another person shipped the change, “Tested the checkout form with missing address fields” gives a clear account of your work. “Deployed checkout” would invite a different set of interview questions. The twelve Engineering entries let you make that distinction before adding an outcome."
+          "title": "Pick a job category",
+          "body": "Thirteen categories cover the contributions most resumes describe, from building something new to preventing harm. Choose by the result the work produced, not by the one that sounds strongest, and read all five verbs in the row before you settle on one."
         },
         {
-          "title": "Design",
-          "body": "The ten entries range from mapping a problem to presenting a solution. “Mapped the steps a member takes to change an address” describes an investigation. “Prototyped a shorter address form” implies a proposed change that someone could try. “Tested the address form with new members” suggests that a test took place. Choose the stage you actually completed."
+          "title": "Pick a tense",
+          "body": "Choose present tense for the job you hold now and past tense for every role that has ended. Both forms sit in the same row so you can compare them side by side. A leadership word that reads stiff in the present often reads plain in the past, so look at the pair before you pick."
         },
+        {
+          "title": "Copy the verb",
+          "body": "One tap copies the verb on its own, with no punctuation and no sentence around it. Paste it at the start of your bullet and write the method after it, then add the result if the work produced one you can quote."
+        },
+        {
+          "title": "Take it to the generator",
+          "body": "When you want the whole bullet rather than the opening word, carry your role, duty and method into the generator and get three finished lines back. The [three-bullet engine is described in the methodology](/methodology/) if you want to know what it does with your facts, and the [free resume bullet generator](/) takes the chosen verb straight through."
+        }
+      ]
+    },
+    {
+      "id": "verb-finder",
+      "title": "How the finder narrows the list",
+      "body": "The finder reads two choices, a job category and a tense, and returns only the verbs from the site's own library that match both. It filters a fixed local list, so it never invents a verb you did not see, never asks for your email, and never rewrites your sentence. What it returns is a set of openers; the sentence that follows the opener stays yours.",
+      "items": [
+        {
+          "title": "It reads a category",
+          "body": "The category already implies the outcome, so the verbs it returns all point the same direction. A sales contribution and a reliability fix will never appear in the same result, and an action verbs for resume search that starts from the outcome lands closer to the right word than one that starts from a job title."
+        },
+        {
+          "title": "It reads a tense",
+          "body": "The present form is used for work that is still happening, the past form for work that ended. Switching tense changes every verb in the result, so check which job you are writing about first. Tense is the one axis an action verbs for resume entry always carries, and the only one that changes the word you copy so the timeline reads right."
+        }
+      ]
+    },
+    {
+      "id": "verbs-by-category",
+      "title": "Verbs by outcome",
+      "body": "Strong resume openers usually name a kind of contribution rather than a job title. The table below groups the library by that outcome, with the present form for current work and the past form for roles that ended. Pick the row that matches what the work produced, then read across for the verb you can defend in an interview.",
+      "table": {
+        "caption": "Curated action verbs by outcome, present and past form",
+        "columns": [
+          "Outcome",
+          "Present tense",
+          "Past tense"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Built something from nothing",
+              "Build, Design, Create, Launch, Prototype, Establish",
+              "Built, Designed, Created, Launched, Prototyped, Established"
+            ]
+          },
+          {
+            "cells": [
+              "Improved a process",
+              "Streamline, Simplify, Redesign, Automate, Standardise",
+              "Streamlined, Simplified, Redesigned, Automated, Standardised"
+            ]
+          },
+          {
+            "cells": [
+              "Grew numbers",
+              "Increase, Grow, Raise, Convert, Expand",
+              "Increased, Grew, Raised, Converted, Expanded"
+            ]
+          },
+          {
+            "cells": [
+              "Led other people",
+              "Lead, Direct, Coordinate, Manage, Mentor",
+              "Led, Directed, Coordinated, Managed, Mentored"
+            ]
+          },
+          {
+            "cells": [
+              "Solved a problem",
+              "Diagnose, Resolve, Troubleshoot, Fix, Eliminate",
+              "Diagnosed, Resolved, Troubleshot, Fixed, Eliminated"
+            ]
+          },
+          {
+            "cells": [
+              "Explained and advised",
+              "Advise, Brief, Coach, Consult, Present",
+              "Advised, Briefed, Coached, Consulted, Presented"
+            ]
+          },
+          {
+            "cells": [
+              "Analysed and researched",
+              "Analyse, Research, Evaluate, Model, Forecast",
+              "Analysed, Researched, Evaluated, Modelled, Forecast"
+            ]
+          },
+          {
+            "cells": [
+              "Ran and owned operations",
+              "Run, Maintain, Schedule, Monitor, Oversee",
+              "Ran, Maintained, Scheduled, Monitored, Oversaw"
+            ]
+          },
+          {
+            "cells": [
+              "Supported customers or teams",
+              "Support, Assist, Onboard, Train, Respond",
+              "Supported, Assisted, Onboarded, Trained, Responded"
+            ]
+          },
+          {
+            "cells": [
+              "Sold and persuaded",
+              "Sell, Pitch, Negotiate, Close, Prospect",
+              "Sold, Pitched, Negotiated, Closed, Prospected"
+            ]
+          },
+          {
+            "cells": [
+              "Wrote and produced",
+              "Write, Draft, Edit, Publish, Document",
+              "Wrote, Drafted, Edited, Published, Documented"
+            ]
+          },
+          {
+            "cells": [
+              "Tracked and reported",
+              "Track, Report, Audit, Reconcile, Maintain",
+              "Tracked, Reported, Audited, Reconciled, Maintained"
+            ]
+          },
+          {
+            "cells": [
+              "Prevented or reduced harm",
+              "Prevent, Reduce, Safeguard, Verify, Inspect",
+              "Prevented, Reduced, Safeguarded, Verified, Inspected"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      },
+      "items": [
+        {
+          "title": "Ask a colleague to test the verb",
+          "body": "Read the row of five to the person who sat beside you and ask which word they would use for what you did. They will pick one and laugh at another; that choice is usually the right verb, and the laugh tells you which overstates."
+        }
+      ]
+    },
+    {
+      "id": "verbs-by-role",
+      "title": "Verbs by role and duty",
+      "body": "A category tells you the kind of outcome; a role tells you the kind of duty that usually produces it. Sales, customer service and software engineering are the three roles people search for most, and each list holds the openers that match the work that role actually does day to day.",
+      "items": [
         {
           "title": "Sales",
-          "body": "A prospective customer can pass through several hands. Prospected, Qualified, Demoed and Closed name distinct actions. For someone who established that a request met the eligibility criteria and handed it on, “Qualified inbound requests using the account checklist” says what the person contributed without taking credit for a later sale. There are ten entries in this filter."
+          "body": "Name the money or the relationship. Sell, close, pitch and negotiate fit quota work; grow, convert, raise and secure fit pipeline work. For account help use advise, retain and renew rather than support, and put the number you are allowed to claim in the result slot."
         },
         {
-          "title": "Operations",
-          "body": "Use the ten Operations entries to distinguish keeping a record from checking it or coordinating a response. Tracked fits an order log that you kept up to date. Reconciled fits comparing two sets of records and dealing with differences. Coordinated can describe bringing the warehouse and customer service teams together to arrange a replacement."
+          "title": "Customer service",
+          "body": "Resolve, de-escalate, assist, onboard and troubleshoot describe the work better than helped or handled. For repeat issues add diagnose and fix; for training add coach and train. Pair the verb with the channel, phone or ticket queue, and the outcome you saw."
         },
         {
-          "title": "Look outside the list",
-          "body": "The 42 entries include Tested in both Engineering and Design. A category shows one context for a word. It cannot cover every job or every useful verb. If you taught a class, translated a handbook or repaired a bicycle, the everyday verb may already be the best one. Keep it even if it does not appear in a filter."
+          "title": "Software engineering",
+          "body": "Build, ship, debug, refactor, automate and deploy say what the code did. For testing use test and validate; for performance use optimise and reduce; for reliability use monitor and restore. Put the stack or the system in the method slot so the reader knows what you worked on."
+        },
+        {
+          "title": "Roles the list also covers",
+          "body": "The same idea works for other roles: a teacher design and explain, a nurse assess and monitor, an analyst model and report. Start from the outcome row, then pick the verb that sounds like your own team's language. Every action verbs for resume list is organized by something; ours is organized by the outcome the role produced."
+        },
+        {
+          "title": "The task a resume bullet is not",
+          "body": "A resume bullet point is one completed unit of work, not a job description sentence. A role list reads like a duty that anyone in the role could claim; a bullet names what you as one person did, how, and what followed. When the phrase you drafted fits a colleague without change, the verb has not been chosen yet; the outcome rows are where that fix happens."
+        },
+        {
+          "title": "Pick the duty by what changed, not by title",
+          "body": "Two people with the same job title can sit in different rows. The one who rebuilt the onboarding flow belongs with built something from nothing; the one who trimmed its steps belongs with improved a process. Read your last month of work and ask which single thing is different now than it was before you started."
+        },
+        {
+          "title": "Never borrow another role's word",
+          "body": "A sales opener like close does not belong on a support line, and leading others does not describe the engineer who coordinated two teams for a release. Borrowing a stronger word from a neighbouring role is the fastest way to lose the interview question that follows it."
+        },
+        {
+          "title": "Start from the role you held, not the one you want",
+          "body": "Pick the row for the job on the page, because that is the work a reference will confirm. The stronger verbs on any list are not worth a sentence that falls apart in the first minute of a phone screen."
         }
       ]
     },
     {
-      "id": "how-to-choose-verbs",
-      "title": "A test for two verbs that both sound plausible",
-      "body": "When choosing action verbs for resume experience sections, read each proposed sentence as a reference check. What would a colleague need to have seen in order to confirm it? A small word change can imply ownership of a budget, a decision or an outcome that belonged to someone else.",
+      "id": "verb-to-bullet-examples",
+      "title": "From verb to bullet",
+      "body": "A verb on its own is not a resume bullet point. The line reads thin until it carries a method and, where you have one, a measurable result, ordered so the impact lands first, with the method and the number after it. These rows show the same duty before and after a chosen verb is put to work, and the compact version of one line sits in the last column. The steps below then rebuild a single verb from the filter into a finished line, in the order the reader scans it.",
+      "table": {
+        "caption": "Before and after: a chosen verb turned into a full bullet",
+        "columns": [
+          "Thin line",
+          "Bullet built from the verb"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "\"Responsible for customer issues.\"",
+              "\"Resolved 40 customer issues a week by routing tickets through a shared triage board.\""
+            ]
+          },
+          {
+            "cells": [
+              "\"Worked on the checkout page.\"",
+              "\"Reduced checkout errors by rewriting the payment form and adding field-level validation.\""
+            ]
+          },
+          {
+            "cells": [
+              "\"Helped with sales calls.\"",
+              "\"Converted 18 of 60 inbound calls by qualifying leads against a two-question script.\""
+            ]
+          },
+          {
+            "cells": [
+              "\"Did reports for the team.\"",
+              "\"Automated the weekly report, cutting a two-hour manual pull to one refresh.\""
+            ]
+          },
+          {
+            "cells": [
+              "\"Hired a new front desk team.\"",
+              "\"Trained three new front desk hires by writing a two-page checklist for the morning intake.\""
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      },
       "steps": [
         {
-          "title": "Name the action before the outcome",
-          "body": "Write one plain sentence about a normal working day. If it starts with “I checked incoming purchase orders against warehouse receipts,” the action is checking. You can use “Checked purchase orders against warehouse receipts” immediately. Use Reconciled if you also investigated discrepancies and made sure the two records agreed."
+          "title": "Start with the verb",
+          "body": "Open with the verb from the filter, in the tense that matches the job. This is the word the reader will scan first, so it goes at the front."
         },
         {
-          "title": "Listen to the object",
-          "body": "Read the verb and the next few words together. You can build a prototype, facilitate a discussion or present a recommendation. “Facilitated a prototype” leaves the reader to guess whether you made it, arranged a session around it or collected feedback. Choose the nearest concrete object, then add context."
+          "title": "Add the method",
+          "body": "Say how you did it in a few words, the tool, the process or the approach you actually used. The method is what makes the line specific to you rather than to the job description."
         },
         {
-          "title": "Check who held the decision",
-          "body": "A team launched a new booking system. Your assignment was to review reports from the pilot and document repeated problems. “Documented recurring booking errors from the pilot reports” creates a clear interview topic. It also leaves room to explain how another team decided which changes to release."
+          "title": "Add the result",
+          "body": "Put what changed after it, with the number you really have. If you have no metric, stop at the method, and the sentence still stands without an invented figure."
         },
         {
-          "title": "Keep a stronger word only if you can explain it",
-          "body": "Improved and Reduced describe a difference between two states. Write down what you compared and over what period. If the only established fact is that you introduced a checklist, say what the checklist covered. You can still describe its purpose without claiming that it worked."
-        }
-      ]
-    },
-    {
-      "id": "tense-and-consistency",
-      "title": "Switch between past and present",
-      "body": "The tense filter changes the word shown beside each copy button. Try Engineering and compare Built with Build, then look at Shipped and Ship. This is a quick way to check the spelling of action verbs for resume lines that describe a job you still hold. The tense of the surrounding words remains yours to decide.",
-      "steps": [
-        {
-          "title": "Current routine",
-          "body": "Use the base form for a recurring duty. “Build weekly test reports for the release meeting” describes the work as ongoing. You can leave the subject implied in a bullet. Starting with Builds would sound as if a third person were describing you."
+          "title": "Check the facts",
+          "body": "Reread the line and confirm every word is something you did. If the number, the tool or the outcome is not yours, remove it before you send the resume out."
         },
         {
-          "title": "Completed change",
-          "body": "Use past tense for a finished milestone, including one in your current role. “Built a reporting template for release meetings” identifies a deliverable. If you still maintain that template, describe the current routine on a separate line or choose the detail that best matches the opening."
-        },
-        {
-          "title": "A role with both",
-          "body": "Read the first words down the page. Past-tense items should describe finished work and present-tense items should describe current work. A line about a one-time migration may belong above an ongoing maintenance task when the posting specifically asks for migration experience. Keep the dates consistent after moving the lines."
-        }
-      ]
-    },
-    {
-      "id": "from-verb-to-bullet",
-      "title": "Carry one word into a complete example",
-      "body": "Take Coordinated from Operations. On its own it says little. Add a group, a task and the constraint you had to handle. “Coordinated weekend shifts for the campus help desk around exam schedules” describes the work in a single line. When comparing action verbs for resume writing, keep those other details fixed for the first pass. You will see exactly what each verb contributes.",
-      "steps": [
-        {
-          "title": "A change in ownership",
-          "body": "“Scheduled weekend shifts” says that you assigned time slots. “Coordinated weekend shifts” leaves room for gathering availability and resolving conflicts across groups. “Documented weekend shifts” suggests that you recorded the outcome. A reader should be able to infer which part of the rota was yours."
-        },
-        {
-          "title": "A change in evidence",
-          "body": "If the help desk had full coverage during exams and you can confirm it, you could add that outcome. Otherwise the scheduling constraint is useful on its own. It demonstrates the kind of tradeoff you handled and gives you a starting point for an interview story."
-        },
-        {
-          "title": "A change in audience",
-          "body": "A campus employer may understand the name of the rota system. A reader outside the university is more likely to recognize “shared shift calendar.” Keep the specific product name when the job requires that software and you used it. Otherwise put the work first and remove details that need a glossary."
-        }
-      ]
-    },
-    {
-      "id": "swaps-and-editing",
-      "title": "Six common openings worth revisiting",
-      "body": "Look for a repeated duty label in an older document. These swaps show how to choose action verbs for resume revisions while keeping the original level of responsibility. The example sentences are illustrations. Check the action, setting and object against your own experience before using one.",
-      "items": [
-        {
-          "title": "Responsible for records",
-          "body": "“Maintained attendance records for the evening course” describes upkeep. “Audited attendance records against signed registers” adds a check against another source. If all you did was enter the numbers from a register, “Entered attendance from class registers” is the closest description."
-        },
-        {
-          "title": "Helped with a launch",
-          "body": "Work out what reached the launch team because of you. Perhaps you tested the registration page on a phone, illustrated the setup instructions or organized the rehearsal. Each contribution can stand on its own even when someone else managed the overall launch."
-        },
-        {
-          "title": "Worked on reports",
-          "body": "Drafted, reviewed and presented describe different moments. Name the report and who used it. “Presented weekly stock discrepancies to the purchasing team” tells the reader what the discussion concerned. Use that verb only if you were the one who presented the findings."
-        },
-        {
-          "title": "Handled requests",
-          "body": "“Prioritized repair requests by severity” gives a rule you followed. “Scheduled repairs with local contractors” adds a coordination task. “Resolved repair requests” is appropriate only if your role included bringing those requests to a conclusion. Choose the part the next employer needs to understand."
-        },
-        {
-          "title": "Assisted customers",
-          "body": "Think about a particular interaction. Guiding someone through account setup, explaining a return window and arranging an exchange are separate tasks. “Guided new users through account setup during onboarding calls” gives a reader a setting and a clear beginning and end."
-        },
-        {
-          "title": "Did data work",
-          "body": "Cleaning removes errors from a dataset. Analyzing can mean comparing outcomes or finding a pattern. Modeling involves building a representation of a process or relationship. If you cleaned a file for another analyst, describe the duplicates you removed or the columns you standardized."
-        }
-      ]
-    },
-    {
-      "id": "without-role",
-      "title": "What if you have no job title yet?",
-      "items": [
-        {
-          "title": "Describe a class assignment",
-          "body": "Someone who drew a page layout in a design class might choose Sketched, Wireframed or Prototyped. A drawing of a screen and a working model that classmates could navigate are different outputs. Bring the correct one to an interview and make sure it matches the claim."
-        },
-        {
-          "title": "Name an audience",
-          "body": "Instead of claiming to have trained a department, say that you demonstrated the library booking system to new volunteers. You can show the skill of explaining a process without implying that you designed a training program or supervised the people who attended."
+          "title": "Take the whole line to the generator",
+          "body": "Paste the duty and the method into the [free resume bullet generator](/) and get three versions of the line back. The generator keeps your words and your unit, and drops a number you did not give rather than assume one. It is the fastest way to see three whole bullets formed around a verb chosen above."
         }
       ],
-      "body": "Choose the activity closest to a class, volunteer project or student group you worked on. For example, Operations includes Organized and Scheduled. “Organized a campus blood drive” can suggest responsibility for the whole event. “Scheduled volunteer shifts for the campus blood drive” gives a more precise picture if you managed only the timetable."
-    },
-    {
-      "id": "build-and-keep-your-bullets",
-      "title": "Check the copied verb in your own sentence",
-      "body": "Once you have shortlisted action verbs for resume bullets, paste each word beside the task it needs to explain. The copy control transfers one word. On a device that restricts clipboard access, check the pasted text and type the word yourself if necessary. The finder does not send your selection to a resume or save a document for you.",
-      "steps": [
+      "items": [
         {
-          "title": "Draft one line",
-          "body": "Open the [free resume bullet generator on our homepage](/) and type a short duty starting with your chosen action. Set the tense, add your method and include a result only if you can support it. Review the generated wording aloud. A template might change an irregular verb or omit a detail you wanted to keep."
+          "title": "Pick between two verbs for the same outcome",
+          "body": "When two openers both fit, choose by what the line has to prove. Choose the harsher verb only when you can show it, and the softer one when the outcome is stable. Reconcile a messy ledger only if you did; otherwise track the ledger and put the tidy-up in the method."
         },
         {
-          "title": "Select the version you can defend",
-          "body": "Pin an edited line before moving to another task. The pinned list determines the text export when it contains anything. Check that every line belongs to the right role, then remove the drafting labels from the text file. For a longer editing sequence, see [how to write resume bullet points](/how-to-write-resume-bullets/)."
+          "title": "Write the no-metric version",
+          "body": "Leave the metric field empty when you have no number. The sentence ends at the method and still stands: \"Resolved customer issues by routing tickets through a shared triage board.\" It is shorter and has fewer facts to defend, and it reads as a real sentence rather than a template waiting for a percentage."
+        },
+        {
+          "title": "Check the tense against the date beside it",
+          "body": "The year at the left of the entry decides the tense, not how the work feels now. A role that ended in March takes the past form even if the process you built is still running; the work is past, the result is the past form too."
+        },
+        {
+          "title": "Cut the words that hide the verb",
+          "body": "Delete phrases like \"was tasked with\" and \"in charge of\" before the verb. The first word of the line should be the action, because the reader spends a few seconds per line and the opener is all they can scan for."
         }
       ]
     },
     {
-      "id": "last-check",
-      "title": "Read the openings as a group",
+      "id": "what-to-avoid",
+      "title": "What to leave off the page",
+      "body": "Some openers are so common they read as filler, and a few are simply untrue for most people. Avoid them, and check the tense before you copy, because the strongest verb in the wrong tense still reads as careless.",
       "items": [
         {
-          "title": "Repetition that helps",
-          "body": "A candidate for a testing role might keep Tested twice because the two lines show different methods. Compare the device, scenario and evidence each line adds. If those are also the same, combine the lines and use the saved space for a different contribution."
+          "title": "Weak openers",
+          "body": "Responsible for, helped with, assisted in, worked on and duties included say that a job existed, not what you did. Swap them for the verb from the outcome category."
         },
         {
-          "title": "Repetition that hides work",
-          "body": "Perhaps the second test led you to document a recurring defect and present the findings. One of those actions may be more useful to the reader. Compare action verbs for resume sections in their final order and keep the wording that makes that difference easiest to see. The [method and privacy notes](/methodology/) explain the drafting tool. Read the [privacy policy](/privacy/) before using real work examples. If a category is missing, suggest a verb on the [contact page](/contact/) without including private details."
+          "title": "Tense slips",
+          "body": "Use present tense for the job you hold now and past tense for roles that ended. Mixing them inside one role makes the timeline look careless to the reader."
+        },
+        {
+          "title": "Inflated or unused verbs",
+          "body": "Do not copy a verb you cannot defend in an interview, and do not switch between near-synonyms for the same act in one section. Pick one verb and stay with it."
+        },
+        {
+          "title": "Two verbs in one line",
+          "body": "A bullet that opens with two verbs joined together reads like two jobs collapsed into one. Keep one opener and put the second action into the method, where it belongs."
+        },
+        {
+          "title": "The number you cannot source",
+          "body": "Invented numbers are the fastest way to lose a reference, because the person on the phone will ask how you measured it. So is a verb whose result the line then exaggerates. Leave the figure out and the sentence becomes harder to challenge, not weaker."
+        },
+        {
+          "title": "The same verb twice in one job entry",
+          "body": "A reader who meets monitored on the first line and monitored on the third stops telling the duties apart. Read the whole job entry and change any repeat. Monitored the ticket queue; tracked response times. Monitored the ticket queue; audited response times."
+        },
+        {
+          "title": "Verbs that hide the job behind jargon",
+          "body": "Synergised, leveraged and spearheaded say something grand and nothing checkable. A reader from a different field will not picture the work. Most action verbs for resume advice says the same thing: use the plain verb from the row and let the method carry the technical word if the job calls for one."
         }
-      ],
-      "body": "A final pass over the opening words can reveal a missing part of your experience. Suppose three lines start with Tested, Tested and Tested. If the tasks were genuinely different, make the objects distinct before changing any verbs. A usability test, a software test and a rehearsal of a support script each need a different explanation."
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions this page does not answer",
+      "body": "The answers below cover what the sections above do not: tense, counts, rewrites and exports.",
+      "faq_ref": "page"
     }
   ],
   "faq": [
     {
-      "question": "Can I use the same action verb twice on one resume?",
-      "answer": "Yes, though varying repeated openings often makes a short list easier to scan. Never swap a verb just for variety if the substitute changes the claim. Two bullets that both begin with 'Analyzed' are fine when one covers sales forecasting and the other covers call recordings; precision about the work matters more than a thesaurus effect."
+      "question": "Should I use present or past tense on my resume?",
+      "answer": "Use present tense for the job you hold now and past tense for every role that has ended. The filter shows both forms for each category so you can pick the one that matches the job you are writing about. If a single role mixes both tenses, fix it before you send the resume out."
     },
     {
-      "question": "Should a skills section start with action verbs?",
-      "answer": "Usually not. A skills list works better with nouns and tool names a reader can scan quickly, such as SQL, payroll reconciliation, or contract negotiation. Save action verbs for experience bullets, where they have a subject's work behind them and can connect to a task, method, or result instead of sitting as isolated labels."
+      "question": "How many action verbs should one job entry have?",
+      "answer": "Most job entries read best with three to five bullets, and each bullet should open with a different verb. More than that and the verbs start to blur together. The generator gives you three distinct bullets per run, which is a useful target for one duty."
     },
     {
-      "question": "Do strong verbs require a number at the end?",
-      "answer": "No. A metric helps when you have verified one, but an accurate scope, deliverable, or method can carry a bullet on its own. Never estimate a percentage just to give a strong verb a finale. Details like the team size you coordinated, the systems you migrated, or the customer group you supported provide concrete evidence without invented arithmetic."
+      "question": "Can I rewrite a bullet I already wrote?",
+      "answer": "Yes. Paste your existing bullet into the generator and replace only the opening word, or rebuild the whole line from the role, the duty and the method. The copy you already have is a good source for the facts; the verb is the part that usually needs the change."
     },
     {
-      "question": "Can I use a verb from a job posting I have not used before?",
-      "answer": "Only if you genuinely did that action and merely called it something else. Mirror the employer's wording when it truthfully describes your work, because familiar terms help a hiring manager map your experience to the role. If you have never performed the action, leave the verb out and describe the closest real responsibility you did handle."
+      "question": "What if I have no numbers to put in the bullet?",
+      "answer": "Leave the metric field empty. The generator still returns three bullets and keeps your words; it does not invent a number to fill the gap. The worked examples on the home page include no-metric versions so you can see how a bullet reads without a percentage or a count."
     },
     {
-      "question": "Does the verb finder write the full bullet for me?",
-      "answer": "The finder on this page supplies verbs from the curated library with one-tap copy so you can paste them wherever you write. To assemble the verb into complete bullets with your role, duty, method, and optional result, use the generator on our homepage, which produces three distinct phrasings for you to edit and keep."
+      "question": "Why does the list not have five hundred verbs?",
+      "answer": "A short curated list is easier to scan and easier to trust. Every verb here is paired with an outcome and a tense, and several of the pages that rank for this query are static lists of hundreds of words you still have to sort yourself. Copy what fits and leave the rest."
     },
     {
-      "question": "Why do some strong verbs sound wrong on my resume?",
-      "answer": "A verb can be impressive and still be wrong for your scope. 'Engineered' sounds odd for a simple checklist edit, and 'pioneered' overstates a small internal improvement. Scale the word back until a colleague who did the same work would nod at it. Credibility in an interview starts with verbs you can comfortably explain and defend."
+      "question": "Does the list work without an account or an email address?",
+      "answer": "The filter runs entirely in your browser and asks for no sign-up, no account and no email address. Nothing you type into the filter or the generator is uploaded, and the tool has no login gate. The words you copy are your own; the list is here so you do not have to stare at a blank page."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
-        "name": "Resume Bullet Generator",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web browser",
-        "url": "https://resumebulletgenerator.com/action-verbs/",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
+        "@type": "Article",
+        "@id": "https://resumebulletgenerator.com/action-verbs/#article",
+        "headline": "Action Verbs for Resume — Filter by Role and Outcome",
+        "description": "Find resume action verbs by role and outcome, see how each builds a bullet with your method and result, then generate 3 bullets in your browser. No sign-up.",
+        "inLanguage": "en",
+        "mainEntityOfPage": "https://resumebulletgenerator.com/action-verbs/",
+        "author": {
+          "@id": "https://resumebulletgenerator.com/#org"
+        },
+        "publisher": {
+          "@id": "https://resumebulletgenerator.com/#org"
         }
       },
       {
+        "@type": "Organization",
+        "@id": "https://resumebulletgenerator.com/#org",
+        "name": "Resume Bullet Generator",
+        "url": "https://resumebulletgenerator.com/"
+      },
+      {
         "@type": "FAQPage",
+        "@id": "https://resumebulletgenerator.com/action-verbs/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I use the same action verb twice on one resume?",
+            "name": "Should I use present or past tense on my resume?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, though varying repeated openings often makes a short list easier to scan. Never swap a verb just for variety if the substitute changes the claim."
+              "text": "Use present tense for the job you hold now and past tense for every role that has ended. The filter shows both forms for each category so you can pick the one that matches the job you are writing about. If a single role mixes both tenses, fix it before you send the resume out."
             }
           },
           {
             "@type": "Question",
-            "name": "Should a skills section start with action verbs?",
+            "name": "How many action verbs should one job entry have?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Usually not. A skills list works better with nouns and tool names a reader can scan quickly, while action verbs belong in experience bullets."
+              "text": "Most job entries read best with three to five bullets, and each bullet should open with a different verb. More than that and the verbs start to blur together. The generator gives you three distinct bullets per run, which is a useful target for one duty."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I rewrite a bullet I already wrote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Paste your existing bullet into the generator and replace only the opening word, or rebuild the whole line from the role, the duty and the method. The copy you already have is a good source for the facts; the verb is the part that usually needs the change."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I have no numbers to put in the bullet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Leave the metric field empty. The generator still returns three bullets and keeps your words; it does not invent a number to fill the gap. The worked examples on the home page include no-metric versions so you can see how a bullet reads without a percentage or a count."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the list not have five hundred verbs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A short curated list is easier to scan and easier to trust. Every verb here is paired with an outcome and a tense, and several of the pages that rank for this query are static lists of hundreds of words you still have to sort yourself. Copy what fits and leave the rest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the list work without an account or an email address?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The filter runs entirely in your browser and asks for no sign-up, no account and no email address. Nothing you type into the filter or the generator is uploaded, and the tool has no login gate. The words you copy are your own; the list is here so you do not have to stare at a blank page."
             }
           }
         ]
       }
     ]
-  }
+  },
+  "path": "/action-verbs/",
+  "index": true,
+  "primary_keyword": "action verbs for resume"
 }

@@ -218,6 +218,30 @@
       "navLabel": "How to Write Bullets",
       "lastModified": "2026-12-29",
       "canonical": "/how-to-write-resume-bullets/"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Resume Bullet Generator Pricing — Free Tool and Supporter Plan",
+      "description": "Resume Bullet Generator is free in your browser. The Supporter plan adds hundreds of saved bullet sets, five library devices and early role packs for $5 a month or $48 a year.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "routeArchetype": "pricing",
+      "publicExposure": true,
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Resume Bullet Generator Refund and Cancellation Policy",
+      "description": "How to cancel a Supporter plan, how to ask for a refund, and what happens to your saved bullet sets when a plan ends. Written plainly, with the steps to take.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund policy",
+      "routeArchetype": "legal",
+      "publicExposure": true,
+      "lastModified": "2026-12-30"
     }
   ],
   "nav": [
@@ -1387,9 +1411,9 @@
       "Filter the site's own curated action-verb library by job category and tense and present each verb with a one-tap copy, fully in the visitor's browser."
     ],
     "requiresAuth": false,
-    "requiresBilling": true
+    "requiresBilling": false
   },
-  "publicSalesAllowed": true,
+  "publicSalesAllowed": false,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -2076,7 +2100,7 @@
       ]
     }
   ],
-  "footerNote": "Resume Bullet Generator is an independent site run by its owner. Everything you type stays in your browser; bullets are writing suggestions built only from your own facts, so check them before you send. Supporter plans are billed by the payment provider; the refund policy covers a mistake or a chang",
+  "footerNote": "Resume Bullet Generator is an independent site run by its owner. Everything you type stays in your browser; bullets are writing suggestions built only from your own facts, so check them before you send. The tool is free and needs no sign-up; the refund policy covers a mistake or a change of mind.",
   "contactEmail": "hello@resumebulletgenerator.com",
   "attribution": false,
   "analyticsTags": {

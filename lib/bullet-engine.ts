@@ -1,11 +1,12 @@
 // Pure, client-side bullet generation. No network, no storage: the same
 // facts the visitor typed come back rearranged into three distinct formats.
-export type Tense = "Past" | "Present";
+export type Tense = "past" | "present";
+export type BulletTense = Tense;
 
 export type BulletInput = {
   role: string;
   tense: Tense;
-  duty: string;
+  task: string;
   method: string;
   result: string;
   metric: string;
@@ -78,7 +79,7 @@ function baseFromPastWord(word: string): string {
   let stem = lower.slice(0, -2);
   const last = stem[stem.length - 1];
   if (last === "i") stem = stem.slice(0, -1) + "y";
-  else if ("cgszl".includes(last)) stem += "e";
+  else if ("cgszlv".includes(last)) stem += "e";
   else if (stem.length >= 2 && stem[stem.length - 1] === stem[stem.length - 2] && !("ls".includes(last))) {
     stem = stem.slice(0, -1);
   }
@@ -111,8 +112,23 @@ function cap(s: string): string {
   return s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
 }
 
+const IRREGULAR_BASE: Record<string, string> = {
+  grew: "grow", led: "lead", ran: "run", won: "win", wrote: "write",
+  kept: "keep", made: "make", taught: "teach", brought: "bring", held: "hold",
+  built: "build", sold: "sell", told: "tell", found: "find", sent: "send",
+  spent: "spend", lost: "lose", paid: "pay", said: "say", went: "go",
+  did: "do", had: "have", got: "get", gave: "give", took: "take",
+  came: "come", saw: "see", knew: "know", thought: "think", caught: "catch",
+  bought: "buy", fought: "fight", sought: "seek", drew: "draw", flew: "fly",
+  threw: "throw", oversaw: "oversee", understood: "understand",
+};
+
 function wordForms(word: string): { base: string; gerund: string; past: string } | null {
   const lower = word.toLowerCase();
+  const irregular = IRREGULAR_BASE[lower];
+  if (irregular) {
+    return { base: irregular, gerund: gerundFromBaseWord(irregular), past: lower };
+  }
   if (lower.endsWith("ing") && lower.length > 4) {
     const base = baseFromGerundWord(lower);
     return { base: base, gerund: lower, past: pastFromBaseWord(base) };
@@ -156,13 +172,20 @@ function sameIdea(result: string, duty: string): boolean {
 
 // Three distinct formats from exactly the facts given. Nothing is invented:
 // every sentence is assembled from the visitor's own words.
-export function generateBullets(input: BulletInput): Bullet[] {
-  const f = dutyForms(input.duty);
+export type BulletOutcome =
+  | { ok: true; bullets: Bullet[] }
+  | { ok: false; error: "blank_required" };
+
+export function generateBullets(input: BulletInput): BulletOutcome {
+  if (!input.role.trim() || !input.task.trim() || !input.method.trim()) {
+    return { ok: false, error: "blank_required" };
+  }
+  const f = dutyForms(input.task);
   const method = input.method.trim();
   const result = input.result.trim();
   const metric = input.metric.trim();
-  const present = input.tense === "Present";
-  const resultDupesDuty = sameIdea(result, input.duty);
+  const present = input.tense === "present";
+  const resultDupesDuty = sameIdea(result, input.task);
   const leading = present ? cap(f.phraseBase) : f.phrasePast;
 
   // Impact-first: the number leads when there is one; otherwise the outcome.
@@ -183,9 +206,7 @@ export function generateBullets(input: BulletInput): Bullet[] {
 
   // Compact: the shortest defensible line.
   let compact: string;
-  if (metric && !result) {
-    compact = leading + " (" + metric + ").";
-  } else if (method) {
+  if (method) {
     compact = leading + ", " + method + ".";
   } else if (result) {
     compact = leading + " — " + result + ".";
@@ -204,7 +225,7 @@ export function generateBullets(input: BulletInput): Bullet[] {
   if (bullets[1].text === bullets[2].text) {
     bullets[2] = { format: "Compact", text: cap(f.phraseGerund) + " (short form)." };
   }
-  return bullets;
+  return { ok: true, bullets };
 }
 
 export function bulletsToText(bullets: Bullet[]): string {

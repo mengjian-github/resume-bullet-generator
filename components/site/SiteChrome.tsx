@@ -49,7 +49,7 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
                 {link.label}
               </a>
             ))}
-            <a className="rbg-drawer-cta" href="/#generator">{strings.headerCta}</a>
+            <a className="rbg-drawer-cta" href="/#tool">{strings.headerCta}</a>
             <AccountArea layout="list" pricingHref="" />
           </nav>
         </ShipsiteHeaderMenu>
@@ -60,7 +60,7 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
             </a>
           ))}
         </nav>
-        <a className="rbg-header-cta" href="/#generator">
+        <a className="rbg-header-cta" href="/#tool">
           {strings.headerCta}
         </a>
         <div className="resume-account">

@@ -1,205 +1,375 @@
 {
-  "title": "How to Write Resume Bullet Points: The Formula",
-  "description": "Write resume bullet points that stay true to your facts: a simple action-method-result formula, honest lines without metrics, tense and length checks.",
-  "h1": "How to Write Resume Bullet Points",
-  "heroText": "Here is how to write resume bullet points from a task you actually did. Start with a verb, name the work and explain how you did it. Add a result when you can support it. Follow one example from a rough note to the line that goes into your document.",
+  "title": "How to Write Resume Bullets — Action, Method, Result (with Examples)",
+  "description": "Write a resume bullet in three parts: action verb, method, result. Before-and-after examples with and without numbers, then build three bullets in your browser.",
+  "h1": "How to Write Resume Bullets That Keep Your Facts",
+  "heroText": "Learning how to write resume bullets comes down to three parts: an action verb, the method you used, and a result you can stand behind. Every rule below is the one the [Resume Bullet Generator](/) applies to the three lines it builds from your role, task, method and result.",
   "ctas": [
     {
-      "label": "Write bullets with the generator",
+      "label": "Try the resume bullet generator",
       "href": "/",
-      "primary": true
+      "primary": true,
+      "action": "link"
     },
     {
-      "label": "Find the right action verb",
-      "href": "/action-verbs/"
+      "label": "Browse action verbs by role",
+      "href": "/action-verbs/",
+      "primary": false,
+      "action": "link"
     }
   ],
   "sections": [
     {
-      "id": "the-bullet-formula",
-      "title": "From a duty to a sentence someone can picture",
-      "body": "“Responsible for client reporting” gives you a subject for a bullet. It leaves a reader guessing whether you collected the data, checked the numbers or presented the report. Put a specific week back together. Maybe you compared customer orders with a delivery log, flagged mismatches and sent a list to the client team. Now try “Flagged missing deliveries for the client team by comparing weekly orders with the dispatch log.” Someone reading that sentence can ask which records disagreed and what happened next.\n\nFor a second review of your wording and layout, compare your draft against the [Harvard College Guide to Creating Your Résumé and related career resources](https://careerservices.fas.harvard.edu/resources/) and [Yale Career Strategy’s Resumes and Cover Letters guidance](https://ocs.yale.edu/channels/resumes-cover-letters/). Check every claim against your own records before adopting an example.",
+      "id": "answered-summary",
+      "title": "The short answer",
+      "body": "Write the bullet, then check it against three questions: does it open with an action verb, does it name the method you actually used, and does it end on a result you can prove? If a duty answers all three, it is ready for the page. If one part is missing, say so honestly rather than padding it with a number you cannot defend. Learning how to write resume bullets is mostly this: a short checklist run on every line.",
       "items": [
         {
-          "title": "1. Start with the action you actually took",
-          "body": "Choose a verb whose ordinary meaning matches your work. “Reconciled” means matching records; “prepared” means producing something; “assisted” signals support rather than sole ownership. Do not upgrade yourself from contributor to leader just because “led” sounds stronger. If you need candidates with precise meanings, use the [action verbs library](/action-verbs/) and then test each candidate against the real object of your sentence."
+          "title": "Why this order works",
+          "body": "The verb gives the reader a picture of the work, the method shows how you do it, and the result shows what changed. Read the three answers back to yourself — do they describe the same job, or have they drifted into three different jobs?"
         },
         {
-          "title": "2. Name the task, object, or scope",
-          "body": "Replace “various tasks” or “different clients” with the thing you handled: monthly vendor invoices, first-year computer science students, renewal proposals for regional clinics, or returns for online orders. Scope can be a product, audience, system, document, or work cycle. It is useful context even when it is not a number. Keep only the detail that helps this reader understand the work."
+          "title": "The four pieces that answer how to write resume bullets, whatever the role",
+          "body": "Knowing how to write resume bullets for a hospital shift and for a software team means answering the same four short questions. A nurse, a forklift driver, and an analyst all answer them. The answers change; the questions never do."
         },
         {
-          "title": "3. State the method or tools where it adds information",
-          "body": "Methods and tools answer “how?” Use them when the route matters: “by comparing purchase orders with delivery receipts,” “through weekly check-in calls,” or “in Python and PostgreSQL.” Naming Excel adds little if you also describe a genuinely distinctive method; naming a specialist platform, language, or procedure often adds a great deal. Never insert a tool merely because a job advertisement mentions it."
+          "title": "The one job the bullet leaves out",
+          "body": "Your resume heading already carries the employer and dates, and the role heading carries the title. A bullet spends its words on what you did there, which is the part no other line on the page will tell."
         },
         {
-          "title": "4. Add a result only after verifying it",
-          "body": "A verified result can be a measured change, a completed deliverable, a decision your work enabled, or a problem that was closed. Use a figure only if you can trace it to a report, dashboard, accepted record, or reliable recollection of a figure you personally tracked. Do not borrow your department’s result as your own. Illustrative example: “Reconciled monthly vendor invoices against purchase orders in Excel, reducing duplicate-payment corrections after review.” Include the final clause only if the stated change really followed your work."
+          "title": "What a finished bullet keeps",
+          "body": "Everything in the sentence must have happened — one act, one method, one outcome you could repeat out loud if an interviewer asked for the detail. That is the line to hold when a bullet sounds impressive but cannot survive a question."
+        },
+        {
+          "title": "Where these rules come from",
+          "body": "The formula, the rewrites and the limits are the same checks the generator runs before it shows a line. [How this site's bullet engine works](/methodology/) explains the model it draws on; this page is the writing advice underneath it."
         }
       ]
     },
     {
-      "id": "working-notes",
-      "title": "How to write resume bullet points from rough notes",
+      "id": "formula",
+      "title": "The formula: action verb + method + result",
+      "body": "Four pieces make one bullet: the action verb, what you did, the method you used, and the result. Say them back as a sentence before you write anything down.",
       "items": [
         {
-          "title": "A note from a shift",
-          "body": "“Opened the desk, found duplicate bookings and called visitors.” This gives you three actions. The middle one may show a skill a reader would otherwise miss. Check whether you discovered the duplicates yourself or received a list from a colleague before choosing a verb."
+          "title": "Where the action verb goes",
+          "body": "It goes first, and it stays first unless the result is the headline. \"Resolved\" beats \"Responsible for resolving.\" A specific verb tells the reader what you did with your hands, which is the first thing an employer scans for. [Browse verbs by role and tense](/action-verbs/) before you settle on one."
         },
         {
-          "title": "A finished line",
-          "body": "“Checked the morning booking list for duplicates and called affected visitors before opening.” This version connects two actions with a clear reason for doing them together. If someone else checked the list, try “Called visitors about duplicate bookings before the desk opened.” It describes an equally real contribution."
-        }
-      ],
-      "body": "Use two columns on a spare page. In the first, put down the sequence of actions in the order they happened. In the second, put only the facts someone could confirm. The second column might include the spreadsheet, the schedule, the decision you made and the person who received the work. Circle one detail that says something important about how you work. Give it a place in the bullet even if it means cutting a less useful adjective."
-    },
-    {
-      "id": "without-metrics",
-      "title": "How to write resume bullet points without reliable numbers",
-      "body": "Many worthwhile tasks leave no clean metric. Start from a recurring deliverable, the type of customer, the system you used or the handoff you completed. What was true at the end of your contribution? Perhaps the invoice schedule was updated, the shift roster was published or a defect report reached the engineering team. Each of those details puts a useful boundary around the work. A busy front desk cannot by itself support a claim about the number of customers you served daily. If you remember the level of responsibility more clearly than the count, describe the cases you handled and which ones you referred to someone else.",
-      "items": [
-        {
-          "title": "Use verified scope instead of an invented volume",
-          "body": "If you know the setting but not the count, name the setting: “Prepared weekly stock counts for a two-location retail store” is specific without pretending you remember every transaction. Use an exact count only when it is genuinely known and relevant."
+          "title": "Which verbs carry information",
+          "body": "Reconciled, triaged, refactored, and escalated each narrow the kind of work you did. Handled, helped, and managed could sit in any of ten roles, and a reader learns nothing from them. Pick the verb that would be wrong for a different job."
         },
         {
-          "title": "Describe the method and its practical purpose",
-          "body": "A reason can complete a bullet when a measured result cannot. “Reorganized the spare-parts shelf by equipment model so technicians could locate items during maintenance checks” explains method and purpose. The final phrase states the intended use, not a guaranteed time-saving statistic."
+          "title": "Name the method, not the software alone",
+          "body": "The method is how the work got done, and it is the step that turns a duty into proof: the script you wrote, the call script you rewrote, the spreadsheet model you built, the checklist you introduced. Naming the software is fine when the software is the skill the job asks for, but a method that describes your own approach survives a change of employer."
         },
         {
-          "title": "Name a deliverable, handoff, or completed state",
-          "body": "Concrete completions include a published guide, a reconciled ledger, a closed ticket, a scheduled training session, or a documented handoff. “Documented recurring payroll questions in a shared reference sheet for the HR team” is honest even if nobody later measured how much time it saved."
+          "title": "End on a result you can prove",
+          "body": "A result is a number you already track, a change someone could observe, or a deadline you hit. It does not have to be dramatic. \"Cut the queue from 41 open tickets to 12\" is a result; \"improved customer satisfaction\" is a claim. If your only proof is a manager's sentence, quote the outcome that sentence described."
         },
         {
-          "title": "Credit shared or supporting work accurately",
-          "body": "If another team owned the result, describe your contribution to it. “Compiled support-ticket themes for the product team’s search-prioritization review” does not claim that you chose the roadmap or shipped the fix. That restraint is evidence of judgment, not a lack of confidence."
-        }
-      ]
-    },
-    {
-      "id": "paired-examples",
-      "title": "Three rewrites that make different claims",
-      "body": "When learning how to write resume bullet points, compare the facts in a draft with the facts you would need to verify. The following situations are illustrative. Each example starts with a duty label. The revised line identifies a particular action and explains what that action involved. Keep only details that fit your own experience.",
-      "items": [
-        {
-          "title": "Sales",
-          "body": "“Responsible for following up with leads” can become “Reviewed earlier conversations with inbound leads and scheduled product demonstrations with the sales representative.” The latter gives the reader a reason to ask how you prepared for a call. If another person arranged the demonstrations, stop after explaining what you passed on to that person."
+          "title": "Put the result where the reader is still reading",
+          "body": "Recruiters skim the first five to seven words of a bullet, so the strongest version leads with the outcome and keeps the method behind it: \"Reduced invoice errors by 8% by adding a two-step check.\" The longer action-first version is still correct; it simply quotes the same work in a different order."
         },
         {
-          "title": "Software engineering",
-          "body": "“Worked on application bugs” can become “Reproduced checkout failures in a test environment and attached request logs to the defect reports.” That line identifies the failure and the evidence the engineering team received. Claim a fix only if you changed the relevant code or configuration and can explain how you confirmed that it worked."
+          "title": "Check the sentence against the formula",
+          "body": "Read the finished line and name the three parts aloud. If you cannot point to the verb, the method, or the result, one of them is missing — go back to the sentence rather than adding a quote or a synonym that hides the gap."
         },
         {
-          "title": "Customer service",
-          "body": "“Helped customers with account problems” can become “Guided account holders through recovery steps and documented unresolved cases for the security team.” The reader sees what you could do yourself and when you involved another team. If a colleague verified the accounts, avoid implying you made that decision."
+          "title": "The method clause answers \"how did you?\"",
+          "body": "Ask the question in your head before you commit a clause. \"Saved the team time\" invites a how; \"by building one shared packing checklist\" answers it. If your clause could be answered by any colleague in the building, it is not a method yet."
+        },
+        {
+          "title": "Add the scope when it is the result",
+          "body": "Some work is measurable only by its size: the number of sites covered, the team you scheduled, the volume a window served. Put that figure in the result position the way other roles put a percentage, and the sentence still closes on something a reader can picture."
+        },
+        {
+          "title": "Budget the word count by part",
+          "body": "A serviceable bullet runs twelve to twenty words. Give the verb one word, the method four to eight, and the result the rest. When a draft reaches thirty words, one clause is carrying a second job — lift it into its own bullet."
         }
       ]
     },
     {
-      "id": "tense-and-length",
-      "title": "Make neighboring lines easy to read",
-      "body": "Use present tense for an ongoing routine, such as “Reconcile monthly vendor statements.” Use past tense for a completed project, such as “Reconciled the final supplier balances before the warehouse move.” Both can belong to the same employer. Read each bullet against the dates and ask whether the work is still happening. Then place the lines in your resume template. If a single word wraps to an extra line, try tightening a phrase before dropping the one detail that shows how you did the work.",
+      "id": "before-after-examples",
+      "title": "Before and after: four rewrites",
+      "body": "The before lines answer who owned the work. The after lines answer what the work changed. Every rewrite below drops responsibility language and keeps the one fact that lets a reader say whether it happened.",
       "items": [
         {
-          "title": "Grammar check",
-          "body": "Begin with a verb in the chosen tense, attach a grammatical object, and check that every “by” phrase explains how the verb’s action happened. Remove dangling phrases and accidental shifts from past to present. Keep article use and punctuation consistent, including whether the section uses end periods."
+          "title": "Sales — 18 accounts to 31",
+          "body": "Before: \"Responsible for managing a sales territory.\" After: \"Grew a 60-account territory from $18k to $31k in monthly recurring revenue by running weekly account reviews.\" The figure does not change with the tense. Reading the pair side by side is how most people learn how to write resume bullets for sales."
         },
         {
-          "title": "Length check",
-          "body": "Paste the bullet into the resume layout rather than judging it only in an editor. If it wraps heavily, first cut throat-clearing openings, repeated adjectives, and background the employer does not need. Preserve the action, object, and one useful method detail."
+          "title": "Customer service — no figures at all",
+          "body": "Before: \"Handled customer inquiries and complaints.\" After: \"Kept a written log of follow-ups so no request was lost between shifts.\" Neither outcome was counted, which is why a customer service bullet often has no metrics and still tells an employer how the work was organized."
         },
         {
-          "title": "Parallel-structure check",
-          "body": "Compare the first three words of adjacent bullets. Do not repeat the same verb on every line, but do keep the grammatical pattern consistent. Also check that a list inside a bullet uses matching forms, such as “reconciling invoices and updating records,” not a mixture of noun phrases and gerunds."
+          "title": "Software engineering — a service, a language",
+          "body": "Before: \"Helped improve the web app.\" After: \"Refactored the checkout service in TypeScript so the nightly build stopped failing.\" What the person did is the refactor; the service name and the language are the facts worth keeping, and the ended nightly step is the effect."
         },
         {
-          "title": "Fact check after editing",
-          "body": "Grammar cleanup can quietly strengthen a claim. Replacing “supported” with “led,” removing “with the team,” or adding “independently” changes ownership. Read the final version back to yourself and ask whether you could defend every word in an interview."
+          "title": "When the only draft you have is \"helped with events\"",
+          "body": "Ask what your hands did on the day: loaded, counted, printed, directed. One of those answers is the verb, and the rest of the line follows from it — method next, result last."
+        },
+        {
+          "title": "What a rewrite must never add",
+          "body": "No new customer counts, no new percentages, and no new tools the person did not use. A rewrite that adds a fact is not a rewrite; it is a different job, and an interviewer will find the difference."
+        },
+        {
+          "title": "Input, output, and what the rewrite did not touch",
+          "body": "For the sales line the input was a title and a territory; the output added the two revenue figures the writer already held. The rewrite never named a customer count or a sales tool, because neither was in the input."
+        },
+        {
+          "title": "Warehouse — a shift that was never measured",
+          "body": "Before: \"Responsible for picking orders.\" After: \"Picked night-shift orders using a handheld scanner that sorted the pick list by aisle, so a route stopped doubling back.\" No number was tracked; the aisle sort is the method, and the doubled-back route the effect."
+        },
+        {
+          "title": "Teaching — a change an observer could see",
+          "body": "Before: \"Taught ninth-grade algebra.\" After: \"Reorganized ninth-grade algebra practice into three weekly check-ins so homework late rates stopped climbing after the first quiz.\" The effect is stated as something a colleague could observe, not as a figure the teacher never recorded."
+        },
+        {
+          "title": "Read the pair back to a coworker",
+          "body": "A rewrite survives when a colleague who saw the work nod at the after line. Before you keep it, test one detail in it — the stand, the scanner, the aisle — against what you actually did."
         }
       ]
     },
     {
-      "id": "tailor-to-job-description",
-      "title": "How to write resume bullet points for a specific opening",
-      "body": "Read one requirement and find the closest real example in your notes. A posting that mentions inventory accuracy and spreadsheets might make a stock count more relevant than a customer service award. Select the task that best supports that requirement. A job description can help you choose which fact to lead with. It cannot supply a tool you never used or an outcome you never measured.",
+      "id": "tense-and-numbers",
+      "title": "Tense, numbers and units",
+      "body": "Tense and figures are where a careful sentence goes wrong. Both are settled by what actually happened, not by what reads well.",
       "items": [
         {
-          "title": "For an inventory role",
-          "body": "“Reconciled weekly stock counts in Excel against receiving records” highlights the checking process. If your team used a shared workbook and you only entered delivery dates, say that. The same software can be involved in several very different tasks."
-        },
-        {
-          "title": "For a coordination role",
-          "body": "You might instead write “Sent stock discrepancies to the purchasing team before the weekly ordering deadline.” Both lines could come from the same sequence of work. In the second, the recipient and the timing matter more than the software. Use it only if you handled the handoff."
-        },
-        {
-          "title": "Compare both versions",
-          "body": "Put two applications side by side. The named tools, dates, scope and level of responsibility should agree. A different order or emphasis is fine. If the two lines tell a different story about who approved the purchase, go back to the source records. See the [methodology behind Resume Bullet Generator](/methodology/) for the distinction between typed facts and draft wording."
+          "title": "Keep one tense through the method",
+          "body": "A method clause that happens once takes past tense, the same as the rest of the line — \"rebuilt the vendor form in Sheets\" — while a method that is still in use keeps the line's tense. Suppose the rebuilt form gets used again next month; write it as something you are still doing if the job is still yours."
         }
       ]
     },
     {
-      "id": "worked-example-and-tool",
-      "title": "Follow the revision through to the downloaded file",
-      "body": "To see how to write resume bullet points from a short set of inputs, open [Resume Bullet Generator](/) and choose Load sample. These are fictional sales notes. The duty is qualifying inbound leads, the method is follow-ups and CRM notes, the result is booking product demos, and the metric is 18 per quarter. Keep the fields unchanged for the first run.",
+      "id": "no-metrics",
+      "title": "No metrics? Write the result a reader can see",
+      "body": "Plenty of jobs are never counted. The line still needs a result — it just has to come from scope or from a change someone could observe.",
       "items": [
         {
-          "title": "Read the action first",
-          "body": "The middle draft begins with “Qualified inbound leads using follow-ups and CRM notes” and ends with “booking product demos.” It leaves out the number. You now have a sentence about the process, but you still need to decide whether the closing phrase makes the outcome clear."
+          "title": "Describe scope instead of a score",
+          "body": "\"Handled a shared inbox for a three-person office\" gives the reader size without a percentage. Scope — team size, volume tier, territory, number of sites — is a fact you already know and need no tracker to confirm."
         },
         {
-          "title": "Check what the number measures",
-          "body": "The first draft leads with 18 per quarter. If the original record counted demos, an edited line could read “Booked 18 product demos per quarter by following up with inbound leads and reviewing CRM notes.” If it counted qualified leads, the number belongs next to leads instead. The difference is material enough to check before you send a resume."
+          "title": "Describe the change you made",
+          "body": "A method plus its effect is a result even without a figure: \"Rewrote the onboarding checklist so new hires stopped asking the same four questions.\" The four questions are real; the effect is observable."
         },
         {
-          "title": "Practice with less information",
-          "body": "Remove the result and the metric, generate again and read the middle line. “Qualified inbound leads using follow-ups and CRM notes” is still a useful account of the work. If you do not know whether you qualified anyone, change the verb to describe the part you did. The [action verbs library](/action-verbs/) shows choices by role and tense."
+          "title": "Describe what stopped happening",
+          "body": "\"Kept a written log of follow-ups so no request was lost between shifts\" is a legitimate result. It says what your method prevented. Only state it if it is true of the work you did."
         },
         {
-          "title": "Keep the intended line",
-          "body": "Edit and save the version you would keep, then pin it. Download the text file and confirm that the pinned line appears. Format labels in the TXT file help distinguish drafts. Remove them when pasting into a document that already supplies bullet marks. If an older sample appears, remove that pin and check the file again."
+          "title": "A worked line with no figures at all",
+          "body": "\"Trained new hires on POS till drawer counts at a 14-check stand, using a laminated opening sheet so no shift started short.\" The stand has 14 checks and the sheet exists; neither is a measurement of success, and both are true. That is the shape to copy when your role tracked nothing."
+        },
+        {
+          "title": "When a role truly has no result to report",
+          "body": "Some jobs are pure throughput: the shift ends when the shift ends. Write the method and the scope, stop there, and owe no apology. A reader can tell the difference between a short honest line and a padded one."
         }
       ]
     },
     {
-      "id": "final-review",
-      "title": "A quick review with someone who was not there",
+      "id": "common-mistakes",
+      "title": "Seven mistakes that undo a good bullet",
+      "body": "Most weak bullets fail on the same small set of habits. Each one below has a straight fix.",
       "items": [
         {
-          "title": "Check the first impression",
-          "body": "Cover the second half of the line. Can the reader identify the action and the thing it affected? If every line begins with the name of a department, try putting the work first. Expand unfamiliar internal abbreviations when the full wording would make the task easier to understand."
+          "title": "Opening with responsibility language",
+          "body": "Phrases such as \"responsible for\", \"duties included\", or \"assisted with\" describe a job description, not your work. Replace them with the verb you would use when telling a colleague what you did on Tuesday."
         },
         {
-          "title": "Prepare one follow-up answer",
-          "body": "Think of a particular case that illustrates the bullet. Describe what arrived, what choice you made and how you knew you were done. You do not need the whole story on the page. If you have to correct the bullet before explaining the case, revise it first."
+          "title": "Stacking adjectives instead of verbs",
+          "body": "\"Hardworking, detail-oriented team player\" tells the reader nothing they can check. Every adjective you delete frees a word for a method or a result."
+        },
+        {
+          "title": "Mixing tenses inside one role",
+          "body": "One past-tense role with one present-tense bullet reads as carelessness. Read the bullets under a single employer aloud; if the tense changes, fix it."
+        },
+        {
+          "title": "Copying the job posting",
+          "body": "Repeating the posting's requirement list as your own bullets produces a page that looks written by the employer. Describe the work in the words of what you actually did, then check that the posting's key terms appear somewhere honestly."
+        },
+        {
+          "title": "Cramming three jobs into one line",
+          "body": "A bullet carrying three unrelated duties leaves the reader with none of them. Split the sentence, then delete the duty you cannot describe with a method."
+        },
+        {
+          "title": "Closing on a vague benefit",
+          "body": "\"Helped improve efficiency\" or \"supported growth\" ends a strong sentence with nothing. Either name the change or stop at the method and the result you can prove."
+        },
+        {
+          "title": "Using a verb you could not do in the interview",
+          "body": "\"Spearheaded\", \"orchestrated\", and \"pioneered\" imply authority you may not have had. A precise, quieter verb such as set up, trained, monitored, or reorganized survives a follow-up question."
         }
-      ],
-      "body": "Knowing how to write resume bullet points also means knowing what the reader can infer from them. Hand one line to someone unfamiliar with your employer and ask what they think you did. If they credit you with a decision that belonged to a supervisor, change the sentence. If they cannot tell what you produced, replace a broad noun with a document, product, service or concrete outcome."
+      ]
+    },
+    {
+      "id": "use-the-tool",
+      "title": "Run the checklist in the generator",
+      "body": "Checklist in hand, the working generator does the rest — the fastest way to see how to write resume bullets on your own facts. It is free, with no sign-up, inside your browser.",
+      "steps": [
+        {
+          "title": "Type the four facts, not a sentence",
+          "body": "Enter the role, the task in plain words, and the method you used. Add the result and metric only if you already know them. The generator keeps your numbers, units, and tense exactly as you typed them."
+        },
+        {
+          "title": "Read all three, then pick one",
+          "body": "The three outputs are distinct versions of the same fact set, not three ways of saying one sentence. Copy the one that fits the space on your resume with its own copy control."
+        },
+        {
+          "title": "Clear the sample, then start your own bullet",
+          "body": "The generator opens with a filled sample. When you begin your own line, clearing the sample replaces it entirely, and edits to the fields drop suggestions that were built from the text you just changed."
+        },
+        {
+          "title": "Export and keep the order you chose",
+          "body": "Export a UTF-8 TXT file of the bullets you kept, in the order you set, and print the sheet when you want a paper copy. Nothing you type is uploaded, so the file is the only copy that leaves. The steps behind that process are set out on the [methodology page](/methodology/), and the [privacy policy](/privacy/) lists what the page stores."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "How long should a resume bullet point be?",
-      "answer": "Aim for a bullet that reads comfortably in one or two lines in your resume layout. There is no universal word limit. Keep a longer line when the extra words carry necessary method or scope detail; cut it when it combines two separate stories or repeats background the reader already has."
+      "question": "How long should a resume bullet be?",
+      "answer": "One sentence, ideally one and a half lines of a standard resume. If it wraps to three lines, shorten the method clause first and keep the verb and the result intact. The generator's compact version is the shortest of the three and is designed to still hold every fact you typed."
     },
     {
-      "question": "Does every resume bullet need a number?",
-      "answer": "No. Use a metric when it is known, relevant, and accurate. Without one, name the task, scope, method, tools, deliverable, or completed state. An exact nonnumeric detail is more useful than an estimate you cannot substantiate."
+      "question": "How many bullets should one job have?",
+      "answer": "Three to five per role is the usual shape: enough to show range, few enough that a reader gets through them. Choose the ones with a method and a result; drop the duties you cannot describe that way."
     },
     {
-      "question": "How many bullets should I include for each role?",
-      "answer": "There is no fixed quota that fits every career. Give recent and relevant roles enough bullets to show their distinct, important contributions, and compress older or less relevant roles. Stop adding lines when a new bullet merely repeats an earlier one, and make sure the page remains easy to scan."
+      "question": "Does every bullet need a number?",
+      "answer": "No. A result can be a change someone could observe or a scope you can state, such as \"a three-person office\" or \"no request lost between shifts.\" An invented figure costs more than a missing one, because an interviewer can test it."
     },
     {
-      "question": "Should I use present or past tense on a resume?",
-      "answer": "Use present tense for ongoing responsibilities in your current role and past tense for completed work in previous roles. Keep grammatical choices consistent within each section, and do not mix tense forms in neighboring bullets without a clear time distinction."
+      "question": "How do I write resume bullets for a customer service job with no data?",
+      "answer": "Use what the work left behind: the written log you kept, the script you rewrote, the training sheet new hires used. Name the method and the thing it prevented. Customer service roles often have a file or process to point at even when queue figures are unavailable to the agent."
     },
     {
-      "question": "Can I claim a team result in my own bullet?",
-      "answer": "Only with your contribution stated accurately. Do not write as though you alone produced the result. Name the piece you owned or supplied, such as analysis, preparation, coordination, or a specific deliverable, and keep team-wide figures out unless you can explain them and your role in relation to them."
+      "question": "Should the bullet repeat the job posting's keywords?",
+      "answer": "Where the word you used and the posting's word mean the same thing, use the posting's word. Do not add a keyword for a skill you never used — an applicant tracking system may match it, and the hiring manager will ask about it."
     },
     {
-      "question": "What should I do if the job description asks for tools or results I did not use?",
-      "answer": "Do not insert them into an existing bullet. Use evidence from work you actually performed, tailor the order and emphasis of those true bullets, and leave the experience gap for the employer to assess. A resume that survives an interview conversation is more useful than one built around borrowed keywords."
+      "question": "Could a resume bullet read as if it were written by AI?",
+      "answer": "A bullet with no invented numbers, a verb you actually did, and a method that names your own process reads like a person recounting their work. Stock phrasing such as \"leveraged\" or \"spearheaded\" is the tell; the generator draws on a small curated verb list rather than an open-ended language model."
+    },
+    {
+      "question": "What if the guide's rules and the generator's output disagree?",
+      "answer": "Send the input and the line you expected through the message form on the [contact page](/contact/), and the two get read side by side. Nothing you type is stored on a server, so paste the sentence you meant rather than a link to it."
+    },
+    {
+      "question": "Is it worth reading a full guide before you write your first bullet?",
+      "answer": "Read the four rewrites and the no-metrics lines first; they set the standard in a few minutes. Then skim the rest while your own draft is open beside it, since the rules make more sense applied to a real sentence."
     }
-  ]
+  ],
+  "path": "/how-to-write-resume-bullets/",
+  "index": true,
+  "primary_keyword": "how to write resume bullets",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://resumebulletgenerator.com/how-to-write-resume-bullets/#article",
+        "headline": "How to Write Resume Bullets That Keep Your Facts",
+        "description": "Write a resume bullet in three parts: action verb, method, result. Before-and-after examples with and without numbers, then build three bullets in your browser.",
+        "inLanguage": "en",
+        "mainEntityOfPage": {
+          "@id": "https://resumebulletgenerator.com/how-to-write-resume-bullets/"
+        },
+        "author": {
+          "@id": "https://resumebulletgenerator.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://resumebulletgenerator.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://resumebulletgenerator.com/#organization",
+        "name": "Resume Bullet Generator",
+        "url": "https://resumebulletgenerator.com/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://resumebulletgenerator.com/how-to-write-resume-bullets/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long should a resume bullet be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One sentence, ideally one and a half lines of a standard resume. If it wraps to three lines, shorten the method clause first and keep the verb and the result intact. The generator's compact version is the shortest of the three and is designed to still hold every fact you typed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many bullets should one job have?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three to five per role is the usual shape: enough to show range, few enough that a reader gets through them. Choose the ones with a method and a result; drop the duties you cannot describe that way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does every bullet need a number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A result can be a change someone could observe or a scope you can state, such as \"a three-person office\" or \"no request lost between shifts.\" An invented figure costs more than a missing one, because an interviewer can test it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I write resume bullets for a customer service job with no data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use what the work left behind: the written log you kept, the script you rewrote, the training sheet new hires used. Name the method and the thing it prevented. Customer service roles often have a file or process to point at even when queue figures are unavailable to the agent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should the bullet repeat the job posting's keywords?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Where the word you used and the posting's word mean the same thing, use the posting's word. Do not add a keyword for a skill you never used — an applicant tracking system may match it, and the hiring manager will ask about it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Could a resume bullet read as if it were written by AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A bullet with no invented numbers, a verb you actually did, and a method that names your own process reads like a person recounting their work. Stock phrasing such as \"leveraged\" or \"spearheaded\" is the tell; the generator draws on a small curated verb list rather than an open-ended language model."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the guide's rules and the generator's output disagree?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send the input and the line you expected through the message form on the contact page, and the two get read side by side. Nothing you type is stored on a server, so paste the sentence you meant rather than a link to it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://resumebulletgenerator.com/how-to-write-resume-bullets/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Resume Bullet Generator",
+            "item": "https://resumebulletgenerator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How to Write Resume Bullets",
+            "item": "https://resumebulletgenerator.com/how-to-write-resume-bullets/"
+          }
+        ]
+      }
+    ]
+  }
 }

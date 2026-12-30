@@ -53,6 +53,14 @@ export function SectionFlow({ section }: { section: PageSection }) {
               ))}
             </tbody>
           </table>
+          {(section.table as { lastCheckedAt?: string }).lastCheckedAt ? (
+            <p className="rbg-field-hint rbg-table-checked">
+              Last checked{" "}
+              <time dateTime={(section.table as { lastCheckedAt?: string }).lastCheckedAt}>
+                {(section.table as { lastCheckedAt?: string }).lastCheckedAt}
+              </time>
+            </p>
+          ) : null}
         </div>
       ) : null}
     </section>

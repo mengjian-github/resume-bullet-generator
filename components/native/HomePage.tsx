@@ -9,7 +9,7 @@ import type { NativeRouteProps } from "@/components/native/registry";
 // the tool at #generator, the page's intro (heroText) right under the tool,
 // then the approved sections in the copy's order, closing back at the tool.
 export default function HomePage({ content, config }: NativeRouteProps) {
-  const toolCta = content.ctas.find((cta) => cta.href.includes("#generator")) ?? content.ctas[0];
+  const toolCta = content.ctas.find((cta) => cta.href.includes("#tool")) ?? content.ctas[0];
   return (
     <>
       <a href="#main" className="rbg-skip">Skip to content</a>
@@ -19,7 +19,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           <div className="rbg-tool-head">
             <h1 className="rbg-h1">{content.h1}</h1>
           </div>
-          <section id="generator" aria-label="Resume bullet generator" className="rbg-hero-tool">
+          <section id="tool" aria-label="Resume bullet generator" className="rbg-hero-tool">
             <BulletTool strings={en} />
             <p className="rbg-lede rbg-tool-lede">{renderCopy(content.heroText)}</p>
           </section>

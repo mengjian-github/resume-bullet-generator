@@ -8,7 +8,7 @@ import type { NativeRouteProps } from "@/components/native/registry";
 // Contact page: how to reach the site lands where the eye does — the form
 // first, the approved sections under it, closing back at the generator.
 export default function ContactPage({ content, config }: NativeRouteProps) {
-  const toolCta = content.ctas.find((cta) => cta.href !== "/contact/" && cta.href.includes("/")) ?? { label: en.generate, href: "/#generator" };
+  const toolCta = content.ctas.find((cta) => cta.href !== "/contact/" && cta.href.includes("/")) ?? { label: en.generate, href: "/#tool" };
   return (
     <>
       <a href="#main" className="rbg-skip">Skip to content</a>
