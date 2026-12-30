@@ -1,64 +1,104 @@
 {
-  "title": "Resume Bullet Generator Contact – Questions and Support",
-  "description": "Reach the owner of Resume Bullet Generator through the message form for bullet output issues, verb suggestions, export problems, or privacy requests.",
+  "title": "Contact Resume Bullet Generator — Turnaround and What to Send",
+  "description": "Reach the owner of Resume Bullet Generator. Tell us a result that looks wrong, a missing feature, a billing question or a privacy request, and what to include.",
   "h1": "Contact Resume Bullet Generator",
-  "heroText": "Use the message form on this page to reach the owner of Resume Bullet Generator. Write about a bullet result that looks wrong, a verb the library is missing, a problem with pinning or export, or a question about your privacy. Messages go through the form to the site owner, and replies go to the email address you enter there.",
-  "ctas": [
-    {
-      "label": "Write a message",
-      "href": "/contact/",
-      "primary": true
-    }
-  ],
+  "heroText": "The fastest way to reach is the form on this page. Write the subject in the first line and the details under it, and the message lands with the owner of Resume Bullet Generator, who replies to every message that names a subject and a result.",
+  "ctas": [],
   "sections": [
     {
       "id": "what-to-write-about",
-      "title": "What to write about",
-      "body": "A short, specific note is the fastest way to get a useful answer. Pick the kind of message below and include the details listed with it.",
-      "items": [
-        {
-          "title": "A bullet that reads wrong",
-          "body": "Paste the role, task, method, result, and metric you entered, name the tense and format, and quote the output. Tell us which facts were changed or which phrase reads unnaturally."
-        },
-        {
-          "title": "Verbs and role examples",
-          "body": "Suggest an action verb or a duty example for sales, customer service, or software engineering. Mention the job category and whether the verb belongs in present or past tense."
-        },
-        {
-          "title": "Pinning, copying, or export",
-          "body": "Describe the steps from entering your sample to the failed action, and name your browser and device. For a text file issue, say what you expected the file to contain and what order you expected."
-        },
-        {
-          "title": "Privacy or message deletion",
-          "body": "To ask about local handling or request deletion of a message you sent through this form, state what you sent and when. Do not paste private employer records just to describe a concern."
-        }
-      ]
+      "title": "What a message can be about",
+      "body": "Four kinds of message reach the owner, and the form on this page is the way to send any of them.",
+      "table": {
+        "caption": "What visitors write about and what to include",
+        "columns": [
+          "Subject",
+          "What to include",
+          "Answer"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A result that looks wrong",
+              "Your role, task, method and result, and the bullet you expected",
+              "Within two working days"
+            ],
+            "status": "working",
+            "recordKey": "contact-wrong-result",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "A feature you want",
+              "The task you were doing and what the tool should have produced",
+              "In the reply, and in the next release when it fits"
+            ],
+            "status": "working",
+            "recordKey": "contact-feature-request",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "A Supporter plan or billing question",
+              "The plan and the date of the charge",
+              "Within one working day"
+            ],
+            "status": "working",
+            "recordKey": "contact-billing",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "A privacy or deletion request",
+              "The message that carried your question and the date you sent it",
+              "Within two working days"
+            ],
+            "status": "working",
+            "recordKey": "contact-privacy",
+            "observedAt": "2026-12-30"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
     },
     {
-      "id": "replies-and-expectations",
-      "title": "Replies and response times",
-      "body": "Replies are sent by email to the address in your form submission, so check the spelling before sending. Messages are read by the site owner rather than a support desk, and replies are sent as time allows rather than at a guaranteed hour.",
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "One reply, and only from the owner. Answering support is one of the jobs of this site, so ask now; a second message a few days later is the polite way to check in.",
       "items": [
         {
-          "title": "Check the tool again while you wait",
-          "body": "If a sentence only needs rewording, you can revise your inputs in the [free bullet tool](/). For the rules behind a suggestion, read [how the generator works](/methodology/)."
+          "title": "How fast",
+          "body": "Two working days for most messages, one working day for a Supporter plan or a billing question."
+        },
+        {
+          "title": "What the reply says",
+          "body": "Either the fix, the reason the behaviour is correct as built, or the honest thing the tool does not do."
         }
       ]
     },
     {
       "id": "what-we-cannot-help-with",
-      "title": "What this site cannot help with",
-      "body": "Resume Bullet Generator is a small writing tool, not a recruitment service or career consultancy. Some requests are better directed elsewhere.",
+      "title": "What we cannot help with",
+      "body": "This site has one job, and these requests are not it.",
       "items": [
         {
-          "title": "Career decisions and applications",
-          "body": "We cannot review your full resume, choose which jobs to apply for, guarantee interview calls, or speak to an employer on your behalf."
+          "title": "Writing or reviewing an application",
+          "body": "Nobody on this site reads your application, edits it or advises on a job search. The tool writes bullets from what you type, and nothing else."
         },
         {
-          "title": "Recovering unsaved text",
-          "body": "Because entries stay in your browser and are not uploaded or stored by the site, nobody here can retrieve a draft you closed or cleared. Keep your own copy of lines you want to keep."
+          "title": "Recovering a deleted bullet set",
+          "body": "A saved bullet set never reaches this site, so it cannot be recovered here. Check the device, browser and profile you saved it on."
+        },
+        {
+          "title": "A dispute about a charge",
+          "body": "Write through the form first. The billing terms and the refund path are on the refund page, and the owner can reverse a duplicate charge from the payment provider."
         }
       ]
+    },
+    {
+      "id": "live-status",
+      "title": "Status of the offer",
+      "body": "The site is live: the [generator](/), the [action-verb library](/action-verbs/) and the [how-to guide](/how-to-write-resume-bullets/) all work today."
     }
   ]
 }

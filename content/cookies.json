@@ -1,25 +1,54 @@
 {
-  "title": "Cookie Policy — Resume Bullet Generator",
-  "description": "Cookie Policy for Resume Bullet Generator: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Resume Bullet Generator. Practices change only after this page is updated.",
+  "title": "Resume Bullet Generator Cookies — This Site Sets No Cookies",
+  "description": "Resume Bullet Generator sets no cookies and runs no analytics. This page lists what, if anything, is stored in your browser and how to remove it.",
+  "h1": "Cookies and Storage — This Site Sets No Cookies",
+  "heroText": "Resume Bullet Generator sets no cookies of its own and none from an advertising or analytics network. Whatever storage exists is on your device and belongs to you; the [privacy policy](/privacy/) covers the rest.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "no-cookies",
+      "title": "No cookies",
+      "body": "This site sends no cookie from any domain, so there is nothing a cookie banner would need to ask about.",
+      "items": [
+        {
+          "title": "No analytics cookie",
+          "body": "There is no analytics product installed and no pixel to track a visit."
+        },
+        {
+          "title": "No advertising cookie",
+          "body": "The site runs no advertising network and no embedded video player."
+        }
+      ]
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "what-is-stored-locally",
+      "title": "What is stored in your browser",
+      "body": "Your browser may hold the page's own data only when you press a save. It is local storage keyed by the site's address, and no server ever sees it.",
+      "items": [
+        {
+          "title": "Saved bullet sets",
+          "body": "If you press Save, a set of bullets is written to local storage on that device. [The Supporter plan](/pricing/) raises how many sets can be kept."
+        },
+        {
+          "title": "What else may be stored",
+          "body": "Nothing else is stored. A page reload keeps no history of what you typed and no draft of it."
+        },
+        {
+          "title": "How to remove it",
+          "body": "Clear this site's data in your browser's site settings, which removes every saved set from that device at once. Or delete sets one at a time in the tool."
+        }
+      ]
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "The site is served by Cloudflare, which may keep short-lived request logs for security. Those logs are the operator's, not this site's; no personal profile of you is built from them.",
+      "items": [
+        {
+          "title": "Payment provider",
+          "body": "A payment provider handles checkout and payment details; the site never receives a full card number. Payment data is governed by that provider's own privacy policy."
+        }
+      ]
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-28"
-  }
+  ]
 }

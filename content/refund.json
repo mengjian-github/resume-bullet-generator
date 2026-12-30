@@ -1,0 +1,79 @@
+{
+  "title": "Resume Bullet Generator Refund and Cancellation Policy",
+  "description": "How to cancel a Supporter plan, how to ask for a refund, and what happens to your saved bullet sets when a plan ends. Written plainly, with the steps to take.",
+  "h1": "Resume Bullet Generator Refund and Cancellation Policy",
+  "heroText": "A Supporter plan can be cancelled at any time, and a charge can be refunded. This page sets out the steps, what to include in the message and what happens to your bullet sets after the plan ends.",
+  "ctas": [
+    {
+      "label": "Write to us about a charge",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancel",
+      "title": "How to cancel",
+      "body": "Two ways to stop the next charge: cancel where the plan was bought, or write through the contact form with the plan and the date of the charge.",
+      "steps": [
+        {
+          "title": "Cancel in your account",
+          "body": "Open the plan in your account and choose cancel. The next charge stops and the plan runs to the end of the period already paid."
+        },
+        {
+          "title": "Cancel by message",
+          "body": "Write through the [contact page](/contact/), name the plan and the date of the charge; the owner cancels it for you."
+        },
+        {
+          "title": "After it ends",
+          "body": "The plan ends at the end of the paid period and the free tool keeps working. A saved bullet set stays available until you remove it."
+        }
+      ]
+    },
+    {
+      "id": "refund",
+      "title": "How to ask for a refund",
+      "body": "A charge can be refunded. Write through the contact form within thirty days of the charge, with the plan and the date.",
+      "items": [
+        {
+          "title": "A duplicate or wrong charge",
+          "body": "Name the charge and the amount; the payment provider reverses it as soon as it is confirmed."
+        },
+        {
+          "title": "You changed your mind",
+          "body": "Tell us the plan and the date. The refund is processed when the request arrives inside the thirty days above."
+        },
+        {
+          "title": "After a refund",
+          "body": "Supporter features end when the refund is processed, and the free tool continues to work as before."
+        }
+      ]
+    },
+    {
+      "id": "charge-disputes",
+      "title": "Charge disputes",
+      "body": "Write to the owner before opening a dispute with your card issuer. A dispute that reaches the issuer is often resolved faster when the charge is confirmed first.",
+      "items": [
+        {
+          "title": "What the provider sees",
+          "body": "The charge appears as the payment provider's descriptor. A message through the contact form with the date and amount is usually enough to confirm which plan it was."
+        },
+        {
+          "title": "After a dispute",
+          "body": "While a dispute is open, the plan is paused until the issuer's decision, and the outcome follows the issuer."
+        }
+      ]
+    },
+    {
+      "id": "how-long",
+      "title": "How long a refund takes",
+      "body": "A refund goes back through the payment provider to the same payment method, and the provider's own timing decides when it shows on your statement. A request that arrives inside the thirty days above is processed.",
+      "items": [
+        {
+          "title": "What we need",
+          "body": "The plan, the date of the charge, and the amount. Nothing else, and no document."
+        }
+      ]
+    }
+  ]
+}

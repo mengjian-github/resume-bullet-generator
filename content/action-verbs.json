@@ -2,7 +2,7 @@
   "title": "Action Verbs for Resume – Resume Bullet Generator",
   "description": "Find action verbs for resume bullets by job category and tense. Copy strong verbs in one tap, see honest examples, and turn a verb into a bullet for free.",
   "h1": "Action Verbs for Resumes",
-  "heroText": "Use the verb finder above to filter a curated library by job category and tense, then copy a verb with one tap. The right action verbs for resume bullets name what you actually did, so the reader can picture your work instead of guessing at a vague claim. The library runs locally in your browser, with no sign-up, no upload, and no invented responsibilities.",
+  "heroText": "Filter 42 entries by job category and tense. Choose action verbs for resume bullets by asking what changed hands when you finished your part of the work. Copy a verb, then add the task it describes.",
   "ctas": [
     {
       "label": "Turn a verb into resume bullets",
@@ -18,137 +18,167 @@
   "sections": [
     {
       "id": "verb-categories",
-      "title": "Browse verbs by job category",
-      "body": "Different jobs value different kinds of action. Pick a category in the finder to narrow the list, then judge each verb against the actual object of your work rather than choosing the loudest word on the screen.",
+      "title": "Choose a group by the work you did",
+      "body": "The finder has four categories. They describe kinds of work, so you can look beyond your formal job title. An engineer who ran a user session might find Facilitated under Design. A sales assistant who kept a schedule could use Scheduled from Operations. If you are comparing action verbs for resume drafts in several fields, begin with Any category and read the words next to one another.",
       "steps": [
         {
-          "title": "Sales, account management, and business development",
-          "body": "Revenue roles often involve opening relationships, qualifying needs, negotiating terms, and keeping accounts healthy after the first order. Verbs such as prospected, qualified, negotiated, upsold, renewed, and retained point to a specific commercial motion, while advised, consulted, and presented describe how you moved a buyer toward a decision. For sales bullet points, pair the verb with the customer segment, territory, or product line you touched: 'Prospected regional clinic administrators through referral follow-ups and tailored product demonstrations.' If the result is known, add the verified figure; if it is not, name the account scope or buying stage you influenced without inventing a conversion rate. Avoid stacking several deal verbs onto one sentence when a single accurate verb already tells the reader how you worked."
+          "title": "Engineering",
+          "body": "Look at Built, Tested and Deployed. All three could describe a contribution to one product release. If you wrote the tests and another person shipped the change, “Tested the checkout form with missing address fields” gives a clear account of your work. “Deployed checkout” would invite a different set of interview questions. The twelve Engineering entries let you make that distinction before adding an outcome."
         },
         {
-          "title": "Software engineering, data, and technical operations",
-          "body": "Technical work becomes clearer when the verb identifies the engineering action and the object of that action: architected a service, refactored a billing module, migrated a database, automated a release check, or debugged a memory leak. Words like engineered, implemented, optimized, deployed, tested, and documented work well when you can name the system, language, or platform involved. Reserve 'architected' for design ownership rather than routine maintenance, and use 'contributed to' only when you want to signal shared work honestly. A precise line such as 'Automated dependency checks in GitHub Actions to flag outdated packages before release' gives a recruiter a concrete picture of the task. If several engineers shared the design, 'co-designed' is more faithful than 'built' and still sounds confident."
+          "title": "Design",
+          "body": "The ten entries range from mapping a problem to presenting a solution. “Mapped the steps a member takes to change an address” describes an investigation. “Prototyped a shorter address form” implies a proposed change that someone could try. “Tested the address form with new members” suggests that a test took place. Choose the stage you actually completed."
         },
         {
-          "title": "Customer service, support, and client care",
-          "body": "Support work combines diagnosing problems, explaining options, de-escalating tension, and following a case through to closure. Useful verbs include resolved, troubleshooted, de-escalated, guided, reconciled, and followed up, each suited to a different moment in the customer journey. Choose 'troubleshooted' when your contribution was finding the cause of a fault, and 'resolved' when you can honestly say the issue was closed; those are not interchangeable claims. 'Resolved billing discrepancies for subscription customers by tracing invoice records across two internal tools' shows the duty and the method in one breath. When a metric such as ticket volume or response time is verified, place it near the end of the line so the action remains easy to read on a busy screen."
+          "title": "Sales",
+          "body": "A prospective customer can pass through several hands. Prospected, Qualified, Demoed and Closed name distinct actions. For someone who established that a request met the eligibility criteria and handed it on, “Qualified inbound requests using the account checklist” says what the person contributed without taking credit for a later sale. There are ten entries in this filter."
         },
         {
-          "title": "Operations, logistics, finance, and administration",
-          "body": "Behind-the-scenes roles often improve flow, accuracy, compliance, or cost control, so verbs like streamlined, reconciled, audited, scheduled, consolidated, and standardized are especially useful. Match the verb to the kind of improvement you actually made: 'reorganized' describes changing an arrangement, 'standardized' means making different practices follow one rule, and 'automated' means a machine or script took over a repeated manual step. For example, 'Reconciled monthly vendor invoices against purchase orders to catch duplicate charges before payment' names both the routine and the reason it mattered. These roles are full of careful coordination, and a calm, exact verb usually reads as more credible than an inflated claim to have transformed an entire department single-handedly."
+          "title": "Operations",
+          "body": "Use the ten Operations entries to distinguish keeping a record from checking it or coordinating a response. Tracked fits an order log that you kept up to date. Reconciled fits comparing two sets of records and dealing with differences. Coordinated can describe bringing the warehouse and customer service teams together to arrange a replacement."
         },
         {
-          "title": "Marketing, education, and people leadership",
-          "body": "Communication and leadership roles span creating material, teaching skills, coordinating people, and guiding priorities. Writers and marketers might use drafted, researched, edited, localized, or positioned; educators and trainers can choose instructed, coached, mentored, or facilitated; team leads often reach for delegated, prioritized, aligned, or supervised. Check the difference between facilitation and instruction before choosing: facilitating a workshop means guiding participation, while instructing implies teaching the subject matter directly. A line like 'Facilitated weekly cross-team planning sessions to surface blockers before sprint commitments were finalized' is specific about what the leader actually did. In the action verb finder on this page, filter by the category closest to the role you are applying for, then cross-check two neighboring categories if your work sits between them."
+          "title": "Look outside the list",
+          "body": "The 42 entries include Tested in both Engineering and Design. A category shows one context for a word. It cannot cover every job or every useful verb. If you taught a class, translated a handbook or repaired a bicycle, the everyday verb may already be the best one. Keep it even if it does not appear in a filter."
         }
       ]
     },
     {
       "id": "how-to-choose-verbs",
-      "title": "Choose precise verbs for the work",
-      "body": "Start with the work itself, not a list of impressive words. A strong verb earns its place when it tells a hiring manager what kind of action you took and leaves room for the real context around it.",
+      "title": "A test for two verbs that both sound plausible",
+      "body": "When choosing action verbs for resume experience sections, read each proposed sentence as a reference check. What would a colleague need to have seen in order to confirm it? A small word change can imply ownership of a budget, a decision or an outcome that belonged to someone else.",
       "steps": [
         {
           "title": "Name the action before the outcome",
-          "body": "Write one plain sentence about what you did on a normal Tuesday, using ordinary words. If that sentence is 'I checked incoming purchase orders against warehouse receipts,' underline the core action: checked. Now look for a more exact verb that preserves the same meaning, such as verified, reconciled, or audited. Verified fits confirming accuracy, reconciled fits matching two records against each other, and audited suggests a broader formal review. Choosing among them is a question of fidelity, not decoration. When you filter action verbs for resume use by category, treat the results as candidates for this substitution rather than automatic upgrades; the most specific verb is the one whose dictionary meaning matches the steps you personally carried out."
+          "body": "Write one plain sentence about a normal working day. If it starts with “I checked incoming purchase orders against warehouse receipts,” the action is checking. You can use “Checked purchase orders against warehouse receipts” immediately. Use Reconciled if you also investigated discrepancies and made sure the two records agreed."
         },
         {
-          "title": "Test the verb against the object",
-          "body": "Some verbs naturally take certain objects and sound strained with others. You can 'build' a prototype, 'draft' a proposal, or 'mentor' a junior colleague, but 'mentor' a spreadsheet or 'draft' a team describes the relationship poorly. After picking a candidate from the finder, say the verb and its object aloud together: 'streamlined onboarding checklist,' 'negotiated vendor renewal,' 'refactored authentication flow.' If the pairing sounds unnatural, try a plainer verb before adding extra modifiers. This quick check also catches inflated scope. 'Directed' implies ongoing authority over people or a major initiative, whereas 'coordinated' fits organizing schedules, handoffs, or inputs among several contributors without overstating your position in the reporting line."
+          "title": "Listen to the object",
+          "body": "Read the verb and the next few words together. You can build a prototype, facilitate a discussion or present a recommendation. “Facilitated a prototype” leaves the reader to guess whether you made it, arranged a session around it or collected feedback. Choose the nearest concrete object, then add context."
         },
         {
-          "title": "Separate your action from the team's action",
-          "body": "Resumes often flatten group projects into a single heroic verb, which creates trouble later in an interview. If your team launched a product and you prepared the pricing research, write 'researched competitor pricing tiers' rather than 'launched a product.' Words such as supported, assisted, and contributed get a bad reputation because they are vague, not because collaboration is shameful; they become clear when followed by the exact piece you owned. 'Analyzed support ticket tags to help the product team prioritize search fixes' uses a modest verb and still shows a concrete contribution. Save ownership verbs like led, owned, or spearheaded for cases where you genuinely set direction, made the final call, or carried responsibility for delivery."
+          "title": "Check who held the decision",
+          "body": "A team launched a new booking system. Your assignment was to review reports from the pilot and document repeated problems. “Documented recurring booking errors from the pilot reports” creates a clear interview topic. It also leaves room to explain how another team decided which changes to release."
         },
         {
-          "title": "Cut empty intensifiers and fashionable jargon",
-          "body": "A strong verb rarely needs an adverb such as 'dramatically,' 'single-handedly,' or 'successfully' standing in front of it. 'Successfully negotiated' raises the question of what an unsuccessful negotiation would look like, while 'negotiated a two-year supply contract' already carries the result. Watch also for buzzwords that sound energetic but hide the activity: 'synergized,' 'operationalized,' and 'leveraged' force the reader to translate them back into ordinary work. Replace 'leveraged Excel to improve reporting' with the precise action, such as 'built Excel pivot tables to reconcile weekly sales returns.' Specific tools, audiences, and deliverables give the sentence weight, whereas corporate jargon only makes every candidate sound the same."
+          "title": "Keep a stronger word only if you can explain it",
+          "body": "Improved and Reduced describe a difference between two states. Write down what you compared and over what period. If the only established fact is that you introduced a checklist, say what the checklist covered. You can still describe its purpose without claiming that it worked."
         }
       ]
     },
     {
       "id": "tense-and-consistency",
-      "title": "Match tense to the role and timing",
-      "body": "Tense signals whether work belongs to your current role or a finished chapter. Keep one time frame consistent within a bullet so the reader never has to work out when an action happened.",
+      "title": "Switch between past and present",
+      "body": "The tense filter changes the word shown beside each copy button. Try Engineering and compare Built with Build, then look at Shipped and Ship. This is a quick way to check the spelling of action verbs for resume lines that describe a job you still hold. The tense of the surrounding words remains yours to decide.",
       "steps": [
         {
-          "title": "When present tense fits",
-          "body": "Use present tense for responsibilities you still perform in your current job: manage, reconcile, advise, write, or support. The base form without an -s belongs in a bullet fragment because the implied subject is 'I': write 'Manage weekly inventory counts across two storage locations,' not 'Manages weekly inventory counts.' Present tense works especially well for ongoing duties that have no single completion date. If you also list a completed project from that same current role, shift that particular bullet to past tense rather than stretching present tense over a finished event. Consistency inside each individual line matters more than forcing every bullet on the page into one tense regardless of chronology."
+          "title": "Current routine",
+          "body": "Use the base form for a recurring duty. “Build weekly test reports for the release meeting” describes the work as ongoing. You can leave the subject implied in a bullet. Starting with Builds would sound as if a third person were describing you."
         },
         {
-          "title": "When past tense fits",
-          "body": "Past tense suits previous positions and finished projects, whether the verb ends in -ed or is irregular: negotiated, designed, built, led, and taught. A past-tense verb immediately frames the statement as something completed, which pairs naturally with a measurable outcome such as reducing refund processing time or delivering a migration before a deadline. Be careful with irregular forms when drafting quickly: 'led' is the past of lead, 'taught' is the past of teach, and 'oversaw' is the past of oversee. Do not mix a past-tense opening with a present-tense verb later in the same fragment; write 'Trained new hires and updated the onboarding guide,' never 'Trained new hires and updates the guide.'"
+          "title": "Completed change",
+          "body": "Use past tense for a finished milestone, including one in your current role. “Built a reporting template for release meetings” identifies a deliverable. If you still maintain that template, describe the current routine on a separate line or choose the detail that best matches the opening."
         },
         {
-          "title": "Handling mixed duties in one current job",
-          "body": "Most current roles contain both ongoing routines and completed milestones, so a practical split is to group or order your bullets deliberately. Put present-tense lines for continuing scope near the top if they describe the core of the job, then place past-tense achievement bullets below them, each describing a project that reached a clear endpoint. Another clean approach is to lead with the strongest verified achievement in past tense and follow with two or three present-tense scope lines, keeping the date logic obvious. Avoid switching tense merely to squeeze in a keyword; a recruiter reading quickly notices grammatical wobble before they notice variety. Read the opening verb of every bullet down the page as a vertical list to catch accidental shifts."
+          "title": "A role with both",
+          "body": "Read the first words down the page. Past-tense items should describe finished work and present-tense items should describe current work. A line about a one-time migration may belong above an ongoing maintenance task when the posting specifically asks for migration experience. Keep the dates consistent after moving the lines."
         }
       ]
     },
     {
       "id": "from-verb-to-bullet",
-      "title": "Turn a chosen verb into achievement statements",
-      "body": "Once you have a verb, structure decides how quickly its evidence lands. Our homepage generator shapes your role, task, method, and optional result into three formats without changing your facts.",
+      "title": "Carry one word into a complete example",
+      "body": "Take Coordinated from Operations. On its own it says little. Add a group, a task and the constraint you had to handle. “Coordinated weekend shifts for the campus help desk around exam schedules” describes the work in a single line. When comparing action verbs for resume writing, keep those other details fixed for the first pass. You will see exactly what each verb contributes.",
       "steps": [
         {
-          "title": "Impact-first: lead with the verified result",
-          "body": "An impact-first bullet opens with the outcome and then supplies the action and method, which suits roles where the result is the headline fact. With the verb 'reconciled,' a result-led version could read: 'Reduced month-end variance by flagging duplicate vendor invoices through weekly reconciliation checks,' assuming that reduction is one you can verify. Impact-first phrasing is powerful only when the outcome is genuinely attributable to your work; do not claim a company-wide revenue jump from a narrow administrative task. Keep the verb close to the outcome clause so the sentence does not become a long preamble. This structure works best when you have one clear result and a straightforward explanation of how you contributed to it."
+          "title": "A change in ownership",
+          "body": "“Scheduled weekend shifts” says that you assigned time slots. “Coordinated weekend shifts” leaves room for gathering availability and resolving conflicts across groups. “Documented weekend shifts” suggests that you recorded the outcome. A reader should be able to infer which part of the rota was yours."
         },
         {
-          "title": "Action-method-result: show the working logic",
-          "body": "The action-method-result pattern opens with your chosen verb, adds the method or tool, and closes with the result or purpose. Using the same reconciliation example, it reads: 'Reconciled vendor invoices through weekly cross-checks against purchase orders to catch duplicate charges before payment.' This is often the easiest of the three formats to write cleanly because the verb immediately establishes who did what. It also handles technical and support work well, where the method is the part a hiring manager wants to understand. If you used a specific system, include its real name here; a named tool plus a clear action is more persuasive than an impressive-sounding outcome floating free of any method."
+          "title": "A change in evidence",
+          "body": "If the help desk had full coverage during exams and you can confirm it, you could add that outcome. Otherwise the scheduling constraint is useful on its own. It demonstrates the kind of tradeoff you handled and gives you a starting point for an interview story."
         },
         {
-          "title": "Compact: keep the verb when space is tight",
-          "body": "Compact bullets trim secondary clauses while keeping the action and its most useful context, for example: 'Reconciled vendor invoices against purchase orders to prevent duplicate payments.' Choose compact phrasing near the bottom of a long role description, on a one-page resume where several entries compete for room, or when the surrounding bullets already explain the broader project. Do not confuse short with vague: cutting the method or the object often leaves a generic claim like 'Managed accounts efficiently,' which tells the reader almost nothing. Keep the verb, the concrete object, and the strongest verified detail, and let secondary background go. You can compare all three versions side by side in the Resume Bullet Generator and keep only the wording that fits your page."
+          "title": "A change in audience",
+          "body": "A campus employer may understand the name of the rota system. A reader outside the university is more likely to recognize “shared shift calendar.” Keep the specific product name when the job requires that software and you used it. Otherwise put the work first and remove details that need a glossary."
         }
       ]
     },
     {
       "id": "swaps-and-editing",
-      "title": "Replace tired verbs without stretching the truth",
-      "body": "Some openings are weak because they describe a job title rather than an action. Swap them for a precise verb, then check that the new word still describes the same level of responsibility.",
+      "title": "Six common openings worth revisiting",
+      "body": "Look for a repeated duty label in an older document. These swaps show how to choose action verbs for resume revisions while keeping the original level of responsibility. The example sentences are illustrations. Check the action, setting and object against your own experience before using one.",
       "items": [
         {
-          "title": "Responsible for -> managed or maintained",
-          "body": "Use 'maintained' for keeping a system, calendar, or record accurate; reserve 'managed' for ongoing oversight of a process, budget, or group of people."
+          "title": "Responsible for records",
+          "body": "“Maintained attendance records for the evening course” describes upkeep. “Audited attendance records against signed registers” adds a check against another source. If all you did was enter the numbers from a register, “Entered attendance from class registers” is the closest description."
         },
         {
-          "title": "Helped with -> supported with a named task",
-          "body": "Name the exact assistance: 'researched competitor pricing for the sales proposal' beats 'helped with proposals' without pretending you led the pitch."
+          "title": "Helped with a launch",
+          "body": "Work out what reached the launch team because of you. Perhaps you tested the registration page on a phone, illustrated the setup instructions or organized the rehearsal. Each contribution can stand on its own even when someone else managed the overall launch."
         },
         {
-          "title": "Worked on -> built, drafted, tested, or revised",
-          "body": "Identify which stage was yours. A person who tested a feature should say 'tested,' not borrow 'developed' from an engineering teammate."
+          "title": "Worked on reports",
+          "body": "Drafted, reviewed and presented describe different moments. Name the report and who used it. “Presented weekly stock discrepancies to the purchasing team” tells the reader what the discussion concerned. Use that verb only if you were the one who presented the findings."
         },
         {
-          "title": "Handled -> resolved, processed, or coordinated",
-          "body": "Choose the real handling motion: resolving a complaint, processing refunds, or coordinating handoffs each tells a different story to a recruiter."
+          "title": "Handled requests",
+          "body": "“Prioritized repair requests by severity” gives a rule you followed. “Scheduled repairs with local contractors” adds a coordination task. “Resolved repair requests” is appropriate only if your role included bringing those requests to a conclusion. Choose the part the next employer needs to understand."
         },
         {
-          "title": "Assisted customers -> advised, guided, or resolved",
-          "body": "Specify the customer interaction: advising on product fit, guiding account setup, or resolving a billing question gives far more texture than assistance alone."
+          "title": "Assisted customers",
+          "body": "Think about a particular interaction. Guiding someone through account setup, explaining a return window and arranging an exchange are separate tasks. “Guided new users through account setup during onboarding calls” gives a reader a setting and a clear beginning and end."
         },
         {
-          "title": "Did data work -> analyzed, cleaned, or modeled",
-          "body": "Cleaning removes errors, analyzing draws comparisons or patterns, and modeling builds a structured representation; pick only the work you performed."
+          "title": "Did data work",
+          "body": "Cleaning removes errors from a dataset. Analyzing can mean comparing outcomes or finding a pattern. Modeling involves building a representation of a process or relationship. If you cleaned a file for another analyst, describe the duplicates you removed or the columns you standardized."
         }
       ]
     },
     {
-      "id": "build-and-keep-your-bullets",
-      "title": "From copied verb to a finished resume section",
-      "body": "Copying a verb is only the first step. Carry it into the working generator when you want complete sentences, and keep the bullets you genuinely prefer rather than accepting every suggestion.",
-      "steps": [
+      "id": "without-role",
+      "title": "What if you have no job title yet?",
+      "items": [
         {
-          "title": "Move from a verb to a full draft",
-          "body": "Open the [free resume bullet generator on our homepage](/) and enter your role, the duty you want to describe, and the method or tools you used, adding a result and metric only when you know them. Choose a verb from this finder when the draft needs a sharper opening, then compare the three phrasings the page produces. Because the generator keeps your stated facts, numbers, and units rather than inventing outcomes, the quality of the draft still depends on giving it a real task and a specific method. If a suggestion sounds stronger than your actual role, edit the wording directly instead of hoping the next generation will read your mind. For the full writing method behind each line, see our guide on [how to write resume bullet points](/how-to-write-resume-bullets/)."
+          "title": "Describe a class assignment",
+          "body": "Someone who drew a page layout in a design class might choose Sketched, Wireframed or Prototyped. A drawing of a screen and a working model that classmates could navigate are different outputs. Bring the correct one to an interview and make sure it matches the claim."
         },
         {
-          "title": "Select, pin, and export the keepers",
-          "body": "Generate more than once when you are exploring angles, but treat repeated runs as fresh candidates rather than proof that a new sentence is truer. Pin selected bullets to the visible shortlist as you go, reorder them so your strongest evidence sits first, and delete any line that repeats another achievement. When the list reads cleanly, copy all or save a plain text export that you can paste into your own document. Before sending applications, check that no old sample text survived alongside your real experience. Our [method and privacy notes](/methodology/) explain how drafting stays in your browser, our [privacy policy](/privacy/) states what is kept, and you can reach us through the [contact page](/contact/) if a verb category seems to be missing an important term."
+          "title": "Name an audience",
+          "body": "Instead of claiming to have trained a department, say that you demonstrated the library booking system to new volunteers. You can show the skill of explaining a process without implying that you designed a training program or supervised the people who attended."
+        }
+      ],
+      "body": "Choose the activity closest to a class, volunteer project or student group you worked on. For example, Operations includes Organized and Scheduled. “Organized a campus blood drive” can suggest responsibility for the whole event. “Scheduled volunteer shifts for the campus blood drive” gives a more precise picture if you managed only the timetable."
+    },
+    {
+      "id": "build-and-keep-your-bullets",
+      "title": "Check the copied verb in your own sentence",
+      "body": "Once you have shortlisted action verbs for resume bullets, paste each word beside the task it needs to explain. The copy control transfers one word. On a device that restricts clipboard access, check the pasted text and type the word yourself if necessary. The finder does not send your selection to a resume or save a document for you.",
+      "steps": [
+        {
+          "title": "Draft one line",
+          "body": "Open the [free resume bullet generator on our homepage](/) and type a short duty starting with your chosen action. Set the tense, add your method and include a result only if you can support it. Review the generated wording aloud. A template might change an irregular verb or omit a detail you wanted to keep."
+        },
+        {
+          "title": "Select the version you can defend",
+          "body": "Pin an edited line before moving to another task. The pinned list determines the text export when it contains anything. Check that every line belongs to the right role, then remove the drafting labels from the text file. For a longer editing sequence, see [how to write resume bullet points](/how-to-write-resume-bullets/)."
         }
       ]
+    },
+    {
+      "id": "last-check",
+      "title": "Read the openings as a group",
+      "items": [
+        {
+          "title": "Repetition that helps",
+          "body": "A candidate for a testing role might keep Tested twice because the two lines show different methods. Compare the device, scenario and evidence each line adds. If those are also the same, combine the lines and use the saved space for a different contribution."
+        },
+        {
+          "title": "Repetition that hides work",
+          "body": "Perhaps the second test led you to document a recurring defect and present the findings. One of those actions may be more useful to the reader. Compare action verbs for resume sections in their final order and keep the wording that makes that difference easiest to see. The [method and privacy notes](/methodology/) explain the drafting tool. Read the [privacy policy](/privacy/) before using real work examples. If a category is missing, suggest a verb on the [contact page](/contact/) without including private details."
+        }
+      ],
+      "body": "A final pass over the opening words can reveal a missing part of your experience. Suppose three lines start with Tested, Tested and Tested. If the tasks were genuinely different, make the objects distinct before changing any verbs. A usability test, a software test and a rehearsal of a support script each need a different explanation."
     }
   ],
   "faq": [

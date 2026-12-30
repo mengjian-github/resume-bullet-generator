@@ -1,35 +1,102 @@
 {
-  "title": "Resume Bullet Generator Terms of Use",
-  "description": "Terms for using Resume Bullet Generator: free browser-based bullet drafting, your responsibility for factual accuracy, acceptable use, and liability limits.",
-  "h1": "Terms of Use",
-  "heroText": "By using Resume Bullet Generator, you agree to these terms. The service is a free browser-based writing aid for drafting experience bullets from facts you supply.",
-  "ctas": [
-    {
-      "label": "Open the bullet generator",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "Resume Bullet Generator Terms of Use — The Free Writing Tool",
+  "description": "The terms for using Resume Bullet Generator: what the tool does, what it does not promise, how Supporter plans are billed and what independence means.",
+  "h1": "Resume Bullet Generator Terms of Use",
+  "heroText": "These terms apply when you use Resume Bullet Generator. They describe what the tool does, what you can expect from the owner, and what the tool does not promise. Using the site means you accept them.",
+  "ctas": [],
   "sections": [
     {
-      "id": "acceptable-use-and-accuracy",
-      "title": "Acceptable use and accuracy",
-      "body": "You may use the generator for personal job applications and lawful professional writing. Do not use it to misrepresent your duties, fabricate qualifications, disrupt the site, or attempt to break its browser code. You are responsible for checking every generated or edited line for truth, tense, grammar, and fit with your target role."
+      "id": "what-the-service-is",
+      "title": "What the service is",
+      "body": "Resume Bullet Generator turns the words you type about a job into three resume bullets, all on your device.",
+      "items": [
+        {
+          "title": "Not employment advice",
+          "body": "The tool helps you write. It does not review applications, predict hiring outcomes or give career advice, and it does not judge whether a bullet gets an interview."
+        },
+        {
+          "title": "One job",
+          "body": "It builds bullets from your role, task, method and optional result. It does not write resumes or cover letters."
+        }
+      ]
     },
     {
-      "id": "no-employment-outcome",
-      "title": "No guaranteed outcome",
-      "body": "The tool assembles sentences from templates and a curated verb list. It is not career, legal, or immigration advice, and it makes no promise of interviews, job offers, salary increases, or passing any employer screening process."
+      "id": "your-facts-your-responsibility",
+      "title": "Your facts, your responsibility",
+      "body": "A [worked resume bullet example](/how-to-write-resume-bullets/) shows the shape of the three parts, so you can check your own input before relying on a bullet.",
+      "items": [
+        {
+          "title": "No fabricated numbers",
+          "body": "The tool will not add an invented number or an invented outcome. If a bullet feels wrong, your input is the place to correct it."
+        }
+      ]
     },
     {
-      "id": "content-and-intellectual-property",
-      "title": "Content and intellectual property",
-      "body": "You keep your own input text and may use, edit, and distribute the bullet sentences you produce without restriction. The site's page text, layout, and curated library organization belong to the site; please do not republish the whole verb database or pass the site off as your own service."
+      "id": "use-of-the-tool",
+      "title": "Acceptable use",
+      "body": "Use the tool for your own job search and for helping others with theirs. Do not attempt to break the site, scrape it at scale, or pass off a bullet it wrote as someone else's work.",
+      "items": [
+        {
+          "title": "Automated access",
+          "body": "No automated scraping of the tool or the site without written permission. The tool is meant for a person typing."
+        },
+        {
+          "title": "Availability",
+          "body": "The site is offered as-is. It may be unavailable during maintenance, and no uptime figure is promised."
+        }
+      ]
     },
     {
-      "id": "disclaimer-and-liability",
-      "title": "Disclaimer and liability limits",
-      "body": "The service is provided as is and as available, without warranties of uninterrupted availability or fitness for a particular job search. To the extent permitted by law, Resume Bullet Generator is not liable for indirect losses, lost drafts stored only in your browser session, or decisions an employer makes based on your application. Questions about these terms can be sent through the [contact page](/contact/)."
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The tool works as documented on the [methodology page](/methodology/), and the site makes no warranty that a result will be error-free or the site always available. Use your own judgment before sending anything.",
+      "items": [
+        {
+          "title": "No guarantee of outcome",
+          "body": "No one at this site can promise a result. The writing is yours; you decide what to send."
+        },
+        {
+          "title": "Limitation of liability",
+          "body": "To the extent the law allows, this site is not liable for indirect loss, lost opportunity or decisions you make from a bullet the tool wrote."
+        }
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "title": "Supporter plans",
+      "body": "A Supporter plan is sold by the month and by the year, cancels at the end of the period and is billed by the payment provider. The [pricing page](/pricing/) sets out the price and what it includes.",
+      "items": [
+        {
+          "title": "Ending a plan",
+          "body": "A plan can be cancelled at any time by following the steps in the [refund and cancellation policy](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "site-marks",
+      "title": "Marks and ownership",
+      "body": "The text, code and verb list of Resume Bullet Generator belong to its owner. You may quote short passages with a link, and you may use the output anywhere you like.",
+      "items": [
+        {
+          "title": "Independent site",
+          "body": "Resume Bullet Generator is an independent site and is not affiliated with, approved by or endorsed by any employer, job board, hiring product or company whose product or job title a bullet might mention."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "A change is posted on this page with a new date. Continuing to use the site after a change means the changed terms apply.",
+      "items": [
+        {
+          "title": "Governing law",
+          "body": "These terms are governed by the law of the owner's place of business, without regard to conflict-of-law rules, except where local consumer law gives you a non-waivable right."
+        },
+        {
+          "title": "Questions",
+          "body": "A question about these terms is best sent through the [contact page](/contact/), which says what to include."
+        }
+      ]
     }
   ]
 }

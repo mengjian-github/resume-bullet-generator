@@ -1,0 +1,134 @@
+{
+  "title": "Resume Bullet Generator Pricing — Free Tool and Supporter Plan",
+  "description": "Resume Bullet Generator is free in your browser. The Supporter plan adds hundreds of saved bullet sets, five library devices and early role packs for $5 a month or $48 a year.",
+  "h1": "Resume Bullet Generator Pricing",
+  "heroText": "The generator is free. A Supporter plan is for people who write bullets often: it keeps the sets you save, carries the verb library to every device you write from and opens early role packs.",
+  "ctas": [
+    {
+      "label": "Use the free tool",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Subscribe",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "supporter_monthly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Save 20% — subscribe yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "supporter_yearly",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Free gives you the whole tool. Supporter is one plan, sold by the month or by the year.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0, no account needed. The bullet generator, the action verb library and TXT export, on the device you are using."
+        },
+        {
+          "title": "Supporter — monthly",
+          "body": "$2 for your first month, then $5/mo — new supporters only."
+        },
+        {
+          "title": "Supporter — yearly",
+          "body": "$4 a month, save 20% — billed $48 yearly."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "What separates the plans",
+      "body": "The free plan gives you the tool. Supporter adds the rows below, and nothing here changes what a bullet contains.",
+      "table": {
+        "caption": "Free and Supporter compared",
+        "columns": [
+          "Feature",
+          "Free",
+          "Supporter"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved bullet sets",
+              "Not included",
+              "500"
+            ],
+            "status": "working",
+            "recordKey": "saved-bullet-sets",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Action-verb library devices",
+              "1",
+              "5"
+            ],
+            "status": "working",
+            "recordKey": "library-devices",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Early-access role packs",
+              "Not included",
+              "4"
+            ],
+            "status": "working",
+            "recordKey": "early-role-packs",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Bullets per generation",
+              "3",
+              "3"
+            ],
+            "status": "working",
+            "recordKey": "bullets-per-generation",
+            "observedAt": "2026-12-30"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "intro",
+      "title": "Who the Supporter plan is for",
+      "body": "For a career changer on a third application, a recruiter serving a client, or anyone who keeps one master list and edits it for every job."
+    },
+    {
+      "id": "trust",
+      "title": "Payment",
+      "body": "Verified payment methods are shown at checkout, and the charge appears on your statement under the payment provider's descriptor. The [refund and cancellation policy](/refund/) covers a mistake or a change of mind."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How am I billed?",
+      "answer": "The monthly plan charges $5 a month until you cancel. The yearly plan charges $48 once a year, which works out at $4 a month. The payment provider handles the card; the plan card shows what is charged today."
+    },
+    {
+      "question": "How does the first-month offer work?",
+      "answer": "New supporters can take the first month of the monthly plan for $2. After that first month it renews at $5 a month until you cancel. The offer is for new supporters only."
+    },
+    {
+      "question": "Can I cancel or get a refund?",
+      "answer": "Yes. Cancelling in your account stops the next charge and the plan runs to the end of the period you paid for. A refund is requested through the [contact form](/contact/) within thirty days of the charge; the [refund and cancellation policy](/refund/) gives the steps."
+    },
+    {
+      "question": "Does the free plan need a card or an account?",
+      "answer": "No. The free tool runs in your browser at the [generator](/) with no sign-up and no card. The Supporter plan is the only thing that asks for a card."
+    }
+  ]
+}

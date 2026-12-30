@@ -2,7 +2,7 @@
   "title": "Resume Bullet Generator – Free, Private & No Sign-Up",
   "description": "Use this free Resume Bullet Generator to turn real duties into three concise bullets. Runs locally, needs no sign-up, keeps your facts and invents no metrics.",
   "h1": "Resume Bullet Generator",
-  "heroText": "This free resume bullet generator turns a role, duty, method, and optional result or metric into three distinct resume bullets. Everything runs in your browser: you can generate, edit, pin, copy, and export lines without creating an account or sending your work history to a server.",
+  "heroText": "Give the resume bullet generator one real task. Add how you did it and any result you can support. Compare three drafts, edit the best line and download plain text. No account or resume upload needed.",
   "ctas": [
     {
       "label": "Generate bullets",
@@ -18,154 +18,154 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How the three lines take shape",
-      "body": "Give one duty at a time and add the method you used, plus a result or metric when you have one. The generator combines those facts into three formats: impact-first, action-method-result, and compact.",
+      "title": "Start with what you did on a specific day",
+      "body": "Think of the last time someone handed you work. What arrived, what did you do to it and what did you hand back? That short sequence gives the resume bullet generator enough material for a first pass. One small task with a clear object usually produces a more useful line than a whole job description.",
       "steps": [
         {
-          "title": "Start with one specific duty",
-          "body": "Write the task as a plain fact, such as reconciling weekly invoices or resolving customer returns. A narrow duty gives the sentence one clear verb and keeps unrelated responsibilities out of the line. Role supplies context for word choice, while duty supplies the work itself. Skip job titles you never held and describe the task you actually performed during that shift, project, or term."
+          "title": "Put a verb and an object in Duty",
+          "body": "For example, write “check delivery notes” instead of “warehouse assistant.” The first word helps the generator form the action. Job category records the area of work, but choosing a different category with the same facts does not rewrite your sentences. If your contribution was checking a record, keep that level of responsibility."
         },
         {
-          "title": "Name the method that shaped the work",
-          "body": "Method answers how you did the task: the tool, workflow, checklist, channel, or approach you used. Examples include Zendesk, a weekly audit, cold outreach, or a triage queue. Keep the name exact and familiar, because the generator carries your wording into the sentence instead of substituting a fancier technique or claiming expertise you did not describe."
+          "title": "Describe the method",
+          "body": "Add “a receiving checklist” in Method if that describes how you checked the notes. The middle draft inserts the word “using” before this field. A short noun phrase works well. If the draft says “using using,” remove the first word from your input and generate again."
         },
         {
-          "title": "Choose a structure for the reader",
-          "body": "Impact-first puts a stated result near the front when you supplied one, making it useful for accomplishment-led lines. Action-method-result leads with the verb, connects the task to your method, and closes with the outcome. Compact trims connective words so the fact fits tighter space. All three draw from the same inputs, so none adds a responsibility, tool, or number you left out. For the full formula with worked examples, see the guide on [how to write resume bullet points](/how-to-write-resume-bullets/)."
+          "title": "Compare the three versions",
+          "body": "Impact-first gives your result or metric the most prominent position when you supply one. Action-method-result begins with what you did. Compact keeps fewer details and may leave out the result. Choose the one that preserves what matters to this job. The guide on [how to write resume bullet points](/how-to-write-resume-bullets/) takes one task through a full revision."
         },
         {
-          "title": "Leave optional fields blank cleanly",
-          "body": "When result or metric is empty, the sentence closes on the method, scope, or work itself rather than trailing an empty phrase or dangling preposition. You get a complete clause without a placeholder number. If you later add a real outcome, the new suggestion replaces the earlier set instead of leaving an outdated line beside fresh ones. Read the method notes at [how the generator works](/methodology/)."
+          "title": "Stop when you run out of evidence",
+          "body": "If all you know is that you audited invoice entries, leave the remaining fields empty. One of the drafts will simply say “Audited invoice entries.” Another may contain a short form label. That is an editing prompt to remove before using the line. You can add scope later if you can confirm what you checked. See [how the generator works](/methodology/) for the decisions behind the drafts."
         }
       ]
     },
     {
       "id": "facts-and-privacy",
-      "title": "Your draft stays on this device",
-      "body": "Local browser processing means your entries are assembled on your own device, not posted to a remote writing service. Nothing you type is uploaded for generation, tracked as input, or saved to an account.",
+      "title": "Keep the example useful without naming a customer",
+      "body": "The resume bullet generator builds drafts in this page. A name, phone number, employee ID or customer record rarely helps a reader understand your work. Describe the kind of request you handled and the part you played. “Reviewed account change requests against the service log” gives you something concrete to discuss without identifying a customer.",
       "steps": [
         {
-          "title": "No account and no sign up",
-          "body": "You can open the page, enter a role and duty, and generate three suggestions immediately. There is no sign up form, login gate, email prompt, or usage tier standing between a blank field and your draft. Closing the tab ends the working session, so keep a copy or download before you leave if you want to reuse the lines elsewhere."
+          "title": "Work with a small excerpt",
+          "body": "Type the task in your own words. You do not need to upload a performance review or paste an entire job history. If you share a device, finish editing and save only the lines you need before you leave the page."
         },
         {
-          "title": "No input history on a server",
-          "body": "Because assembly happens locally, there are no resume drafts stored in a site database and no job history attached to a user profile. Input text is not placed in shareable page addresses, which avoids leaking your employer or duties through copied URLs. Read the [privacy policy](/privacy/) and [cookie notice](/cookies/) for the exact handling of browser data."
+          "title": "Keep a copy you control",
+          "body": "Your draft is a working session in the browser. Save the final wording to your document before reloading. The [privacy policy](/privacy/) and [cookie notice](/cookies/) describe the site. A file on a shared device or a paste into another service has its own handling rules."
         },
         {
-          "title": "What leaves this page",
-          "body": "Copying a line or downloading a text file writes only to the destination you choose on your device. The page does not transmit your draft to an outside model or analytics profile as part of generating, editing, or exporting. External links you open yourself lead to their own sites, which apply their own policies once you arrive."
+          "title": "Check the destination",
+          "body": "Paste into a blank line in your document and read what arrived. Some browser settings prevent copying even when you click the button. If the paste is empty or contains older text, select and copy the line yourself or use Export TXT. Delete any temporary download you no longer need."
         }
       ]
     },
     {
       "id": "metrics-and-verification",
-      "title": "Numbers only when they are yours",
-      "body": "Measurable results can strengthen a line, but an invented percentage can sink a credible interview conversation. Supply real figures and units when you know them; otherwise write concrete scope, frequency, or method.",
+      "title": "Decide whether a number belongs in this bullet",
+      "body": "You can use the resume bullet generator with no metric. If a number would make the work clearer, check both its source and what it measures. “Handled 35 tickets per shift” describes volume. “Resolved 35 tickets per shift” makes an additional claim about the outcome. Only the person with access to the relevant records can decide which sentence is defensible.",
       "steps": [
         {
-          "title": "Exact numbers, units, and tools",
-          "body": "Type 12% as 12% and $40,000 as $40,000, and the generator keeps the figure, unit, and scale intact. Product names, software tools, and technical terms follow the same rule: name Salesforce or Python if you used them, and they remain recognizable rather than being paraphrased into vague office skills."
+          "title": "Preserve the unit",
+          "body": "A daily count, a weekly average and a figure for a single busy day describe different workloads. Put the period next to the number. If you worked on only one part of a larger project, make clear whether a count belongs to you, the team or the full department."
         },
         {
-          "title": "Write well without metrics",
-          "body": "Many service, support, and entry-level roles involve duties that never produced a tracked percentage. A line written without metrics can still prove skill by naming the system, the volume you handled if known, the people served, or the quality step you followed. Concrete detail beats a guessed improvement claim that you cannot explain later."
+          "title": "Name a deliverable when a metric is unavailable",
+          "body": "A written handover, a reconciliation file or a revised checklist can finish a strong sentence. Try “Prepared the shift handover from unresolved support requests.” A colleague can picture what arrived and what changed hands. You do not need to claim faster service unless you measured it."
         },
         {
-          "title": "Find honest evidence of scale",
-          "body": "Before concluding you lack measurable results, check schedules, ticket queues, shift logs, project boards, or class rosters you are allowed to consult. Counts such as tickets per shift, students in a workshop, or weekly orders processed are factual measures. Never pull confidential figures from a former employer or publish client names that a confidentiality agreement protects."
+          "title": "Check the starting value",
+          "body": "A reduction of ten reports from a backlog of twenty is different from ten out of a thousand. If the comparison matters, check that both counts cover the same type of work and time span. A verified count alone is useful when you cannot reconstruct the comparison."
         },
         {
-          "title": "Verify every suggestion against your record",
-          "body": "A template can arrange facts, but it cannot confirm that your memory matches your work log. Read each line and ask whether you can give a specific example in an interview. If a phrasing implies sole ownership when teammates shared the work, edit the wording or change the method input until the statement matches what you personally did."
+          "title": "Read it as an interview question",
+          "body": "Imagine someone asking how the improvement happened. If your explanation would immediately qualify the sentence, add that qualification now. When several people contributed, describe what you owned and what the team achieved separately. Take out any result you cannot connect to the work."
         }
       ]
     },
     {
       "id": "tense-and-action-verbs",
-      "title": "Strong verbs and consistent tense",
-      "body": "Begin lines with precise action verbs and keep tense consistent within a position. The built-in action verb finder filters a curated verb list by job category and tense and gives each word a one-tap copy.",
+      "title": "Give the action the right time and scale",
+      "body": "Choose Present for a duty you still perform and Past for a completed task. In the resume bullet generator the tense setting affects the leading action. It cannot reliably revise every verb you typed in the result field. Read the whole sentence aloud to catch a change in time or a phrase that no longer fits the opening.",
       "steps": [
         {
-          "title": "Present tense for current duties",
-          "body": "Use present tense for work you still perform in a current role, such as resolve customer complaints or maintain weekly inventory counts. The action you select stays tied to your tense choice, so an ongoing responsibility reads naturally in the present rather than jumping into a finished event. Achievements already completed inside that same job can use past tense on their own lines."
+          "title": "Describe a recurring responsibility",
+          "body": "“Check delivery notes against receiving records each morning” describes work that continues. Keep the rest of the line in the same time frame. If you used to do it but someone else now owns the process, use past tense even if your job title has stayed the same."
         },
         {
-          "title": "Past tense for finished work",
-          "body": "Use past tense for previous positions, finished projects, internships, and completed coursework, as in audited vendor invoices or coordinated a campus fundraiser. Consistency matters more than variety for its own sake: mixing tenses inside one responsibility makes the timeline hard to follow. Review adjacent bullets in your resume so a single role speaks in one grammatical timeframe."
+          "title": "Give a finished project its own line",
+          "body": "A current employee may have completed a one-time review last summer. “Reconciled delivery records for the warehouse move” makes the boundary clear. A separate line can cover the ordinary duties you perform today."
         },
         {
-          "title": "Pick a verb that matches your part",
-          "body": "Not every verb fits every contribution. Led implies direction over people or a project, whereas coordinated can describe organizing pieces without claiming authority over staff. Assisted and supported are honest choices when you contributed to a larger effort. The [curated action verb library](/action-verbs/) organizes options by job category so you can compare verbs before pasting one into your draft."
+          "title": "Match the verb to the work",
+          "body": "Reviewed means you examined something. Approved means you had authority to accept it. Use the [curated action verb library](/action-verbs/) to see alternatives, then test each one against the decision you actually made. An accurate ordinary word beats a senior title implied by an inaccurate verb."
         },
         {
-          "title": "Retire weak openings",
-          "body": "Career advisers at the [University of Alabama Career Center](https://career.sa.ua.edu/develop/resumes/action-verbs) recommend starting bullets with action verbs rather than opening with tasks. The [San José State University Career Center](https://careercenter.sjsu.edu/resources/resume-cover-letter-guide) likewise advises against openings such as Responsible for and Worked on. Replacing a duty label with a concrete verb immediately shows what you did."
+          "title": "Try a second opening",
+          "body": "The [University of Alabama Career Center](https://career.sa.ua.edu/develop/resumes/action-verbs) publishes a list of verbs. The [San José State University Career Center](https://careercenter.sjsu.edu/resources/resume-cover-letter-guide) offers broader resume guidance. Use a different opening when it clarifies the action. Changing every repeated word is unnecessary."
         }
       ]
     },
     {
       "id": "role-examples",
-      "title": "Try sales, engineering, and support examples",
-      "body": "Use the explicit sample action when you want to inspect a realistic starting point, and switch roles to compare how the same structure sounds across fields. Switching or resetting replaces the old sample cleanly.",
+      "title": "Test the resume bullet generator with its three samples",
+      "body": "Try the built-in examples before entering your own information. Each button supplies an entire set of facts and generates a fresh set of lines. The figures belong to those fictional examples. Focus on which words survive each version and which details you would want to put back by hand.",
       "steps": [
         {
-          "title": "Sales bullet points with a real target",
-          "body": "A sample sales input pairs the role of sales associate with qualifying inbound leads, following up by phone and CRM notes, and a stated result such as booking 18 product demos in one quarter. Impact-first wording foregrounds those 18 demos, while the compact version keeps CRM follow-up visible. Replace the sample figures with your own pipeline numbers before using any line."
+          "title": "Sales",
+          "body": "Load sample uses qualifying inbound leads, follow-ups and CRM notes, booking product demos and 18 per quarter. You can see the number in the first draft. The middle draft describes the follow-up work but omits the number. Check what the eighteen refers to before connecting it to either leads or demos."
         },
         {
-          "title": "Software engineering bullets with tools intact",
-          "body": "Software engineering bullets can draw on specific systems rather than generic teamwork claims. A sample developer scenario names reducing form validation errors by fixing input checks in React and Jest, with a stated defect drop supplied by the user. Because tool names pass through unchanged, the output can preserve React, Jest, or SQL instead of smoothing them into technical duties."
+          "title": "Engineering",
+          "body": "Engineering sample combines form validation work with React and Jest. A percentage appears among the inputs. Ask whether it measures a change in reported defects, validation failures or something else. Without a definition, a sentence naming the testing work may be more accurate than a number by itself."
         },
         {
-          "title": "Customer service bullets without pressure to invent",
-          "body": "Customer service bullets often rely on service quality, resolution process, and volume. A support sample enters handling billing questions, using Zendesk macros and escalation guidelines, and resolving 35 tickets per shift as the optional metric. If your queue volume is unknown, leave the metric blank and let the channel, escalation steps, and type of inquiry carry the line."
+          "title": "Support",
+          "body": "Support sample uses billing questions, Zendesk macros and escalation guidelines. Its volume is expressed in tickets per shift. Compare the first and third drafts. One draws attention to volume and the other to the method. Choose based on what the reader needs to understand about the role."
         },
         {
-          "title": "Reset before your own facts go in",
-          "body": "Loading a sample is a deliberate choice, never a hidden prefill that masks empty fields. Starting over clears the entire sample from every field, so an employer, metric, or task from the demonstration cannot linger beside your own details. Generating again after editing refreshes all three suggestions from current inputs, which prevents stale text from mixing with a revised duty."
+          "title": "Start your own draft",
+          "body": "Use Clear everything once you have finished experimenting. Check that no sample values remain in the method, result or metric fields. A previously pinned sample may survive a new generation, so look at the pinned list before downloading anything."
         }
       ]
     },
     {
       "id": "edit-pin-export",
-      "title": "Edit, pin, and take your lines",
-      "body": "Treat the first three suggestions as working drafts. Edit their wording, pin the lines worth keeping, arrange their order, and export only what belongs on your resume.",
+      "title": "What ends up in your text file?",
+      "body": "The resume bullet generator keeps your current three drafts separate from pinned lines. With nothing pinned, Export TXT writes all three drafts. Once you pin a line, the file contains just the pinned selection in its displayed order. Try the difference with a sample before preparing several bullets for a real application.",
       "steps": [
         {
-          "title": "Revise and regenerate safely",
-          "body": "Every generated bullet remains editable text, so you can shorten a phrase, adjust a preposition, or restore a technical term that reads better your way. Changing role, duty, method, result, metric, or tense and generating again rebuilds the set from the latest entries. You never have to guess whether an untouched suggestion still reflects an earlier input."
+          "title": "Edit before pinning",
+          "body": "Save changes to the wording, then pin the finished version. A pin is a copy of the text at that moment. Revising the draft later does not automatically replace the earlier pin. Remove the old pin and add the revision to avoid exporting the wrong line."
         },
         {
-          "title": "Pin a shortlist in your order",
-          "body": "Pin selected bullets to keep promising versions in one visible list while you compare other runs. Reorder pinned entries to lead with your strongest evidence for a particular posting, and delete any line that duplicates another duty. Individual copy takes one line to the clipboard, while copy all transfers the retained group together."
+          "title": "Regenerate after changing the input",
+          "body": "The last draft can stay visible after an input change. Export waits until you generate again. Look at the pinned list when the new suggestions appear. It may still contain lines from the previous task. Remove any example that belongs to a different application."
         },
         {
-          "title": "Plain text export that travels cleanly",
-          "body": "The download produces a UTF-8 TXT file containing the lines you kept in the order you arranged them. Because it is plain text export without decorative columns or embedded graphics, you can paste it straight into a document editor and apply your own resume typography. UTF-8 encoding also preserves accented characters in names, teams, or international tool labels."
+          "title": "Check labels in the download",
+          "body": "A TXT file includes format names such as Compact at the start of the lines. Remove these editing labels in your final document. Copy all gives the selected wording without those labels. Check the line breaks after pasting, especially if your resume template adds its own bullet symbols."
         },
         {
-          "title": "Print and narrow-screen checks",
-          "body": "Use print when you want a paper copy for a career-center review or interview practice notes. On a narrow phone screen, keep one eye on the input summary above each suggestion so a pinned line never surprises you by belonging to a different duty. Exported order follows the visible pinned list on both phone and desktop layouts."
+          "title": "Review in the final layout",
+          "body": "A sentence that looks short on a phone may wrap awkwardly under a job title. Read the document at its actual page size and check where dates and names break. Cut duplicated context before removing the words that identify your contribution."
         }
       ]
     },
     {
       "id": "tailoring-and-examples",
-      "title": "Tailor facts to one job posting",
-      "body": "A generic list of duties makes a reader hunt for relevance. The resume bullet generator gives you raw material; matching the posting's real priorities is what makes those lines earn space.",
+      "title": "Read the examples as changes in evidence",
+      "body": "Compare the first two columns below. The stronger wording introduces details such as an outreach channel or a team size. The resume bullet generator cannot recover those details from an empty field. Look for the extra facts you would need before making a similar edit to your own application.",
       "steps": [
         {
-          "title": "Read the before-and-after gap",
-          "body": "These published examples from the [San José State University Career Center](https://careercenter.sjsu.edu/resources/resume-cover-letter-guide) show why vague responsibility labels underperform. Each after version answers what the person did and how, and the second quantifies growth with 20%. Notice that none needs extra duties; the detail was already present in the stronger version's channels, team size, and outcome."
+          "title": "Distinguish illustration from personal history",
+          "body": "See the [San José State University Career Center](https://careercenter.sjsu.edu/resources/resume-cover-letter-guide) for resume guidance. The examples below illustrate the difference between a duty and an action. A figure such as the registration increase belongs to an example. Use only your own verified figures in a real application."
         },
         {
-          "title": "Mirror posting language honestly",
-          "body": "Read the job description and note recurring skills, tools, and industry terms, then bring only the terms that match your background into method or duty. San José State recommends keeping most bullet points to one or two lines and placing your most relevant section higher. Shortening a line after export is normal when you move it into your resume document."
+          "title": "Read one requirement at a time",
+          "body": "A posting that asks for careful record keeping may be better served by the method you used to catch discrepancies than by your largest workload figure. Write down what a reader should learn from this particular bullet and cut whatever distracts from it."
         },
         {
-          "title": "Build achievement statements from evidence",
-          "body": "Turn your strongest pinned lines into achievement statements by leading with the result only when the outcome is genuinely yours to claim. Otherwise lead with the action and method that prove the skill. Keep dates, job titles, and employment facts aligned with the rest of your resume so one polished line never contradicts another part of your history."
+          "title": "Keep the same history across versions",
+          "body": "Tailoring can change the order of your examples and the level of detail. It should leave dates, responsibilities and the meaning of the results intact. Before sending two applications, compare the account of the same project in each one."
         }
       ],
       "table": {
@@ -224,31 +224,31 @@
     },
     {
       "id": "limits-and-support",
-      "title": "Where the tool stops and help starts",
-      "body": "This tool writes concise English bullet lines, not complete resumes, and no generator can guarantee an interview or job offer. Treat its output as editable suggestions checked against your own experience.",
+      "title": "When a suggestion sounds wrong",
+      "body": "The resume bullet generator uses sentence patterns. If the result reads awkwardly, look at the first word of the duty, remove duplicate connectors and check irregular verbs. A suggestion can be grammatically tidy and still give the wrong impression about who owned the work. Keep control of the final edit.",
       "steps": [
         {
-          "title": "One duty works better than a life story",
-          "body": "Pasting an entire paragraph of six responsibilities into the duty field forces three short sentences to compete for attention. Split that paragraph into separate tasks and run the ones most relevant to the posting. Role gives context, but a specific task plus a concrete method produces cleaner grammar than a list of unrelated chores."
+          "title": "Simplify the input",
+          "body": "Split two unrelated tasks into separate runs. A duty that already begins with “I was responsible for” gives the tool little help in finding the main action. Enter “coordinate weekly deliveries” and review the result before adding another clause."
         },
         {
-          "title": "English phrasing and grammar judgment",
-          "body": "Templates are built for natural English phrasing and standard sentence rhythm. A highly technical acronym or unusual proper noun will pass through intact, which can still produce a dense phrase when combined with a long method string. Read every line aloud once and edit any spot where two modifiers collide or a sentence runs past your preferred length."
+          "title": "Check the outcome",
+          "body": "Keep a completed result distinct from an intended goal. “Prepared a checklist to reduce omissions” gives a purpose. “Reduced omissions” claims a measured change. Choose the first if the checklist was delivered but no one measured its effect."
         },
         {
-          "title": "Independent site and honest boundaries",
-          "body": "Resume Bullet Generator is an independent site and is not affiliated with, sponsored by, or endorsed by any brand or software name mentioned in examples. Tool names appear only to illustrate accurate wording. Use of the service follows the [site terms](/terms/), including keeping the facts you submit and publish in your resume truthful."
+          "title": "Review the wording yourself",
+          "body": "Use the resume bullet generator as a drafting aid. It cannot verify employment history, assess an employer's screening system or predict an interview. See the [site terms](/terms/) for more information."
         },
         {
-          "title": "Report a sentence that misses the mark",
-          "body": "If a generated line drops a unit, distorts tense, or leaves broken grammar when optional fields are blank, write through the [contact form](/contact/) with the role, duty, method, optional values, tense chosen, and the output you received. Do not include confidential employer records or personal identifiers; a short description of the broken phrasing is enough to reproduce the issue."
+          "title": "Describe a problem safely",
+          "body": "If a verb changes incorrectly, send a fictional example through the [contact form](/contact/). Include the tense and the words that came out wrong. Leave private details, confidential figures and whole resumes out of the message."
         }
       ]
     },
     {
       "id": "write-next-bullet",
-      "title": "Turn your next duty into bullets",
-      "body": "Bring one real task from your latest role back to the work area and [generate your next three bullets](/#generator) while the details are fresh."
+      "title": "Try a second responsibility",
+      "body": "Return to the resume bullet generator with one other task from the same role and [generate your next three bullets](/#generator). Give the new line a different purpose. If the first explained how you checked a delivery, the second might show how you handled an exception and who received your handover."
     }
   ]
 }
