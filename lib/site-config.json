@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:14bde2133bc20100ba4395c211cc3f6bc6bb1a41e19748e61a8eb3ab2208ceca",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/action-verbs/",
@@ -70,7 +70,7 @@
       ],
       "copyContractRef": "copy:2b84c75aaa98863b7acb456c2bc8d418015300e76f7c964f863b2a4de31f2f4a",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/methodology/",
@@ -216,7 +216,7 @@
       "description": "Write resume bullet points that stay true to your facts: a simple action-method-result formula, honest lines without metrics, tense and length checks.",
       "index": true,
       "navLabel": "How to Write Bullets",
-      "lastModified": "2026-12-29",
+      "lastModified": "2026-12-31",
       "canonical": "/how-to-write-resume-bullets/"
     },
     {

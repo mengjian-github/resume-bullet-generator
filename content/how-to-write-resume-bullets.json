@@ -2,7 +2,7 @@
   "title": "How to Write Resume Bullets — Action, Method, Result (with Examples)",
   "description": "Write a resume bullet in three parts: action verb, method, result. Before-and-after examples with and without numbers, then build three bullets in your browser.",
   "h1": "How to Write Resume Bullets That Keep Your Facts",
-  "heroText": "Learning how to write resume bullets comes down to three parts: an action verb, the method you used, and a result you can stand behind. Every rule below is the one the [Resume Bullet Generator](/) applies to the three lines it builds from your role, task, method and result.",
+  "heroText": "This guide shows how to write resume bullet points that name an action, explain your method and give a result you can defend. The [Resume Bullet Generator](/) uses your role, task, method and result to draft three lines.",
   "ctas": [
     {
       "label": "Try the resume bullet generator",
@@ -28,8 +28,8 @@
           "body": "The verb gives the reader a picture of the work, the method shows how you do it, and the result shows what changed. Read the three answers back to yourself — do they describe the same job, or have they drifted into three different jobs?"
         },
         {
-          "title": "The four pieces that answer how to write resume bullets, whatever the role",
-          "body": "Knowing how to write resume bullets for a hospital shift and for a software team means answering the same four short questions. A nurse, a forklift driver, and an analyst all answer them. The answers change; the questions never do."
+          "title": "Four questions for any role",
+          "body": "To decide how to write resume bullet points for a particular job, ask what you did, how you did it, who relied on it and what changed. A nurse might describe a handoff between shifts. A warehouse worker might explain a loading check."
         },
         {
           "title": "The one job the bullet leaves out",
@@ -41,7 +41,7 @@
         },
         {
           "title": "Where these rules come from",
-          "body": "The formula, the rewrites and the limits are the same checks the generator runs before it shows a line. [How this site's bullet engine works](/methodology/) explains the model it draws on; this page is the writing advice underneath it."
+          "body": "The tool arranges your inputs into drafts. The checks below are for you to apply when you read each line. [How this site's bullet engine works](/methodology/) explains how the drafts are built."
         }
       ]
     },
@@ -90,12 +90,12 @@
     },
     {
       "id": "before-after-examples",
-      "title": "Before and after: four rewrites",
+      "title": "Before and after by role",
       "body": "The before lines answer who owned the work. The after lines answer what the work changed. Every rewrite below drops responsibility language and keeps the one fact that lets a reader say whether it happened.",
       "items": [
         {
-          "title": "Sales — 18 accounts to 31",
-          "body": "Before: \"Responsible for managing a sales territory.\" After: \"Grew a 60-account territory from $18k to $31k in monthly recurring revenue by running weekly account reviews.\" The figure does not change with the tense. Reading the pair side by side is how most people learn how to write resume bullets for sales."
+          "title": "Sales — growth in monthly recurring revenue",
+          "body": "Before: \"Responsible for managing a sales territory.\" After: \"Grew a 60-account territory from $18k to $31k in monthly recurring revenue by running weekly account reviews.\" When deciding how to write resume bullet points for sales, separate the size of the territory from the revenue it earned."
         },
         {
           "title": "Customer service — no figures at all",
@@ -115,7 +115,7 @@
         },
         {
           "title": "Input, output, and what the rewrite did not touch",
-          "body": "For the sales line the input was a title and a territory; the output added the two revenue figures the writer already held. The rewrite never named a customer count or a sales tool, because neither was in the input."
+          "body": "The sales rewrite needs three facts from the writer. The territory covered 60 accounts, the rep reviewed accounts weekly, and monthly recurring revenue rose from $18k to $31k. The original duty alone tells us none of that. Leave out any detail you cannot confirm."
         },
         {
           "title": "Warehouse — a shift that was never measured",
@@ -207,23 +207,23 @@
     {
       "id": "use-the-tool",
       "title": "Run the checklist in the generator",
-      "body": "Checklist in hand, the working generator does the rest — the fastest way to see how to write resume bullets on your own facts. It is free, with no sign-up, inside your browser.",
+      "body": "To practice how to write resume bullet points from your own notes, try one duty in the free browser tool. Compare each draft with the facts you entered. No sign-up is required.",
       "steps": [
         {
-          "title": "Type the four facts, not a sentence",
-          "body": "Enter the role, the task in plain words, and the method you used. Add the result and metric only if you already know them. The generator keeps your numbers, units, and tense exactly as you typed them."
+          "title": "Enter the three required fields",
+          "body": "Enter your role, the task in plain words and the method you used. Add a result or metric only if you know it. Check each draft for missing or repeated figures before using it."
         },
         {
           "title": "Read all three, then pick one",
-          "body": "The three outputs are distinct versions of the same fact set, not three ways of saying one sentence. Copy the one that fits the space on your resume with its own copy control."
+          "body": "Compare the three versions and copy the one that fits the space on your resume. Make any final edits in your resume document."
         },
         {
           "title": "Clear the sample, then start your own bullet",
-          "body": "The generator opens with a filled sample. When you begin your own line, clearing the sample replaces it entirely, and edits to the fields drop suggestions that were built from the text you just changed."
+          "body": "Clear the filled sample before you start. After changing a field, generate again to refresh the suggestions. Switching examples can leave earlier pins in place, so review the pinned list before exporting."
         },
         {
-          "title": "Export and keep the order you chose",
-          "body": "Export a UTF-8 TXT file of the bullets you kept, in the order you set, and print the sheet when you want a paper copy. Nothing you type is uploaded, so the file is the only copy that leaves. The steps behind that process are set out on the [methodology page](/methodology/), and the [privacy policy](/privacy/) lists what the page stores."
+          "title": "Check which lines will go into the file",
+          "body": "The TXT download contains only pinned lines if you have any. With no pins it contains the current suggestions. Open the file to check the lines, or print the sheet for a paper copy. The [methodology page](/methodology/) describes the process and the [privacy policy](/privacy/) lists what the page stores."
         }
       ]
     }
@@ -231,7 +231,7 @@
   "faq": [
     {
       "question": "How long should a resume bullet be?",
-      "answer": "One sentence, ideally one and a half lines of a standard resume. If it wraps to three lines, shorten the method clause first and keep the verb and the result intact. The generator's compact version is the shortest of the three and is designed to still hold every fact you typed."
+      "answer": "Aim for one sentence that takes a line or two on your resume. If it wraps to a third line, shorten the method clause first. The compact draft can omit the result, so check for a missing number or outcome before you copy it."
     },
     {
       "question": "How many bullets should one job have?",
@@ -255,11 +255,11 @@
     },
     {
       "question": "What if the guide's rules and the generator's output disagree?",
-      "answer": "Send the input and the line you expected through the message form on the [contact page](/contact/), and the two get read side by side. Nothing you type is stored on a server, so paste the sentence you meant rather than a link to it."
+      "answer": "Use the wording that accurately describes your work. To report a mismatch, send an anonymized example and the line you expected through the [contact page](/contact/). Leave out real names and confidential details."
     },
     {
       "question": "Is it worth reading a full guide before you write your first bullet?",
-      "answer": "Read the four rewrites and the no-metrics lines first; they set the standard in a few minutes. Then skim the rest while your own draft is open beside it, since the rules make more sense applied to a real sentence."
+      "answer": "Start with the before-and-after example closest to your job. If you have no figures, read the examples that describe an observable change. Then keep your draft open and check it against the advice as you go."
     }
   ],
   "path": "/how-to-write-resume-bullets/",
