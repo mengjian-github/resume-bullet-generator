@@ -1,6 +1,7 @@
 "use client";
 
 import { AccountArea } from "../AccountArea";
+import { FontLoader } from "./FontLoader";
 import { ShipsiteHeaderMenu } from "../ShipsiteHeaderMenu";
 
 import Link from "next/link";
@@ -33,6 +34,7 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
   const links = headerLinks(config);
   return (
     <header className="rbg-header resume-bar">
+      <FontLoader />
       <div className="rbg-header-inner ss-container">
         <Link className="rbg-brand" href="/">
           {config.brandLogo ? (

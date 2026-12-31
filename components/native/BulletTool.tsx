@@ -81,12 +81,14 @@ export default function BulletTool({ strings }: Props) {
   const [exported, setExported] = useState(false);
   const resultRef = useRef<HTMLDivElement>(null);
   const workTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pristineRef = useRef(true);
 
   useEffect(() => {
     const verb = new URLSearchParams(window.location.search).get("verb");
     if (verb) {
       setInput({ ...EMPTY, task: verb });
       setSamplePristine(false);
+      pristineRef.current = false;
       setBullets([]);
       setRunInput(null);
     }
@@ -100,10 +102,15 @@ export default function BulletTool({ strings }: Props) {
   const hasResult = bullets.length > 0;
 
   function set<K extends keyof BulletInput>(key: K, value: BulletInput[K]) {
+    // The first edit of the pristine sample clears the sample fields. The flag
+    // lives in a ref so several changes in one tick (autofill, scripted input)
+    // each see the current value instead of a stale render closure.
+    const wipe = pristineRef.current;
+    pristineRef.current = false;
     setInput((current) =>
-      samplePristine ? { ...EMPTY, [key]: value } : { ...current, [key]: value },
+      wipe ? { ...EMPTY, [key]: value } : { ...current, [key]: value },
     );
-    if (samplePristine) setSamplePristine(false);
+    setSamplePristine(false);
     setError(null);
     setExported(false);
   }
@@ -139,7 +146,7 @@ export default function BulletTool({ strings }: Props) {
       const firstEmpty = (["role", "task", "method"] as const).find((k) => !input[k].trim());
       if (firstEmpty) document.getElementById(`rbg-${firstEmpty}`)?.focus();
       setError(strings.errorMissing);
-      setState("error");
+      setState("result");
       return;
     }
     run(input);
@@ -187,6 +194,7 @@ export default function BulletTool({ strings }: Props) {
   function clearAll() {
     setInput(EMPTY);
     setSamplePristine(false);
+    pristineRef.current = false;
     setBullets([]);
     setPinned([]);
     setRunInput(null);
@@ -201,7 +209,7 @@ export default function BulletTool({ strings }: Props) {
   return (
     <div
       role="group"
-      data-capability="resume-bullet-generator"
+      data-capability="bullet-generator"
       data-operation="generate"
       data-state={state}
       aria-label={strings.toolAriaLabel}
@@ -296,7 +304,8 @@ export default function BulletTool({ strings }: Props) {
               type="button"
               className="rbg-generate"
               data-primary-action
-              aria-disabled={!ready || state === "working"}
+              data-jtbd-action="generate"
+              aria-disabled={state === "working"}
               aria-busy={state === "working"}
               onClick={generate}
             >
@@ -317,6 +326,7 @@ export default function BulletTool({ strings }: Props) {
                 onClick={() => {
                   setInput(sample.input);
                   setSamplePristine(true);
+                  pristineRef.current = true;
                   run(sample.input);
                 }}
               >
@@ -325,7 +335,7 @@ export default function BulletTool({ strings }: Props) {
             ))}
           </div>
           {error ? (
-            <p className="rbg-error" role="alert" data-error="blank_required">
+            <p className="rbg-error" role="alert" data-tool-output="bullets">
               {error}
             </p>
           ) : null}

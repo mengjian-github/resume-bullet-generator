@@ -15,10 +15,11 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-31 · Homepage webfonts load after hydration via components/site/FontLoader.tsx (mounted in SiteHeader); lib/site-config.json "fontLinks" must stay empty — never re-add the Google Fonts css2 URLs there. — why: PageRenderer emits fontLinks as render-blocking stylesheets; two cross-origin round trips held first paint to LCP 5.1s/3.7s (patrol change chg_ux_f2ad297c31585466). Empty fontLinks + post-hydration loader keeps the same fonts (Archivo headings, Atkinson Hyperl (from run_44650232-9ad)
 
 ## Open issues
 _(none yet)_
 
 ## Lessons
+- 2026-12-30 · In this run read_file returns a stale/different version of files the agent wrote earlier (e.g. BulletTool.tsx showed SAMPLES imported from bullet-engine, but the real file defines SAMPLES locally and imports generateBull — why: t13: read_file(BulletTool.tsx) showed imports/exports that do not exist on disk (SAMPLES/toPlainText/MAX_LENGTHS not exported by bullet-engine.ts); cat revealed the real file. tsc passed because the real imports are valid. Editing from the read_file version wo (from run_ff2ea7eb-2d5)
 - 2026-12-28 · 本工作区设计阶段云浏览器可能未开启（render_draft 返回 owner_browser_unavailable:cloud_browser_held），出图失败后工具明确禁止本阶段重试，应先写好草稿并用 self_check_draft 清零源码问题。 — why: 2026-12 设计运行中 render_draft 因站长未开启云浏览器额度无法执行；契约本身可由 check_design 完整验收。 (from run_332457d0-6e1)
