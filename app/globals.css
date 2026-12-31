@@ -1005,3 +1005,21 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
   padding: 12px 14px;
 }
 .rbg-table-checked { margin-top: 10px; }
+/* Only the seven-card section of the guide. */
+@media (min-width: 60rem) {
+  #common-mistakes > .rbg-cards:has(> .rbg-card:nth-child(7):last-child) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    & > .rbg-card { grid-column: span 2; }
+    & > .rbg-card:nth-child(n + 4) { grid-column: span 3; }
+  }
+}
+
+/* Keep neighboring article actions distinct in either direction. */
+.rbg-main:has(#common-mistakes) .rbg-closing-line:has(> .rbg-closing-cta + .rbg-closing-cta) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  & > .rbg-closing-cta { color: var(--white); }
+  & > .rbg-closing-cta:hover { text-decoration: underline; }
+}

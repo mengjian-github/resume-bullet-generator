@@ -2,7 +2,7 @@
   "title": "Resume Bullet Generator — Free, No Sign-Up, Runs in Your Browser",
   "description": "Type your role, task and method, get 3 resume bullets that keep your own words, numbers and tense. No AI, no upload, no account. Edit, copy or export TXT.",
   "h1": "Resume Bullet Generator",
-  "heroText": "Type one duty, the way you did it and any result, and this resume bullet generator returns three distinct bullets that start with an action verb and keep every number, unit, tool and tense exactly as you typed it. It is free, needs no sign-up, never uses AI, and nothing you write is uploaded: the engine runs in your browser, so a finished set can be copied, edited, exported as UTF-8 TXT or printed on the spot.",
+  "heroText": "Enter your job title, one duty and how you did it. This resume bullet generator gives you three drafts to compare. Add a figure if you want the first line to lead with it. The tool runs in your browser without AI, uploads or sign-up. Copy a line into your resume to edit it, export a UTF-8 TXT file or print the page.",
   "ctas": [
     {
       "label": "Generate my three bullets",
@@ -21,7 +21,7 @@
     {
       "id": "answered-summary",
       "title": "What this resume bullet generator gives you",
-      "body": "One duty in, three paste-ready bullets out: this free resume bullet generator starts each line with an action verb, names the method you used and closes on the result you gave. Nothing is added to your words except the structure that makes the line readable.",
+      "body": "This free resume bullet generator shows three ways to describe one duty. Compare the outcome in Impact-first with the steps in Action-method-result. When space is tight, check whether Compact still includes the detail that matters for this job. If only the opening word is weak, pick it from the [action verbs for resume](/action-verbs/) filter first, then bring it back here.",
       "items": [
         {
           "title": "Which shape to paste first",
@@ -29,38 +29,38 @@
         },
         {
           "title": "Two duties, two runs",
-          "body": "A single bullet that carries two duties tends to read as vague. Generate the first duty, pin the line you want to keep, then run the second duty and drag both into the order the posting lists them; this resume bullet generator keeps every pinned line on the sheet."
+          "body": "A single bullet that carries two duties can sound vague. In the resume bullet generator, pin a line from the first duty before generating the second set. Pin a second line to add it to your shortlist."
         },
         {
           "title": "One job, several duties",
-          "body": "Work through the resume from the most recent role down. Each run leaves its three lines on the sheet until you export or clear them, so a full section can be assembled from several runs before a single copy all press."
+          "body": "Work through your resume from the most recent role down. Each run replaces the three drafts. Pin the lines worth keeping before the next run, then use Copy all to take the shortlist into your document."
         }
       ]
     },
     {
       "id": "worked-example",
       "title": "A worked example, start to finish",
-      "body": "Below is an input typed the way a job seeker would type it, with the metric left for the last field. The three lines are what the generator returns, unchanged, inside its compact draft file.",
+      "body": "Try this example with Past (led) selected. Put the figure in Result and leave Number and unit blank. Compare the drafts before you decide which one to paste into your resume.",
       "steps": [
         {
           "title": "What you type",
-          "body": "Role: sales associate. Task: organized the store's seasonal display. Method: grouped stock by category and wrote shelf labels. Result: store sales rose 12% that quarter. Two sentences, one duty, one figure."
+          "body": "Job title: sales associate. Task or duty: organized the store’s seasonal display. Method: grouped stock by category and wrote shelf labels. Result: store sales rose 12% that quarter."
         },
         {
           "title": "Bullet one — impact first",
-          "body": "Raised store sales 12% that quarter by organizing the seasonal display and grouping stock by category. The figure arrives before the method, so the line does its work within a glance."
+          "body": "Look for “Store sales rose 12% that quarter” at the start. This version leads with the outcome. Read the phrase after “via” aloud before you use it."
         },
         {
           "title": "Bullet two — action, method, result",
-          "body": "Organized the seasonal display by grouping stock by category and writing shelf labels, lifting store sales 12% that quarter. The verb opens, the how follows, the outcome closes."
+          "body": "The second draft opens with “Organized the store’s seasonal display” and closes with the sales result. In your document, you could tighten it to “Organized the seasonal display by grouping stock and writing shelf labels. Store sales rose 12% that quarter.”"
         },
         {
           "title": "Bullet three — compact",
-          "body": "Grouped stock by category to lift store sales 12% across one quarter. Fewer words, same figure, same quarter, no dropped fact."
+          "body": "The short draft keeps the display, stock grouping and shelf labels. It drops the sales figure and the quarter. Choose this version if the task matters more than the reported increase."
         },
         {
           "title": "Check the output against the input",
-          "body": "Read each returned line and tick the 12% figure, the words that quarter and the shelf labels. If any of the three moved, shortened or disappeared, the input was edited after generating and the sheet should be cleared and run again."
+          "body": "Check the 12% against your sales report. A rise during the quarter does not prove that the display caused it. Keep the time frame and avoid claiming credit for the entire increase."
         },
         {
           "title": "Run the same input a second time",
@@ -68,7 +68,7 @@
         },
         {
           "title": "The same duty with no number",
-          "body": "Drop the result field. The first line becomes Arranged the store's seasonal display by grouping stock by category., and the method and the display still carry the line; no figure appears in any of the three."
+          "body": "Clear Result, leave Number and unit empty and generate again. The first draft now opens with “Organizing the store’s seasonal display” and includes the method. None of the drafts mentions a sales increase."
         }
       ],
       "table": {
@@ -82,7 +82,7 @@
           {
             "cells": [
               "Impact first",
-              "Raised",
+              "Rose, after “Store sales”",
               "12% that quarter"
             ]
           },
@@ -96,8 +96,8 @@
           {
             "cells": [
               "Compact",
-              "Grouped",
-              "12% across one quarter"
+              "Organized",
+              "Neither appears"
             ]
           }
         ]
@@ -106,7 +106,7 @@
     {
       "id": "how-it-works",
       "title": "How to write your three bullets",
-      "body": "You need one duty and one method; the result and metric fields are optional. Work down the four steps and press generate once at the end.",
+      "body": "Fill in Job title, Task or duty and Method. Result and Number and unit are optional. Pick the tense before you generate.",
       "steps": [
         {
           "title": "Name the role and the duty",
@@ -118,11 +118,11 @@
         },
         {
           "title": "Add a result if you have one",
-          "body": "Paste the outcome and the figure with its unit, such as 12% or 3 weeks. If the job left no clean number, leave both fields blank and the bullets land on your method instead."
+          "body": "If sales rose 12% last quarter, put the full outcome in Result. To lead with the number instead, type “12%” in Number and unit and keep that figure out of Result. Leave both fields blank if you can only verify the duty and method."
         },
         {
           "title": "Edit, pin and take it away",
-          "body": "Edit any bullet in the sheet, pin the one you want to keep, reorder the rest, then copy all or export a UTF-8 TXT file. Press generate again only after changing the input."
+          "body": "Edit the inputs and generate again if a fact is wrong. Pin the lines you want in order. Use Copy all or Export TXT, then polish the wording in your document."
         },
         {
           "title": "Pick the right tense before you generate",
@@ -134,7 +134,7 @@
         },
         {
           "title": "Swapping the verb by hand",
-          "body": "Edit a bullet and the sheet keeps your wording from that point on, so a stronger opening verb you picked yourself stays put. Reorder, then copy all or export the set as mentioned above; the file shows the lines exactly as they appear on screen."
+          "body": "To replace the opening verb, copy the line into your resume and edit it there. For a new set of drafts, change Task or duty and generate again. Check the pinned lines separately because they keep their earlier wording."
         },
         {
           "title": "Pasting the export into a document",
@@ -154,7 +154,7 @@
             "cells": [
               "Role",
               "Job title, e.g. sales associate",
-              "Sets context for the opening verb category",
+              "Required before generating",
               "Does not add a title you did not state"
             ]
           },
@@ -178,7 +178,7 @@
             "cells": [
               "Result and metric",
               "Optional outcome, figure and unit",
-              "Rides out unchanged in all three lines",
+              "The number leads Impact-first. Compact can omit the result.",
               "Does not estimate or round a number"
             ]
           }
@@ -196,11 +196,11 @@
         },
         {
           "title": "A thin input still works",
-          "body": "Type only a role and a task and you still get three lines; they will be shorter and closer in wording because there is less of your detail to build with."
+          "body": "Fill in Job title, Task or duty and Method. A method can be as short as “a weekly stock count.” Leave Result and Number and unit blank and you can still compare three drafts."
         },
         {
           "title": "An empty input does not guess",
-          "body": "With no role and no task the page asks for them instead of filling the sheet with sample material. The sample clears the moment you type your own first character."
+          "body": "If you enter only a job title and a task, the tool asks for the method. To start with empty fields, use Clear sample. Editing just one sample field clears the other sample inputs, and the previous drafts stay visible until you generate again."
         },
         {
           "title": "A unit you forgot",
@@ -208,7 +208,7 @@
         },
         {
           "title": "Turn scope into words, not a number",
-          "body": "When a figure is missing, name the scale in plain words: the floor you covered, the team you briefed, the accounts you owned. Put that wording in the result field and it travels through all three lines as you typed it."
+          "body": "Name the floor you covered, the team you briefed or the accounts you managed. Put that detail in Task or duty if it needs to appear in the compact draft. A phrase you put only in Result can drop out of that version."
         },
         {
           "title": "Where the fallback comes from",
@@ -231,27 +231,27 @@
     {
       "id": "role-examples",
       "title": "Examples for three common roles",
-      "body": "Sales, software engineering and customer service each have a sample built into the tool. Load one to see the shape of a good input, and the previous sample is removed entirely rather than blended in.",
+      "body": "The resume bullet generator has three starting points for sales, software engineering and customer service. Choose Engineering sample to see how a change in page load time fits into the Result field. Switching samples replaces the input fields and the three drafts.",
       "items": [
         {
           "title": "Sales",
-          "body": "Input: reworked the cold-call script and tracked follow-ups in a shared sheet, lifting closed deals 12% in six months. The metric and the period stay as typed in all three outputs."
+          "body": "In Sales sample, monthly recurring revenue goes from $18k to $31k. The range appears in both Result and Number and unit, so Impact-first repeats it. When you enter your own figures, include the range in just one field."
         },
         {
           "title": "Software engineering",
-          "body": "Input: cut the checkout page's load time by caching product images. The outputs keep the tool and the figure; the generator never adds a technology you did not name."
+          "body": "Engineering sample puts the change in median load time, from 2.4s to 0.9s, in Result. Compare that with Compact, which keeps the checkout task and the caching method but leaves out the timing."
         },
         {
           "title": "Customer service",
-          "body": "Input: typed up reply templates for billing tickets, which cut the average handling time from 9 minutes to 6. The before and after figures both survive intact."
+          "body": "Customer Service sample describes billing tickets and a first-response playbook. Look for “under two hours” in the first two drafts. The compact draft focuses on how the tickets were handled."
         },
         {
           "title": "Switch cleanly",
-          "body": "Pressing a second sample replaces the first in full. Check the sheet afterwards: no line from the previous role should remain in the editor, the pins or the export."
+          "body": "Choosing another sample replaces the inputs and drafts. Earlier pins stay in the shortlist. If you pinned a sales example before switching to engineering, unpin it before you export your own work."
         },
         {
           "title": "Read the sample, then overwrite it",
-          "body": "A sample is a full input, not a blank form, so the first key you press wipes it and your own words take its place. Nothing from the sample survives into your export."
+          "body": "Use Clear sample before typing your own work. Editing a sample field clears the other sample inputs. Generate a new set and check the shortlist before copying or exporting."
         },
         {
           "title": "Verbs from the role's own list",
@@ -259,7 +259,7 @@
         },
         {
           "title": "Adapt the samples to your own job",
-          "body": "Change only the noun and the figure in a sample and keep the rest if it truly happened, or retype the whole entry. A line lifted from a sample without your own detail will not survive the interview question about it."
+          "body": "Use the sample to see how much detail fits in each field. Then clear it and enter a task you could explain in an interview, with your own method and a result you can verify."
         }
       ]
     },
@@ -282,7 +282,7 @@
         },
         {
           "title": "A supporter account is separate",
-          "body": "If you later choose the optional Supporter plan, only the account email is stored, for sign-in and receipts. It never carries your bullets with it, and the job is done inside the browser window as before."
+          "body": "You can generate, pin and export without a Supporter account. If you want a copy to reopen later, use Export TXT and keep the file with your resume."
         },
         {
           "title": "No cookies for you to clear",
@@ -321,7 +321,7 @@
         },
         {
           "title": "The export lists the wrong order",
-          "body": "Check that you reordered the visible list, not just one bullet. The file is built from the sheet top to bottom, pins included, and the print view follows the same sequence."
+          "body": "The resume bullet generator exports pinned bullets in the order you pinned them. Remove a pin and select that line again to move it to the end. With no pins, Export TXT uses the current list from top to bottom."
         },
         {
           "title": "A blank page or a stuck button",
@@ -333,7 +333,7 @@
         },
         {
           "title": "An edit that snaps back",
-          "body": "If a bullet reverts after you type into it, the input above changed and the earlier lines were cleared. Press generate again and edit the fresh set; an old suggestion is never quietly merged into the new one."
+          "body": "Changing an input marks the drafts as out of date. Generate again to update them. If an old line still appears in your TXT file, look in Pinned for your resume and remove any earlier version before exporting."
         }
       ]
     }
@@ -344,15 +344,15 @@
   "faq": [
     {
       "question": "Is this resume bullet generator really free?",
-      "answer": "Yes. The whole tool is free with no account: three bullets a run, as many runs as you like, verb lookup, editing, pinning, reordering, copy all, UTF-8 TXT export and print. A $5 a month Supporter plan exists for people who want saved sets in an account and early role packs, but nothing in the generator is held back for it. See what the paid plan adds at [pricing](/pricing/)."
+      "answer": "Yes. Without an account, you can generate three drafts per run, look up verbs, pin lines, copy, export a UTF-8 TXT file and print. The [pricing](/pricing/) page explains how the free tool compares with the Supporter plan."
     },
     {
       "question": "Can the tool invent a number for my resume?",
-      "answer": "No. It copies every figure, unit, tool and tense from your input and adds no number you did not type. When you give no metric, the bullets land on the method and the duty instead of padding with a guess, which keeps every line answerable in an interview."
+      "answer": "No. You supply the figure and unit. If you enter the same number in Result and Number and unit, it can appear twice in Impact-first. Enter it once and check your chosen draft against your records."
     },
     {
       "question": "What is the difference between the three bullets I get?",
-      "answer": "The first leads with the result, for the reader who skims. The second runs action, then method, then result in the order you typed. The third is a compact line for tight space. All three carry the same facts, and each can be edited after generation."
+      "answer": "The first leads with a number or result when available. The second puts the duty before the method. The compact draft can leave out the outcome. Copy the version you prefer into your document to edit the wording."
     },
     {
       "question": "How many bullets can I get at once?",
@@ -368,7 +368,7 @@
     },
     {
       "question": "What formats can I take my bullets away in?",
-      "answer": "Copy one bullet, copy all of them at once, or export the whole set as a UTF-8 TXT file. The order you arrange on the sheet is the order that is copied and exported, and the print view puts that same list on paper."
+      "answer": "Use Copy for a single bullet. Copy all and Export TXT take your pinned lines in pin order. With no pins, they use the current drafts. The text file is UTF-8. Print opens your browser’s print dialog."
     },
     {
       "question": "Where do the action verbs come from?",
