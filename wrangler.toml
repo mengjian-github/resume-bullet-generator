@@ -67,7 +67,7 @@ binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
 SHIPSITE_PROJECT_ID = "prj_b15d740f-51e"
-NEXT_PUBLIC_SITE_URL = "https://prj-b15d740f-51e-resume-bullet-g.shipsite-preview.dev"
+NEXT_PUBLIC_SITE_URL = "https://resumebulletgenerator.com"
 SHIPSITE_ENVIRONMENT = "production"
 
 [[env.production.d1_databases]]

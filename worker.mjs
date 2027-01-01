@@ -639,7 +639,11 @@ async function handlePayWebhook(request, env) {
     return jsonReply({ error: "invalid_payload" }, 400);
   }
   try {
-    await fulfillStripeEvent(event, env);
+    const outcome = await fulfillStripeEvent(event, env);
+    // A refused event (unknown plan, wrong period, conflicting metadata) must
+    // not be acknowledged: 500 makes the provider retry and keeps the audit
+    // trail honest, while unrelated notifications still answer 200 above.
+    if (outcome === false) return jsonReply({ error: "fulfillment_refused" }, 500);
     return jsonReply({ received: true }, 200);
   } catch {
     // Never acknowledge an event whose business writes did not commit.

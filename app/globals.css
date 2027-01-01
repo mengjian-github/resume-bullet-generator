@@ -746,6 +746,9 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
 .resume-bar .rbg-brand { min-width: 0; font-size: 17px; }
 .resume-bar .rbg-brand img { flex-shrink: 0; }
 .resume-bar .resume-account { display: flex; flex: none; }
+/* Reserve the hydrated account width so the header never re-wraps when the
+   account block grows at hydration (the measured CLS source). */
+.resume-bar .resume-account { min-inline-size: 150px; }
 .resume-bar [data-shipsite-account] { font-size: 16px; }
 .resume-bar .ss-header-menu { display: none; }
 .resume-bar :is(summary, a, button):focus-visible { outline: 3px solid var(--bar-ink); outline-offset: 2px; }
