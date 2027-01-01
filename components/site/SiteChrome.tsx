@@ -2,6 +2,8 @@
 
 import { AccountArea } from "../AccountArea";
 import { FontLoader } from "./FontLoader";
+import { SiteEvents } from "../SiteEvents";
+import { ShipsiteRatings } from "../ShipsiteRatings";
 import { ShipsiteHeaderMenu } from "../ShipsiteHeaderMenu";
 
 import Link from "next/link";
@@ -35,6 +37,14 @@ export function SiteHeader({ config, currentPath, strings = en }: { config: Site
   return (
     <header className="rbg-header resume-bar">
       <FontLoader />
+      {/* First-party measurement (owner-accounts.md, Analytics): this site wears
+          its own header, not the kit Header that mounts SiteEvents, so the
+          delegate mounts here — page_view (the visit), the tool's task steps and
+          the review invite all report through it. */}
+      <SiteEvents />
+      {/* The review invite (owner-accounts.md): a fixed card, shown once after
+          the visitor's own completed result; it never reflows the page. */}
+      <ShipsiteRatings />
       <div className="rbg-header-inner ss-container">
         <Link className="rbg-brand" href="/">
           {config.brandLogo ? (

@@ -4,6 +4,28 @@
    Atkinson Hyperlegible (body). No gradients, no shadows at rest, no thin
    dividers — sections separate by tone steps and scale. */
 
+/* Metric-matched local fallbacks (values from next/font's font-utils for these
+   two Google families against Arial). The webfonts load after hydration via
+   FontLoader with font-display:swap; without matched metrics the swap reflowed
+   the whole page (homepage CLS 0.78). With them the fallback occupies the same
+   space, so the swap changes glyphs, not layout. */
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial");
+  size-adjust: 98.70%;
+  ascent-override: 88.96%;
+  descent-override: 21.28%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Fallback";
+  src: local("Arial");
+  size-adjust: 99.37%;
+  ascent-override: 95.60%;
+  descent-override: 29.18%;
+  line-gap-override: 0%;
+}
+
 :root {
   --ivory: #fbf5ea;
   --surface: #ffffff;
@@ -21,8 +43,8 @@
   --err: #a83216;
   --radius: 10px;
   --radius-s: 8px;
-  --font-display: "Archivo", system-ui, sans-serif;
-  --font-body: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+  --font-display: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Atkinson Hyperlegible Fallback", system-ui, -apple-system, sans-serif;
 }
 
 html {
