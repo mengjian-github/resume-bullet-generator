@@ -311,6 +311,13 @@ async function handleEvents(request, env) {
   if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) {
     return new Response(JSON.stringify({ error: "invalid_input" }), { status: 400, headers: { "Content-Type": "application/json" } });
   }
+  // Server-only steps (owner-accounts.md, Events): purchase, refund, paid_task
+  // and the checkout steps are written by the Worker itself with evs_ ids after
+  // verified provider facts. A page POST of these names is refused, stores nothing.
+  const serverOnly = ["purchase", "refund", "paid_task", "checkout_started", "checkout_completed", "checkout_expired", "payment_failed"];
+  if (serverOnly.includes(name)) {
+    return new Response(JSON.stringify({ error: "server_only_event" }), { status: 400, headers: { "Content-Type": "application/json" } });
+  }
   let props = null;
   if (body?.props != null) {
     if (typeof body.props !== "object") {
@@ -684,6 +691,40 @@ function sessionIsSettledPaid(object) {
  * (unknown plan, wrong period, missing price, conflicting project metadata).
  * Throws only on DB failure so callers answer 5xx and the provider retries.
  */
+// Server-only conversion events (owner-accounts.md, Events): the Worker writes
+// these itself once the provider confirms money — a page never posts them.
+// The evs_ prefix marks a server row; the order_id is the unpadded base64url
+// SHA-256 of the provider's opaque checkout id, the same digest on every event
+// of one order. Deduped by name + order so a webhook retry never doubles it.
+async function orderDigest(value) {
+  const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(value)));
+  let binary = "";
+  for (const byte of new Uint8Array(bytes)) binary += String.fromCharCode(byte);
+  return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+
+async function recordServerEvent(env, name, props) {
+  try {
+    if (!env.DB) return;
+    if (typeof props.order_id === "string" && props.order_id) {
+      const seen = await env.DB
+        .prepare("SELECT id FROM shipsite_events WHERE name=? AND json_extract(props,'$.order_id')=? LIMIT 1")
+        .bind(name, props.order_id).first();
+      if (seen) return;
+    }
+    const id = "evs_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+    const stamped = typeof env.SHIPSITE_EVENT_VERSION === "string" && env.SHIPSITE_EVENT_VERSION
+      ? { ...props, site_version_id: env.SHIPSITE_EVENT_VERSION }
+      : props;
+    await env.DB
+      .prepare("INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,NULL)")
+      .bind(id, name, "/api/pay/webhook", JSON.stringify(stamped), new Date().toISOString()).run();
+  } catch (err) {
+    // Measurement never blocks fulfillment or its acknowledgement.
+    console.error("server event write failed", name, err);
+  }
+}
+
 export async function fulfillStripeEvent(event, env) {
   if (!env?.DB || !event || typeof event.id !== "string" || typeof event.type !== "string") return false;
   if (await payEventAlreadyProcessed(env.DB, event.id)) return true; // idempotent by Stripe event id
@@ -729,6 +770,17 @@ export async function fulfillStripeEvent(event, env) {
         "ON CONFLICT(user_sub) DO UPDATE SET tier=excluded.tier, order_id=excluded.order_id, granted_at=excluded.granted_at, revoked_at=NULL",
       ).bind(object.metadata.user_sub, tier, orderId || null, now).run();
     }
+    // Verified paid checkout: checkout_completed once per checkout, purchase
+    // when the plan is granted (owner-accounts.md, Events). Both carry the
+    // provider and the same order digest; a sandbox row says test: true.
+    const amountUsd = Math.round(Number(object.amount_total || 0)) / 100;
+    const digest = await orderDigest(object.id);
+    await recordServerEvent(env, "checkout_completed", {
+      plan: tier, amount_usd: amountUsd, test: object.livemode !== true, provider: "stripe", order_id: digest,
+    });
+    await recordServerEvent(env, "purchase", {
+      plan: tier, amount_usd: amountUsd, provider: "stripe", order_id: digest,
+    });
     await markPayEventProcessed(env.DB, event);
     return true;
   }
@@ -751,6 +803,17 @@ export async function fulfillStripeEvent(event, env) {
         "UPDATE shipsite_entitlements SET revoked_at=?1 WHERE user_sub=?2",
       ).bind(now, object.metadata.user_sub).run();
     }
+    // Verified refund: the same order digest as the checkout events, the
+    // amount actually refunded, and the plan when the order is known.
+    const refundedOrder = await env.DB
+      .prepare("SELECT session_id, tier FROM shipsite_orders WHERE order_id=? OR session_id=?")
+      .bind(object.metadata?.order_id || "-", object.metadata?.session_id || "-").first().catch(() => null);
+    await recordServerEvent(env, "refund", {
+      ...(refundedOrder?.tier ? { plan: refundedOrder.tier } : {}),
+      amount_usd: Math.round(Number(object.amount_refunded || 0)) / 100,
+      provider: "stripe",
+      order_id: await orderDigest(refundedOrder?.session_id || object.payment_intent || object.id),
+    });
     await markPayEventProcessed(env.DB, event);
     return true;
   }

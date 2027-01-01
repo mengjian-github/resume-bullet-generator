@@ -31,7 +31,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         {toolCta ? (
           <div className="rbg-section rbg-closing">
             <p className="rbg-closing-line">
-              <a className="rbg-generate rbg-closing-cta" href={toolCta.href}>{toolCta.label}</a>
+              <a className="rbg-generate rbg-closing-cta" href={toolCta.href} data-shipsite-cta data-cta-id="back-to-tool">{toolCta.label}</a>
             </p>
           </div>
         ) : null}

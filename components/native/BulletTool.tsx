@@ -9,6 +9,7 @@ import {
   type BulletTense,
 } from "@/lib/bullet-engine";
 import { en } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
 
 type UiStrings = typeof en;
 type Props = { strings: UiStrings };
@@ -163,6 +164,9 @@ export default function BulletTool({ strings }: Props) {
   async function copyText(key: string, text: string) {
     try {
       await navigator.clipboard.writeText(text);
+      // The plan's own event (owner-accounts.md, Events): the kit reports the
+      // generic steps; a copy of the bullets is this site's named moment.
+      track("copy_bullets", { tool: "bullet-generator", scope: key === "all" ? "all" : "one" });
       setCopied(key);
       window.setTimeout(() => setCopied((c) => (c === key ? null : c)), 1600);
     } catch {
@@ -425,7 +429,7 @@ export default function BulletTool({ strings }: Props) {
                 <button type="button" className="rbg-mini" data-export-txt disabled={stale} onClick={exportTxt}>
                   {strings.exportTxt}
                 </button>
-                <button type="button" className="rbg-mini" data-print disabled={stale} onClick={() => window.print()}>
+                <button type="button" className="rbg-mini" data-print disabled={stale} onClick={() => { track("print", { tool: "bullet-generator" }); window.print(); }}>
                   {strings.print}
                 </button>
               </div>
