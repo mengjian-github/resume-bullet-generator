@@ -642,6 +642,7 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
 .rbg-closing-line { margin: 0; }
 .rbg-closing-cta {
   background: var(--accent-deep);
+  color: var(--white);
   font-size: 18px;
   padding: 16px 34px;
   min-height: 56px;
@@ -1085,11 +1086,10 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
 }
 
 /* Keep neighboring article actions distinct in either direction. */
-.rbg-main:has(#common-mistakes) .rbg-closing-line:has(> .rbg-closing-cta + .rbg-closing-cta) {
+.rbg-closing-line:has(> .rbg-closing-cta + .rbg-closing-cta) {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
-  & > .rbg-closing-cta { color: var(--white); }
   & > .rbg-closing-cta:hover { text-decoration: underline; }
 }
