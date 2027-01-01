@@ -242,6 +242,17 @@
       "routeArchetype": "legal",
       "publicExposure": true,
       "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About Resume Bullet Generator — Who Makes It and Why",
+      "description": "Who makes Resume Bullet Generator and why it exists: a free browser tool that turns one duty into three resume bullets. No AI, no upload, no sign-up.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2027-01-01",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -2069,6 +2080,10 @@
     {
       "title": "Site",
       "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
         {
           "label": "Contact",
           "href": "/contact/"
