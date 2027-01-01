@@ -348,6 +348,30 @@ export default function BulletTool({ strings }: Props) {
                   {samplePristine ? strings.clearSample : strings.clear}
                 </button>
               </div>
+              {/* Sample loading is a rarely used starting point: it lives in
+                  the same collapsed group as the other secondary inputs, so
+                  the first screen keeps only the fields and the action. */}
+              <div className="rbg-samples">
+                <span className="rbg-sample-caption">{strings.loadSample}</span>
+                {SAMPLES.map((sample) => (
+                  <button
+                    key={sample.id}
+                    type="button"
+                    className="rbg-sample"
+                    data-shipsite-sample={sample.id}
+                    aria-pressed={samplePristine && activeSample === sample.id}
+                    onClick={() => {
+                      setInput(sample.input);
+                      setSamplePristine(true);
+                      setActiveSample(sample.id);
+                      pristineRef.current = true;
+                      run(sample.input);
+                    }}
+                  >
+                    {strings[sample.labelKey]}
+                  </button>
+                ))}
+              </div>
             </div>
           </details>
           <div className="rbg-tool-actions">
@@ -362,27 +386,6 @@ export default function BulletTool({ strings }: Props) {
             >
               {primaryLabel}
             </button>
-          </div>
-          <div className="rbg-samples">
-            <span className="rbg-sample-caption">{strings.loadSample}</span>
-            {SAMPLES.map((sample) => (
-              <button
-                key={sample.id}
-                type="button"
-                className="rbg-sample"
-                data-shipsite-sample={sample.id}
-                aria-pressed={samplePristine && activeSample === sample.id}
-                onClick={() => {
-                  setInput(sample.input);
-                  setSamplePristine(true);
-                  setActiveSample(sample.id);
-                  pristineRef.current = true;
-                  run(sample.input);
-                }}
-              >
-                {strings[sample.labelKey]}
-              </button>
-            ))}
           </div>
           {error ? (
             <p className="rbg-error" role="alert" data-tool-output="bullets">
