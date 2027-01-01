@@ -11,7 +11,7 @@
    space, so the swap changes glyphs, not layout. */
 @font-face {
   font-family: "Archivo Fallback";
-  src: local("Arial");
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
   size-adjust: 98.70%;
   ascent-override: 88.96%;
   descent-override: 21.28%;
@@ -19,7 +19,7 @@
 }
 @font-face {
   font-family: "Atkinson Hyperlegible Fallback";
-  src: local("Arial");
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
   size-adjust: 99.37%;
   ascent-override: 95.60%;
   descent-override: 29.18%;
