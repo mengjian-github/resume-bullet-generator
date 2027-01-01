@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type TextareaHTMLAttributes } from "react";
 import {
   generateBullets,
   bulletsToText,
@@ -55,6 +55,33 @@ const SAMPLES: { id: string; labelKey: "sampleSales" | "sampleEngineering" | "sa
     },
   },
 ];
+
+// Sentence-length fields size themselves to their words: the text wraps and
+// the box grows to show all of it, so a loaded sample is never cut off. The
+// height fits the content (scrollHeight plus the 2px borders, border-box) and
+// refits when the field's width changes, e.g. when the result column opens.
+function AutoTextarea({ value, ...rest }: TextareaHTMLAttributes<HTMLTextAreaElement>) {
+  const ref = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const fit = () => {
+      el.style.height = "auto";
+      el.style.height = `${el.scrollHeight + 4}px`;
+    };
+    fit();
+    let lastWidth = el.clientWidth;
+    const observer = new ResizeObserver(() => {
+      if (el.clientWidth !== lastWidth) {
+        lastWidth = el.clientWidth;
+        fit();
+      }
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [value]);
+  return <textarea ref={ref} rows={1} value={value} {...rest} />;
+}
 
 function sameInput(a: BulletInput, b: BulletInput): boolean {
   return (
@@ -257,10 +284,9 @@ export default function BulletTool({ strings }: Props) {
             <label htmlFor="rbg-task">
               {strings.fieldTask} <span className="rbg-field-required">{strings.required}</span>
             </label>
-            <input
+            <AutoTextarea
               id="rbg-task"
               data-tool-input="task"
-              type="text"
               value={input.task}
               placeholder={strings.fieldTaskPlaceholder}
               onChange={(e) => set("task", e.target.value)}
@@ -271,10 +297,9 @@ export default function BulletTool({ strings }: Props) {
             <label htmlFor="rbg-method">
               {strings.fieldMethod} <span className="rbg-field-required">{strings.required}</span>
             </label>
-            <input
+            <AutoTextarea
               id="rbg-method"
               data-tool-input="method"
-              type="text"
               value={input.method}
               placeholder={strings.fieldMethodPlaceholder}
               onChange={(e) => set("method", e.target.value)}
@@ -283,10 +308,9 @@ export default function BulletTool({ strings }: Props) {
           <div className="rbg-row">
             <div className="rbg-field">
               <label htmlFor="rbg-result">{strings.fieldResult}</label>
-              <input
+              <AutoTextarea
                 id="rbg-result"
                 data-tool-input="result"
-                type="text"
                 value={input.result}
                 placeholder={strings.fieldResultPlaceholder}
                 onChange={(e) => set("result", e.target.value)}

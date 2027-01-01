@@ -5,12 +5,13 @@
   "heroText": "Filter the list below by job category and by tense, then copy the verb that matches what you actually did. The list is free and needs no sign-up: it is a small curated library of strong openers, filtered and copied in your browser, with no editing by an AI and nothing to sign in for. Each verb is paired with an outcome so you pick it by what the work produced, not by how it sounds. If the duty is already clear in your head and only the opening word is weak, this is where you fix it — then take the chosen verb into the guide on [how to write resume bullets](/how-to-write-resume-bullets/) before you run it through the [free resume bullet generator](/).",
   "ctas": [
     {
-      "label": "Try the resume bullet generator",
-      "href": "/",
+      "label": "Filter by job category",
+      "href": "#verbs",
       "primary": true,
       "action": "link"
     }
   ],
+  "closingLine": "Pick the verb by the outcome your work produced, copy it, and open your bullet with it.",
   "sections": [
     {
       "id": "answered-summary",
