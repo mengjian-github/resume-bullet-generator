@@ -1,0 +1,96 @@
+{
+  "title": "About Resume Bullet Generator — Who Makes It and Why",
+  "description": "Who makes Resume Bullet Generator and why it exists: a free browser tool that turns one duty into three resume bullets. No AI, no upload, no sign-up.",
+  "h1": "About Resume Bullet Generator",
+  "heroText": "Resume Bullet Generator is a free browser tool for one job: you type a job title, a task and the method you used, and it writes three resume bullet drafts in your own words — impact-first, action-method-result and compact. No AI, no upload, no account. This page says who makes it, how it works and how to reach the person behind it.",
+  "ctas": [
+    {
+      "label": "Open the resume bullet generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Contact the owner",
+      "href": "/contact/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-makes-it",
+      "title": "Who makes it, and why it exists",
+      "body": "Resume Bullet Generator is run by one independent site owner who writes resumes the same way most job seekers do: with duties in hand, a method they actually used and very few hard numbers. It exists because the alternatives make you choose between wording that reads like filler and AI tools that invent a percentage you never earned. This tool does neither: it returns your own facts as three cleaner drafts and stops there."
+    },
+    {
+      "id": "what-it-does",
+      "title": "What the tool does",
+      "body": "You fill in a job title, one task and the method or steps you took, plus a result if you have one. The result line is optional: a duty with no metric still gets three bullets. From those fields the tool writes three drafts of the same facts, so you can compare them and keep the one that reads like the real work.",
+      "items": [
+        {
+          "title": "Impact-first",
+          "body": "Opens with what changed, then the action and the method."
+        },
+        {
+          "title": "Action-method-result",
+          "body": "The verb, the method and, if you gave one, the result in the order a reader expects."
+        },
+        {
+          "title": "Compact",
+          "body": "The same three parts in the fewest words, for a resume with one line per job."
+        }
+      ]
+    },
+    {
+      "id": "what-it-keeps",
+      "title": "What it keeps from you",
+      "body": "Everything the drafts contain comes from the fields you filled. Your numbers, units, tool names, spelling and tense carry through as typed — the tool never adds a figure you did not enter, never rounds one and never prompts you to add a metric. If you edit a field, the earlier drafts are cleared before the next run so a stale suggestion cannot linger beside new input. The drafts are yours: edit them in place, copy them, export them as a TXT file or print them, and nothing you type is sent anywhere."
+    },
+    {
+      "id": "what-it-does-not-do",
+      "title": "What it deliberately does not do",
+      "body": "The scope is narrow on purpose. There is no AI model, no file upload, no account and no sign-up — the page runs in your browser and works offline once loaded. It does not write your whole resume, score it against an applicant tracking system or draft a cover letter. It does not store your input for next time, and it does not ask for anything it did not need to write three bullets.",
+      "items": [
+        {
+          "title": "No invented numbers",
+          "body": "No percentage, no quota, no year appears unless you typed it."
+        },
+        {
+          "title": "No resume builder",
+          "body": "No templates, no PDF design, no ATS checker, no cover letter."
+        },
+        {
+          "title": "No account",
+          "body": "Nothing to log into, nothing to pay for, nothing cached between visits."
+        }
+      ]
+    },
+    {
+      "id": "how-the-bullets-are-made",
+      "title": "How the three bullets are made",
+      "body": "Behind the fields sits a curated library of action verbs and bullet templates. When you generate, the tool matches your task and method to the closest verb and frame, then slots your own wording, numbers and tense into it — nothing is paraphrased away and nothing is borrowed from a model. The full rule set, including what is read, what is left out and the three orders, is on the [Methodology page](/methodology/)."
+    },
+    {
+      "id": "how-to-reach-us",
+      "title": "How to reach the owner",
+      "body": "One person reads what arrives, so a reply may take a while, but every message is read. Reach out when a bullet comes back wrong, when you want a role or verb added, or with anything about a supporter plan. Use the contact page for all of it — and for billing or cancellation questions, the [refund policy](/refund/) answers faster than an email would. There is no phone line and no chat window; the contact page is the one channel.",
+      "items": [
+        {
+          "title": "Wrong or odd result",
+          "body": "Tell us what you typed and what came back, and it gets checked against the rules."
+        },
+        {
+          "title": "Feature requests",
+          "body": "Role examples and verb pairs are added over time; say which role you were writing for."
+        },
+        {
+          "title": "Billing and cancellation",
+          "body": "Handled through the [refund policy](/refund/) and the contact page, never by card details on this site."
+        }
+      ]
+    },
+    {
+      "id": "what-it-is-for",
+      "title": "What it is for",
+      "body": "The tool has one purpose: to get you from a raw duty to a bullet you can paste with confidence, without losing a fact you live with and without gaining one you would have to defend in an interview. If it does that job for the entry you are rewriting today, it has done what it is here for. Open the [resume bullet generator](/) and try one duty; if the result falls short, [contact](/contact/) the owner and it gets fixed."
+    }
+  ]
+}
