@@ -288,7 +288,9 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
   width: 100%;
   min-height: 48px;
 }
-.rbg-field textarea { min-height: 96px; resize: vertical; }
+/* Auto-fitting tool fields start at the same height as a single-line input;
+   the contact form's rows=6 textarea keeps its taller natural size. */
+.rbg-field textarea { min-height: 48px; resize: vertical; }
 .rbg-field textarea:focus,
 .rbg-field input:focus,
 .rbg-field select:focus {
@@ -596,6 +598,9 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
 .rbg-closing {
   background: var(--surface);
   text-align: center;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
 }
 .rbg-closing-line { margin: 0; }
 .rbg-closing-cta {

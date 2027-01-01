@@ -29,6 +29,7 @@ export default function ActionVerbsPage({ content, config }: NativeRouteProps) {
         {content.faq?.length ? <FaqBlock faq={content.faq} /> : null}
         {toolCta ? (
           <div className="rbg-section rbg-closing">
+            {content.closingLine ? <p className="rbg-closing-line">{content.closingLine}</p> : null}
             <p className="rbg-closing-line">
               <a className="rbg-generate rbg-closing-cta" href={toolCta.href}>{toolCta.label}</a>
             </p>
