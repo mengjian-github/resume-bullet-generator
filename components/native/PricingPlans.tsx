@@ -53,7 +53,19 @@ export default function PricingPlans({
           <a className="rbg-generate rbg-plan-cta" href={freeCta.href}>{freeCta.label}</a>
         </article>
 
-        <article className="rbg-plan rbg-plan--supporter">
+        {/* Measurement (selling-funnel.v1): this card is the paid offer's
+            impression. data-shipsite-paywall + offer/moment/variant let the
+            kit count "saw the paid card" once per rendering; the billing
+            toggle's period is the variant. No checkout control: sales are
+            closed by the owner's decision. */}
+        <article
+          className="rbg-plan rbg-plan--supporter"
+          data-shipsite-paywall=""
+          data-shipsite-offer="supporter"
+          data-shipsite-moment="page"
+          data-shipsite-variant={period}
+          data-product="supporter"
+        >
           <h3>{supporterName}</h3>
           {period === "monthly" ? (
             <p className="rbg-plan-price">

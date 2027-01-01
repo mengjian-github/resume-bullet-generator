@@ -393,8 +393,11 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
         {alternates.map((alt) => <link key={alt.hrefLang} rel="alternate" hrefLang={alt.hrefLang} href={alt.href} />)}
         <meta name="robots" content={preview ? "noindex, nofollow" : route.index ? "index, follow" : "noindex, follow"} />
         <meta name="theme-color" content={v?.colors?.background ?? "#0f141a"} />
-        {fontLinks.length ? <link rel="preconnect" href="https://fonts.googleapis.com" /> : null}
-        {fontLinks.length ? <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" /> : null}
+        {/* The webfonts load after hydration (FontLoader); preconnecting to both
+            font hosts in the initial HTML removes the connection round trips so
+            the swap lands sooner and first content paints faster. */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         {/* W6-2: preload the font stylesheets so discovery does not wait for
             HTML parse order — the single cheapest FOUT/CLS cut available
             without self-hosting. display=swap already rides in each URL. */}

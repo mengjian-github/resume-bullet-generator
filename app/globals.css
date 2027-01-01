@@ -4,6 +4,28 @@
    Atkinson Hyperlegible (body). No gradients, no shadows at rest, no thin
    dividers — sections separate by tone steps and scale. */
 
+/* Metric-matched local fallbacks (values from next/font's font-utils for these
+   two Google families against Arial). The webfonts load after hydration via
+   FontLoader with font-display:swap; without matched metrics the swap reflowed
+   the whole page (homepage CLS 0.78). With them the fallback occupies the same
+   space, so the swap changes glyphs, not layout. */
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
+  size-adjust: 98.70%;
+  ascent-override: 88.96%;
+  descent-override: 21.28%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
+  size-adjust: 99.37%;
+  ascent-override: 95.60%;
+  descent-override: 29.18%;
+  line-gap-override: 0%;
+}
+
 :root {
   --ivory: #fbf5ea;
   --surface: #ffffff;
@@ -21,8 +43,8 @@
   --err: #a83216;
   --radius: 10px;
   --radius-s: 8px;
-  --font-display: "Archivo", system-ui, sans-serif;
-  --font-body: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+  --font-display: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Atkinson Hyperlegible Fallback", system-ui, -apple-system, sans-serif;
 }
 
 html {
@@ -301,6 +323,8 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
   flex-wrap: wrap;
   margin-top: 18px;
 }
+/* One group, one height: the secondary action matches the primary button. */
+.rbg-tool-actions > button { min-height: 56px; }
 .rbg-generate {
   appearance: none;
   border: none;
@@ -542,6 +566,8 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
   vertical-align: top;
 }
 .rbg-table th { font-family: var(--font-display); font-size: 14px; }
+/* Keep short label columns ("Bullet shape") on one line; the wrap scrolls. */
+.rbg-table th:first-child, .rbg-table td:first-child { min-width: 128px; }
 .rbg-table tr:last-child td { border-bottom: none; }
 .rbg-faq {
   border-bottom: none;
@@ -659,6 +685,8 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
   .rbg-field textarea, .rbg-field input, .rbg-field select { min-height: 44px; padding: 10px 12px; }
   .rbg-tool-actions { margin-top: 12px; }
   .rbg-generate { width: 100%; }
+  /* One group, one width when the actions stack on a phone. */
+  .rbg-tool-actions .rbg-secondary { width: 100%; }
   .rbg-row { grid-template-columns: 1fr; }
 }
 

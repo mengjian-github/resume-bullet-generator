@@ -69,6 +69,12 @@ function sameInput(a: BulletInput, b: BulletInput): boolean {
 export default function BulletTool({ strings }: Props) {
   const [input, setInput] = useState<BulletInput>(SAMPLES[0].input);
   const [samplePristine, setSamplePristine] = useState(true);
+  // Which supplied sample is loaded while its inputs are untouched. While a
+  // pristine sample is on screen the whole work area is marked as a sample, so
+  // the measurement kit counts a replay of it (even through the main Generate
+  // button) as sample use, never as the visitor's own task. The first edit
+  // clears the flag and the mark, and own input is measured from then on.
+  const [activeSample, setActiveSample] = useState<string | null>(SAMPLES[0].id);
   const [state, setState] = useState<State>("idle");
   const [error, setError] = useState<string | null>(null);
   const [bullets, setBullets] = useState<Bullet[]>(() => {
@@ -88,6 +94,7 @@ export default function BulletTool({ strings }: Props) {
     if (verb) {
       setInput({ ...EMPTY, task: verb });
       setSamplePristine(false);
+      setActiveSample(null);
       pristineRef.current = false;
       setBullets([]);
       setRunInput(null);
@@ -111,6 +118,7 @@ export default function BulletTool({ strings }: Props) {
       wipe ? { ...EMPTY, [key]: value } : { ...current, [key]: value },
     );
     setSamplePristine(false);
+    setActiveSample(null);
     setError(null);
     setExported(false);
   }
@@ -194,6 +202,7 @@ export default function BulletTool({ strings }: Props) {
   function clearAll() {
     setInput(EMPTY);
     setSamplePristine(false);
+    setActiveSample(null);
     pristineRef.current = false;
     setBullets([]);
     setPinned([]);
@@ -212,6 +221,11 @@ export default function BulletTool({ strings }: Props) {
       data-capability="bullet-generator"
       data-operation="generate"
       data-state={state}
+      /* While the pre-generated sample is untouched, the whole tool is an
+         offered example: SiteEvents skips task steps for it, so replaying the
+         sample (even through Generate) is never counted as the visitor's own
+         use. The first edit or Clear removes the mark. */
+      data-shipsite-sample={samplePristine && activeSample ? activeSample : undefined}
       aria-label={strings.toolAriaLabel}
       className="rbg-tool"
     >
@@ -323,9 +337,11 @@ export default function BulletTool({ strings }: Props) {
                 type="button"
                 className="rbg-sample"
                 data-shipsite-sample={sample.id}
+                aria-pressed={samplePristine && activeSample === sample.id}
                 onClick={() => {
                   setInput(sample.input);
                   setSamplePristine(true);
+                  setActiveSample(sample.id);
                   pristineRef.current = true;
                   run(sample.input);
                 }}

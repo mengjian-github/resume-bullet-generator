@@ -236,6 +236,10 @@ export default {
       const reply = await handleEvents(request, env);
       if (reply) return reply;
     }
+    if (apiUrl.pathname === "/api/_site/reviews") {
+      const reply = await handleReviews(request, env);
+      if (reply) return reply;
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -322,6 +326,90 @@ async function handleEvents(request, env) {
     ).bind(id, name, path, props, new Date().toISOString(), sid).run();
   } catch (err) {
     console.error("events_store_failed", err);
+    return new Response(JSON.stringify({ error: "store_failed" }), { status: 500, headers: { "Content-Type": "application/json" } });
+  }
+  return new Response(JSON.stringify({ stored: true, id }), {
+    status: 200,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+}
+
+// First-party ratings (owner-accounts.md, "Ratings and reviews"): POST
+// /api/_site/reviews stores one rating in the D1 bound as DB, table
+// shipsite_reviews (migrations/0004_shipsite_reviews.sql), status 'pending'
+// until the owner publishes. GET returns the public aggregate of approved
+// reviews only. No delete triggers: the 90-day purge is a separate consent.
+const reviewRate = new Map();
+
+async function handleReviews(request, env) {
+  if (request.method === "GET" || request.method === "HEAD") {
+    let rows = [];
+    try {
+      const result = await env.DB.prepare(
+        "SELECT rating, comment, public, created_at FROM shipsite_reviews WHERE status = 'approved' ORDER BY created_at DESC LIMIT 500"
+      ).all();
+      rows = result?.results ?? [];
+    } catch (err) {
+      console.error("reviews_read_failed", err);
+      return new Response(JSON.stringify({ count: 0, average: 0, distribution: [0, 0, 0, 0, 0], recent: [] }), {
+        status: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+      });
+    }
+    const distribution = [0, 0, 0, 0, 0];
+    let sum = 0;
+    for (const row of rows) {
+      const value = Number(row.rating);
+      if (value >= 1 && value <= 5) {
+        distribution[value - 1] += 1;
+        sum += value;
+      }
+    }
+    const count = rows.length;
+    const recent = rows
+      .filter((row) => Number(row.public) === 1 && typeof row.comment === "string" && row.comment.trim())
+      .slice(0, 10)
+      .map((row) => ({ rating: Number(row.rating), comment: row.comment, createdAt: row.created_at }));
+    return new Response(
+      JSON.stringify({ count, average: count ? Math.round((sum / count) * 10) / 10 : 0, distribution, recent }),
+      { status: 200, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } }
+    );
+  }
+  if (request.method !== "POST") {
+    return new Response(JSON.stringify({ error: "method_not_allowed" }), {
+      status: 405,
+      headers: { "Content-Type": "application/json", "Allow": "GET, POST" },
+    });
+  }
+  const ip = request.headers.get("cf-connecting-ip") || "unknown";
+  const now = Date.now();
+  const recent = (reviewRate.get(ip) || []).filter((t) => now - t < 60_000);
+  if (recent.length >= 6) {
+    return new Response(JSON.stringify({ error: "rate_limited" }), { status: 429, headers: { "Content-Type": "application/json" } });
+  }
+  recent.push(now);
+  reviewRate.set(ip, recent);
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return new Response(JSON.stringify({ error: "invalid_json" }), { status: 400, headers: { "Content-Type": "application/json" } });
+  }
+  const rating = Number(body?.rating);
+  if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
+    return new Response(JSON.stringify({ error: "invalid_input" }), { status: 400, headers: { "Content-Type": "application/json" } });
+  }
+  const comment = typeof body?.comment === "string" ? body.comment.slice(0, 2000) : "";
+  const isPublic = body?.public === true ? 1 : 0;
+  const path = typeof body?.path === "string" ? body.path.slice(0, 512) : "";
+  const version = env.CF_VERSION_METADATA?.id ?? "";
+  const id = "rev_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    await env.DB.prepare(
+      "INSERT INTO shipsite_reviews (id, rating, comment, public, path, version, status, created_at) VALUES (?, ?, ?, ?, ?, ?, 'pending', ?)"
+    ).bind(id, rating, comment, isPublic, path, version, new Date().toISOString()).run();
+  } catch (err) {
+    console.error("reviews_store_failed", err);
     return new Response(JSON.stringify({ error: "store_failed" }), { status: 500, headers: { "Content-Type": "application/json" } });
   }
   return new Response(JSON.stringify({ stored: true, id }), {
