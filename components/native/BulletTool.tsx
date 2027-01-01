@@ -305,42 +305,51 @@ export default function BulletTool({ strings }: Props) {
               onChange={(e) => set("method", e.target.value)}
             />
           </div>
-          <div className="rbg-row">
-            <div className="rbg-field">
-              <label htmlFor="rbg-result">{strings.fieldResult}</label>
-              <AutoTextarea
-                id="rbg-result"
-                data-tool-input="result"
-                value={input.result}
-                placeholder={strings.fieldResultPlaceholder}
-                onChange={(e) => set("result", e.target.value)}
-              />
+          <details className="rbg-more-options">
+            <summary>{strings.moreOptions}</summary>
+            <div className="rbg-more-body">
+              <div className="rbg-row">
+                <div className="rbg-field">
+                  <label htmlFor="rbg-result">{strings.fieldResult}</label>
+                  <AutoTextarea
+                    id="rbg-result"
+                    data-tool-input="result"
+                    value={input.result}
+                    placeholder={strings.fieldResultPlaceholder}
+                    onChange={(e) => set("result", e.target.value)}
+                  />
+                </div>
+                <div className="rbg-field">
+                  <label htmlFor="rbg-metric">{strings.fieldMetric}</label>
+                  <input
+                    id="rbg-metric"
+                    data-tool-input="metric"
+                    type="text"
+                    value={input.metric}
+                    placeholder={strings.fieldMetricPlaceholder}
+                    onChange={(e) => set("metric", e.target.value)}
+                  />
+                </div>
+              </div>
+              <div className="rbg-field">
+                <label htmlFor="rbg-tense">{strings.fieldTense}</label>
+                <select
+                  id="rbg-tense"
+                  data-tool-input="tense"
+                  value={input.tense}
+                  onChange={(e) => set("tense", e.target.value as BulletTense)}
+                >
+                  <option value="past">{strings.tensePast}</option>
+                  <option value="present">{strings.tensePresent}</option>
+                </select>
+              </div>
+              <div className="rbg-tool-actions rbg-more-actions">
+                <button type="button" className="rbg-secondary" onClick={clearAll}>
+                  {samplePristine ? strings.clearSample : strings.clear}
+                </button>
+              </div>
             </div>
-            <div className="rbg-field">
-              <label htmlFor="rbg-metric">{strings.fieldMetric}</label>
-              <input
-                id="rbg-metric"
-                data-tool-input="metric"
-                type="text"
-                value={input.metric}
-                placeholder={strings.fieldMetricPlaceholder}
-                onChange={(e) => set("metric", e.target.value)}
-              />
-            </div>
-          </div>
-          <div className="rbg-field">
-            <label htmlFor="rbg-tense">{strings.fieldTense}</label>
-            <select
-              id="rbg-tense"
-              data-tool-input="tense"
-              value={input.tense}
-              onChange={(e) => set("tense", e.target.value as BulletTense)}
-            >
-              <option value="past">{strings.tensePast}</option>
-              <option value="present">{strings.tensePresent}</option>
-            </select>
-          </div>
-
+          </details>
           <div className="rbg-tool-actions">
             <button
               type="button"
@@ -352,9 +361,6 @@ export default function BulletTool({ strings }: Props) {
               onClick={generate}
             >
               {primaryLabel}
-            </button>
-            <button type="button" className="rbg-secondary" onClick={clearAll}>
-              {samplePristine ? strings.clearSample : strings.clear}
             </button>
           </div>
           <div className="rbg-samples">
@@ -447,15 +453,20 @@ export default function BulletTool({ strings }: Props) {
                 </div>
               ) : null}
               <div className="rbg-sheet-actions">
-                <button type="button" className="rbg-mini" data-copy-all disabled={stale} onClick={() => void copyText("all", (pinned.length > 0 ? pinned : bullets).map((b) => b.text).join("\n"))}>
-                  {copied === "all" ? strings.copied : strings.copyAll}
-                </button>
                 <button type="button" className="rbg-mini" data-export-txt disabled={stale} onClick={exportTxt}>
                   {strings.exportTxt}
                 </button>
-                <button type="button" className="rbg-mini" data-print disabled={stale} onClick={() => { track("print", { tool: "bullet-generator" }); window.print(); }}>
-                  {strings.print}
-                </button>
+                <details className="rbg-more-options rbg-more-inline">
+                  <summary>{strings.moreOptions}</summary>
+                  <div className="rbg-more-body rbg-more-body-inline">
+                    <button type="button" className="rbg-mini" data-copy-all disabled={stale} onClick={() => void copyText("all", (pinned.length > 0 ? pinned : bullets).map((b) => b.text).join("\n"))}>
+                      {copied === "all" ? strings.copied : strings.copyAll}
+                    </button>
+                    <button type="button" className="rbg-mini" data-print disabled={stale} onClick={() => { track("print", { tool: "bullet-generator" }); window.print(); }}>
+                      {strings.print}
+                    </button>
+                  </div>
+                </details>
               </div>
               {exported ? <p className="rbg-status-note">{strings.exported.replace("{file}", "resume-bullets.txt")}</p> : null}
             </div>

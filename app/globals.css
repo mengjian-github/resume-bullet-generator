@@ -327,6 +327,43 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); margin: 0; }
 }
 /* One group, one height: the secondary action matches the primary button. */
 .rbg-tool-actions > button { min-height: 56px; }
+.rbg-more-options {
+  border-top: 1px solid var(--line);
+  padding-top: 6px;
+}
+.rbg-more-options > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  cursor: pointer;
+  list-style: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.rbg-more-options > summary::-webkit-details-marker { display: none; }
+.rbg-more-options > summary::after { content: "+"; font-weight: 700; }
+.rbg-more-options[open] > summary::after { content: "\2212"; }
+.rbg-more-options > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-s);
+}
+.rbg-more-body { display: grid; gap: 14px; margin-top: 10px; }
+.rbg-more-actions { margin-top: 0; }
+.rbg-sheet-actions .rbg-more-options {
+  border-top: 0;
+  padding-top: 0;
+}
+.rbg-sheet-actions .rbg-more-options > summary { min-height: 44px; }
+.rbg-more-body-inline {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
 .rbg-generate {
   appearance: none;
   border: none;
