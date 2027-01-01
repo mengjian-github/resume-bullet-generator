@@ -15,6 +15,7 @@ export const uiStrings = {
     fieldMetric: "Number and unit (optional)",
     fieldMetricPlaceholder: "$18k to $31k",
     fieldTense: "Tense",
+    moreOptions: "More options",
     tensePast: "Past (led)",
     tensePresent: "Present (lead)",
     fieldNote: "Use the tense your resume uses; the optional result and metric are kept word for word.",
