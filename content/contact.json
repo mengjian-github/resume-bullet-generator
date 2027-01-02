@@ -73,6 +73,10 @@
         {
           "title": "What the reply says",
           "body": "Either the fix, the reason the behaviour is correct as built, or the honest thing the tool does not do."
+        },
+        {
+          "title": "How the tool works, before you ask",
+          "body": "If the question is how the [resume bullet generator](/) turns a role, task and method into three bullets, the rules are written out on the [methodology page](/methodology/), so a message can go straight to what that page does not cover."
         }
       ]
     },
@@ -91,7 +95,7 @@
         },
         {
           "title": "A dispute about a charge",
-          "body": "Write through the form first. The billing terms and the refund path are on the refund page, and the owner can reverse a duplicate charge from the payment provider."
+          "body": "Write through the form first. The billing terms and the refund path are set out on the [refund and cancellation policy page](/refund/), and the owner can reverse a duplicate charge from the payment provider."
         }
       ]
     },
